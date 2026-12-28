@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep009",
+  "fps": 30,
+  "visualStyle": "Nostalgic mid-1990s Korean film photography look, warm faded summer colors with grain, old express buses and concrete stadiums, golden afternoon light turning into floodlit night, yellow and blue accents, anonymous people with faces not distinguishable, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 5.32,
+      "narration": "1995년 여름, 두 경기를 보러 떠난 네 사람.",
+      "caption": "하루 두 탕\n95년 원정기",
+      "imagePrompt": "Four young people seen from behind walking toward a 1990s express bus at a bus terminal on a bright summer morning, one carrying a large drum, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep009/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.16,
+      "narration": "하이텔 축구동 게시판에 공지가 올라옵니다.",
+      "caption": "\"한번에 두경기!\"",
+      "imagePrompt": "A glowing 1990s CRT monitor in a dim room showing an abstract blue bulletin board screen with no readable text, a desk calendar and a football beside it, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep009/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.04,
+      "narration": "울산 세 시, 포항 일곱 시!",
+      "caption": "울산 3시\n포항 7시",
+      "imagePrompt": "View from inside a 1990s express bus window of a Korean highway with green summer hills rushing past, warm sunlight, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep009/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 5.48,
+      "narration": "깃발 네 장을 세탁소에서 이어 붙여 큰 깃발을 만들었습니다.",
+      "caption": "깃발 4장 이어붙인\n대형 깃발",
+      "imagePrompt": "An old sewing machine in a small 1990s neighborhood laundry shop stitching together large plain yellow and blue flag fabric, warm window light, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep009/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 4.96,
+      "narration": "울산 회원들까지 열한 명, 유공을 응원합니다.",
+      "caption": "울산에선 유공 응원\n총 11명",
+      "imagePrompt": "A small group of about eleven fans seen from behind holding up a big flag on a pipe pole in a crowded old concrete stadium on a sunny afternoon, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep009/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 4.38,
+      "narration": "돌아온 건 시끄럽다, 앉으라는 야유였죠.",
+      "caption": "\"시끄러!\n앉아라!\"",
+      "imagePrompt": "A big drum and drumsticks lying abandoned on concrete stadium steps in harsh afternoon sun, blurred crowd of seated spectators in the background, melancholic mood, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep009/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 5.2,
+      "narration": "결과는 2대3 패배, 다음 날엔 텃세 기사까지.",
+      "caption": "2:3 패배\n'텃세' 기사",
+      "imagePrompt": "A folded vintage 1990s sports newspaper on a bus seat with blurred unreadable pages, late afternoon light through the window, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep009/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 6.11,
+      "narration": "포항에선 포항을 응원! 처음 본 전용구장에 넋을 잃었죠.",
+      "caption": "포항에선 포항 응원\n첫 전용구장",
+      "imagePrompt": "A compact football-only stadium with steep stands close to a lush green pitch glowing under floodlights at dusk, seen from the entrance tunnel with silhouettes of fans in awe, centered wide shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep009/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 4.26,
+      "narration": "이후 깃발을 펼쳐 들고 서서 응원했다고 하죠.",
+      "caption": "깃발을 펼치고\n일어선 응원",
+      "imagePrompt": "Several fans seen from behind standing and holding the four corners of a large plain flag stretched above their heads in a floodlit stand at night, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep009/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.79,
+      "narration": "스탠딩 응원의 시작, 바로 이 하루였을까요?",
+      "caption": "스탠딩 응원\n시작은 이날?",
+      "imagePrompt": "A modern packed stadium stand at night with thousands of fans standing and raising scarves seen from behind, floodlights and light haze, epic wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep009/assets/s10.jpg"
+    }
+  ]
+}

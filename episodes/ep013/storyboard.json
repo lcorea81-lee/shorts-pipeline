@@ -1,0 +1,98 @@
+{
+  "episodeId": "ep013",
+  "title": "",
+  "fps": 30,
+  "visualStyle": "Epic cinematic sports photography, night stadium under bright floodlights, deep blue white and red color palette, confetti and flare smoke haze, dramatic rim lighting, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.15,
+      "narration": "수원삼성이 돌아왔습니다. 그것도 우승 트로피를 들고!",
+      "caption": "수원삼성\nK리그2 우승!",
+      "imagePrompt": "A silver championship trophy raised high by anonymous hands in the center of a floodlit stadium, blue and white confetti raining down, low-angle shot, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep013/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.62,
+      "narration": "2023년, 창단 첫 강등. 모두가 충격에 빠졌죠.",
+      "caption": "2023년\n창단 첫 강등",
+      "imagePrompt": "A lone fan in a plain blue scarf seen from behind sitting with head down in an emptying stadium stand at night, cold blue light and drizzle, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep013/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 2.53,
+      "narration": "그리고 2부에서 보낸 세 번의 시즌.",
+      "caption": "2부에서\n세 시즌",
+      "imagePrompt": "Football players in plain blue kits seen from behind training on a muddy pitch in grey rain, determined posture, overcast light, wide shot centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep013/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 4.29,
+      "narration": "2026년, 이정효 감독과 함께 다시 일어섰습니다.",
+      "caption": "이정효호\n2026 시즌",
+      "imagePrompt": "A football coach in a dark coat seen from behind standing at the touchline with arms crossed, players in plain blue kits warming up under floodlights ahead, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep013/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 4.06,
+      "narration": "11월 8일, 마침내 1부 승격을 확정합니다.",
+      "caption": "11월 8일\n1부 승격 확정",
+      "imagePrompt": "Players in plain blue kits seen from behind jumping together in celebration at the final whistle, bright floodlights and blue smoke flares in the stands, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep013/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 6.2,
+      "narration": "그리고 11월 21일, 수원월드컵경기장. 경남을 3대 1로 꺾습니다.",
+      "caption": "11.21 빅버드\n경남전 3-1",
+      "imagePrompt": "Aerial view of a large bowl-shaped football stadium at night packed with fans holding blue and white flags, brilliant floodlights over the green pitch, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep013/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 3.97,
+      "narration": "김주찬이 1골 1도움, 루이스가 멀티골을 터뜨렸죠.",
+      "caption": "김주찬 1골 1도움\n루이스 멀티골",
+      "imagePrompt": "A football striking the back of the net in a blur of motion, net rippling, goalkeeper diving in silhouette, floodlit night, dynamic close-up centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep013/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 4.39,
+      "narration": "승점 69점, 남은 경기와 상관없이 우승 확정!",
+      "caption": "승점 69\n조기 우승 확정",
+      "imagePrompt": "A massive crowd of fans seen from behind waving giant blue white and red flags under exploding confetti, golden floodlight haze, centered wide shot with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep013/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 5.59,
+      "narration": "이정효 감독은 서로 다른 두 팀으로 K리그2를 제패한 첫 감독이 됐습니다.",
+      "caption": "두 팀으로 K리그2\n제패한 첫 감독",
+      "imagePrompt": "A football coach seen from behind raising both fists toward cheering stands under floodlights, blue confetti in the air, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep013/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 6.48,
+      "narration": "2027년, 수원은 다시 1부 무대에 섭니다. 블루윙즈의 귀환, 함께 기대해요!",
+      "caption": "2027 K리그1\n블루윙즈의 귀환",
+      "imagePrompt": "A pair of large blue wings made of light rising above a floodlit stadium into the night sky, fans silhouetted below, epic wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep013/assets/s10.jpg"
+    }
+  ]
+}

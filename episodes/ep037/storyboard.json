@@ -1,0 +1,139 @@
+{
+  "episodeId": "ep037",
+  "title": "2027 광주FC\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.08,
+      "narration": "강등 직전에서 살아난 광주, 이번 겨울엔 지켜낼 수 있을까요?",
+      "caption": "기적의 잔류,\n이제 지킬 차례",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "잔류 이후 첫 이적시장"
+      ],
+      "imagePrompt": "Wide shot of an empty football stadium with a large rocky-topped green mountain rising behind it, a flat rectangular banner hanging from the stands showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, an empty coach's dugout chair in the foreground, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep037/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 5.97,
+      "narration": "광주는 올 시즌 정규리그 최하위로 승강 플레이오프까지 떨어졌습니다.",
+      "caption": "정규리그\n최하위",
+      "summaryPoints": [
+        "K리그1 12위",
+        "FIFA 제재로 상반기 등록 금지"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: golden yellow shirt with navy blue side panels, navy collar and thin maroon piping, golden yellow shorts and socks, plain shirt backs with large maroon numbers only, no names, no sponsor text, no other lettering, sitting on the grass of a sunlit pitch with heads bowed after a match, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a flat banner in the half-empty stands, bright blue sky with drifting clouds, quiet melancholy wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep037/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 6.34,
+      "narration": "서울 이랜드와의 이차전, 연장 끝에 역전승을 거두며 잔류에 성공했습니다.",
+      "caption": "연장 역전승,\n극적 잔류",
+      "summaryPoints": [
+        "합계 3-2 (12월 12일)",
+        "아이데일 연장 역전골"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: golden yellow shirt with navy blue side panels, navy collar and thin maroon piping, golden yellow shorts and socks, plain shirt backs with large maroon numbers only, no names, no sponsor text, no other lettering, jumping and running toward roaring supporters in celebration, arms raised, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a flat banner in the stands, confetti in the sunlight, bright blue sky with towering white clouds, ecstatic dynamic wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep037/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.15,
+      "narration": "이정규 감독은 선수가 스물두 명뿐이라 자체 경기도 못 했다고 털어놨습니다.",
+      "caption": "선수 22명,\n자체 경기 불가",
+      "summaryPoints": [
+        "이정규 감독 첫 시즌",
+        "\"10년 치 경험한 듯\""
+      ],
+      "imagePrompt": "A small handful of football players in plain grey training bibs scattered across a huge empty sunlit training pitch, seen from behind, faces not visible, a coach seen from behind watching from the touchline with a clipboard, cones and a few round black-and-white soccer balls, green mountains and bright blue sky with towering clouds, lonely wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep037/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.73,
+      "narration": "잔류 싸움 중에 선수 이적 얘기가 나와 기분이 나빴다는 작심 발언도 했습니다.",
+      "caption": "\"이적 얘기,\n기분 나빴다\"",
+      "summaryPoints": [
+        "잔류 확정 직후 발언",
+        "선수 보호 호소"
+      ],
+      "imagePrompt": "A middle-aged football coach seen from behind wearing a club training jacket in navy blue with golden yellow trim, matching the colors of the jersey in the first reference image, with the club crest from the second reference image, reproduced accurately, printed on the back and no other lettering, standing alone on the touchline with fists clenched, looking at his players on the sunlit pitch, long shadow on the grass, warm afternoon light, gentle breeze, emotional medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep037/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 5.92,
+      "narration": "구단에는 영입 요청서를 냈고, 잡아야 할 에프에이 선수들도 있다고 밝혔습니다.",
+      "caption": "영입 요청서\n제출",
+      "summaryPoints": [
+        "예산 맞춰 보강 준비",
+        "FA 잔류 요청"
+      ],
+      "imagePrompt": "Close-up of a neat stack of blank papers and a fountain pen on a wooden desk beside a window, the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, embossed on a folder, a sunlit stadium pitch and a green mountain visible through the window, warm golden light, soft breeze moving a curtain, no readable text",
+      "motion": "zoom-out",
+      "mediaPath": "ep037/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.2,
+      "narration": "하지만 에프에이 공격수 신창무는 포항행에 가까워졌다는 보도가 나왔습니다.",
+      "caption": "신창무\n포항행 보도",
+      "summaryPoints": [
+        "FA 왼발 공격수",
+        "스포츠서울 단독(12/16)"
+      ],
+      "imagePrompt": "A footballer seen from behind in a plain grey training top and black shorts, carrying a sports bag over his shoulder, walking along a sunny seaside road toward a distant coastal city with tall steelworks chimneys by the sparkling sea, face not visible, long shadow, gentle sea breeze, bright blue sky with towering clouds, nostalgic wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep037/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.85,
+      "narration": "재정과 관중 문제도 넘어야 할 숙제로 남았다는 지적이 나옵니다.",
+      "caption": "재정·관중\n절벽",
+      "summaryPoints": [
+        "스포츠경향 12/13 보도",
+        "시민구단의 재정 부담"
+      ],
+      "imagePrompt": "A small ceramic piggy bank resting on an empty stadium seat in the foreground, long rows of empty seats with only a few scattered supporters far away, a sunlit green pitch below, bright blue sky with towering white clouds, quiet wistful mood, medium shot, no readable text",
+      "motion": "pan-right",
+      "mediaPath": "ep037/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.8,
+      "narration": "시즌 결산 보도에선 주축 이탈 가능성이 거론됐고, 출처가 불분명한 설로는 박태준 수원행과 바루아 해외 이적설도 돌고 있습니다.",
+      "caption": "주축 이탈설,\n박태준·바루아",
+      "summaryPoints": [
+        "스포츠한국: 주축 이탈 가능성",
+        "설: 박태준 수원행·바루아 해외행",
+        "언론 보도는 미확인"
+      ],
+      "imagePrompt": "Several football players in plain grey training bibs seen from behind as dark silhouettes, walking away in different directions across a sunlit training pitch, faces not visible, long shadows stretching on the grass, a few round black-and-white soccer balls left behind, green mountains and bright blue sky with drifting clouds, bittersweet wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep037/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.38,
+      "narration": "기적의 잔류를 이룬 광주, 이번 겨울 전력을 지켜낼 수 있을지 지켜봐야겠습니다.",
+      "caption": "광주의 겨울,\n지켜보자",
+      "summaryPoints": [
+        "공식 발표 전까지는 루머",
+        "구단 공식 채널 확인"
+      ],
+      "imagePrompt": "Joyful supporters seen from behind in the stands, every single supporter wearing an exact replica of the jersey in the first reference image: golden yellow shirt with navy blue side panels, navy collar and thin maroon piping, golden yellow shorts and socks, plain shirt backs with large maroon numbers only, no names, no sponsor text, no other lettering, two of them holding up a flat rectangular banner with both hands, front side facing the viewer, showing the club crest from the second reference image, reproduced accurately, not mirrored, confetti in the sunlight, a rocky-topped green mountain behind the stadium, bright blue sky with towering white clouds, uplifting wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep037/assets/scene_10.jpg"
+    }
+  ]
+}

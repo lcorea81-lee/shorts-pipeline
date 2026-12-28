@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep032",
+  "title": "1996 하이텔\n부천 응원단 KO패?!",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 11.86,
+      "narration": "천구백구십육 년, 하이텔 축구동에 신문 기사 하나가 올라왔습니다. 제목은 부천 응원단 케이오패. 부천 유공 팬이 기사 형식으로 쓴 응원 후기였죠.",
+      "caption": "부천 팬이 쓴\n신문 기사형 후기",
+      "summaryPoints": [
+        "1996년 PC통신 하이텔",
+        "부천 유공 팬의 응원 후기"
+      ],
+      "imagePrompt": "A young man in a small 1990s bedroom grinning at a bulky old CRT computer monitor glowing with a plain blue screen, a folded sports newspaper with blurred unreadable columns on the desk beside the keyboard, warm afternoon sunlight through the window, white curtains in the breeze, over-the-shoulder medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep032/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 9.54,
+      "narration": "천구백구십오 년엔 축구동 사람들이 함께 유공을 응원했지만, 이듬해 수원이 창단하자 많은 회원이 윙즈로 옮겨 갔습니다.",
+      "caption": "어제의 동료가\n오늘의 상대",
+      "summaryPoints": [
+        "95년엔 함께 유공 응원",
+        "수원 창단 후 윙즈로"
+      ],
+      "imagePrompt": "A small group of young fans standing together in an old concrete stadium stand, half of them turning away and walking off toward the right side carrying rolled-up blue flags while the others watch them go, bright blue sky with towering white clouds, gentle breeze, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep032/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 9.63,
+      "narration": "기사는 목동에서 열린 수원과 부천의 경기를 다뤘습니다. 응원전마저 블루윙즈의 일방적인 케이오승이었다고 적었죠.",
+      "caption": "응원전마저\n수원의 KO승",
+      "summaryPoints": [
+        "목동 수원 대 부천",
+        "'최고 인기구단의 대결'"
+      ],
+      "imagePrompt": "A cartoonish boxing ring set up in the middle of a green football pitch, a cheerful supporter in a blue jersey raising both fists in victory while a deflated rival supporter lies flat on the canvas with swirly eyes, comedic exaggerated style, sunny stadium behind, bright blue sky, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep032/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 8.71,
+      "narration": "경기 한 시간 전부터 푸른 유니폼이 목동을 가득 메웠고, 윙즈는 폭죽과 경적으로 분위기를 휘어잡았다고 하죠.",
+      "caption": "경기 1시간 전부터\n푸른 물결",
+      "summaryPoints": [
+        "폭죽과 경적으로 기선 제압",
+        "쉬지 않는 노래와 구호"
+      ],
+      "imagePrompt": "A cheerful crowd of young supporters filling an old concrete stand, every supporter wearing a short-sleeved football jersey that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no jackets, blowing air horns and setting off small firecracker sparks, blue white red striped flags waving, bright blue sky with towering clouds, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep032/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 8.01,
+      "narration": "반면 부천 응원단은 겨우 서너 명. 목동 단골 뺀질이 아저씨는 관중에게 응원을 강요했다고 적었습니다.",
+      "caption": "부천 응원단은\n단 서너 명",
+      "summaryPoints": [
+        "홈경기인데 3~4명",
+        "뺀질이 아저씨의 응원 강요"
+      ],
+      "imagePrompt": "Only three or four lonely supporters sitting in a vast empty concrete stand, one middle-aged man in a cap seen from behind waving his arms at scattered spectators to make them cheer, long shadows, bright blue sky with white clouds, comedic melancholy feeling, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep032/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 12.1,
+      "narration": "기사는 원인도 짚었습니다. 첫째, 세대교체 실패. 윙즈가 십 대, 이십 대를 끌어모을 때 부천은 축구동은 우리 편이라며 방심했다는 거죠.",
+      "caption": "몰락 원인 하나,\n세대교체 실패",
+      "summaryPoints": [
+        "윙즈는 10대·20대 공략",
+        "\"축구동은 우리 편\" 방심"
+      ],
+      "imagePrompt": "Energetic teenagers and young adults in blue jerseys running up stadium steps to join a growing crowd on one side, while on the other side a few older fans sit relaxed with arms crossed and eyes closed, sunny day, bright blue sky with clouds, split composition wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep032/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 9.91,
+      "narration": "둘째, 회원들의 전향. 플래카드를 들 사람이 없어 지나가던 초등학생에게 들게 했고, 북 치는 사람이 빠지면 대타도 없다고 했습니다.",
+      "caption": "원인 둘,\n회원들의 전향",
+      "summaryPoints": [
+        "플래카드는 초등학생이",
+        "북잡이 대타도 없어"
+      ],
+      "imagePrompt": "A puzzled small elementary school boy with a backpack holding up a long plain banner with no writing on it in an almost empty stand, a lone man beside him beating a big drum, bright blue sky with towering white clouds, warm sunlight, gentle humorous mood, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep032/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 10.84,
+      "narration": "셋째, 소극적인 태도. 관리인이 꽃가루를 뿌리지 말라고 하자, 그 뒤로 두루마리 휴지도 꽃가루도 챙겨 오지 않았다고 꼬집었죠.",
+      "caption": "원인 셋,\n소극적인 태도",
+      "summaryPoints": [
+        "\"꽃가루 뿌리지 마\" 한마디에",
+        "휴지·꽃가루 준비 끝"
+      ],
+      "imagePrompt": "A stern stadium groundskeeper in a cap pointing a finger and scolding, while a few fans in the stand quietly hide paper confetti and toilet paper rolls behind their backs, sunny old stadium, bright blue sky, comedic medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep032/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 9.22,
+      "narration": "기사 끝엔 스포츠 목동 구독신청, 이공공이 다시 이공공이. 자기 팀 응원단을 향한 셀프 디스였던 셈입니다.",
+      "caption": "구독신청\n2002-2002",
+      "summaryPoints": [
+        "신문 이름은 '스포츠 목동'",
+        "부천 팬의 셀프 디스"
+      ],
+      "imagePrompt": "Close-up of hands holding a crisp folded sports newspaper with only blurred unreadable columns and a large photo of a cheering blue crowd, a young man laughing behind it, sunlit room with a bulky old CRT monitor in the background, warm golden light, cozy medium close-up",
+      "motion": "zoom-in",
+      "mediaPath": "ep032/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 10.15,
+      "narration": "패배를 인정하면서도 웃음으로 받아친 이 글엔, 서로 경쟁하며 응원을 즐기던 그 시절 서포터들의 모습이 고스란히 남아 있습니다.",
+      "caption": "웃으며 인정한\n그 시절 응원석",
+      "summaryPoints": [
+        "패배도 웃음으로 받아친 글",
+        "90년대 응원문화의 한 장면"
+      ],
+      "imagePrompt": "Young supporters from two groups, one in blue jerseys and one in plain casual clothes, laughing together and teasing each other on old concrete stadium steps after a match, sharing snacks, golden late afternoon sunlight, towering white clouds, warm friendly wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep032/assets/scene_10.jpg"
+    }
+  ]
+}

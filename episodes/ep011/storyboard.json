@@ -1,0 +1,52 @@
+{
+  "episodeId": "ep011",
+  "fps": 30,
+  "visualStyle": "Cozy cinematic lifestyle photography, cold blue winter light outside contrasted with warm amber light indoors, soft shallow depth of field, clean modern Korean apartment interior, anonymous people with faces not shown, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.02,
+      "narration": "난방비 폭탄, 이 네 가지만 바꿔도 확 줄어듭니다.",
+      "caption": "난방비 폭탄?\n이것만 바꿔도",
+      "imagePrompt": "A person's hands in a thick knit sweater holding a steaming mug in front of a frosted apartment window at dusk, cold blue snowy city outside and warm lamp glow inside, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep011/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 7.17,
+      "narration": "첫째, 실내 온도는 18도에서 20도. 1도만 낮춰도 난방비가 약 7퍼센트 줄어듭니다.",
+      "caption": "실내 18~20도\n1도↓ 약 7%↓",
+      "imagePrompt": "A modern round wall thermostat with a softly glowing blank display being adjusted by a finger, warm cozy living room blurred behind, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep011/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 6.38,
+      "narration": "둘째, 잠깐 외출할 땐 보일러를 끄지 말고 외출 모드로. 식은 집을 다시 데우는 게 더 듭니다.",
+      "caption": "잠깐 외출엔\n끄지 말고 외출모드",
+      "imagePrompt": "A person seen from behind in a winter coat opening the front door of a warm apartment hallway toward a cold snowy outside, a small wall-mounted boiler control panel glowing softly beside the door, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep011/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 6.38,
+      "narration": "셋째, 창문엔 뽁뽁이, 바닥엔 러그. 새는 열만 막아도 체감 온도가 확 달라집니다.",
+      "caption": "창문엔 뽁뽁이\n바닥엔 러그",
+      "imagePrompt": "A large apartment window covered with clear bubble wrap insulation, frosty winter view outside, a thick cream rug on a wooden floor in the foreground with warm afternoon light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep011/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 8.01,
+      "narration": "마지막으로 가습기와 내복. 습도를 올리고 내복을 입으면 훨씬 따뜻하게 느껴집니다. 오늘부터 해보세요!",
+      "caption": "가습기 + 내복\n오늘부터!",
+      "imagePrompt": "A small humidifier releasing gentle mist on a bedside table next to neatly folded thermal underwear and wool socks, warm lamp light in a cozy bedroom at night, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep011/assets/s5.jpg"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep044",
+  "title": "하이텔에서 태어난\n포항 서포터즈",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.71,
+      "narration": "하이텔에 올라온 한 줄. 포항 팬클럽이 없군요. 포항 서포터즈는 여기서 시작됩니다.",
+      "caption": "포항 팬클럽이\n없군요",
+      "summaryPoints": [
+        "1995년 5월 하이텔 축구동",
+        "포항 서포터즈 탄생기"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of young Korean supporters in their twenties wearing football jersey tops with bold vertical red and black stripes, plain with no logos, no lettering and no numbers, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same striped jersey, no other tops, standing proudly on the concrete stand of a compact football-only stadium, raising their fists and cheering, big plain red and black flags waving, the tall chimneys and blast furnaces of a seaside steel mill town far in the background under a bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.47,
+      "narration": "대구의 한 포항 팬이 모집 글을 씁니다. 팬클럽은 최소 다섯 명. 설마 다섯 명도 안 모일까요?",
+      "caption": "최소 다섯 명,\n모입시다!",
+      "summaryPoints": [
+        "1995.5.8 팬클럽 모집 글",
+        "개설 조건은 5명 이상"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young man in a plain t-shirt typing eagerly at a beige CRT computer with a blue text-mode PC chat screen without readable text, a dial-up modem with blinking lights on the desk, a round black-and-white association soccer ball (not an American football) on the floor, open window showing apartment rooftops and green hills, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 8.38,
+      "narration": "그해 여름, 황선홍 팬클럽 황새를 포항 팬클럽으로 넓혀 봤지만, 알고 보니 회원 모두가 황선홍 팬이었죠.",
+      "caption": "회원 전원이\n황선홍 팬",
+      "summaryPoints": [
+        "1995.7 '황새'를 '포항'으로",
+        "1995.8 다시 '황새'로"
+      ],
+      "imagePrompt": "Five young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) sitting in a sunny small room, each happily holding up a plain hand-drawn poster of a white heron flying, laughing together at the realization that they all love the same thing, an electric fan turning, open window with blue summer sky, warm medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.22,
+      "narration": "일 년 뒤 천구백구십육 년 칠월, 그 대구 팬이 다시 나섭니다. 늦은 만큼 더 잘해 나갈 수 있다고 믿습니다.",
+      "caption": "1년 뒤,\n다시 모집",
+      "summaryPoints": [
+        "1996.7.5 다시 쓴 모집 글",
+        "1995년 글쓴이와 같은 회원"
+      ],
+      "imagePrompt": "The same young Korean man, now a year older, in a plain t-shirt sitting at a beige CRT computer with a blue text-mode screen without readable text, rolling up his sleeves with a determined smile, a dial-up modem with blinking lights, a small red and black striped pennant pinned on the wall without lettering, bright summer sunlight through the window, green trees outside, medium close-up",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.64,
+      "narration": "엿새 만에 정식 개설. 회원은 아홉 명, 이름도 없이 그냥 포항이었죠.",
+      "caption": "회원 9명,\n이름은 아직",
+      "summaryPoints": [
+        "1996.7.11 팬클럽 정식 개설",
+        "임시 이름은 그냥 '포항'"
+      ],
+      "imagePrompt": "Nine young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) gathered on a sunny grassy riverside bank, cheering and clapping together around a small blank white flag with no markings tied to a wooden pole, bright blue summer sky with towering white clouds, gentle breeze, warm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.38,
+      "narration": "이름 후보는 여덟 개. 동방불패, 용광로, 레드 웨이브, 그리고 스틸러.",
+      "caption": "후보 8개,\n동방불패도?",
+      "summaryPoints": [
+        "1996.8 팬클럽 이름 투표",
+        "후보 8개 중 2개 골라 투표"
+      ],
+      "imagePrompt": "A group of young Korean men and women in mid-1990s casual clothes in a small sunny clubroom, laughing as they drop folded paper ballots into a plain cardboard box on a table, a dial-up modem and beige CRT computer in the corner, big open window with blue summer sky and white clouds, warm medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.34,
+      "narration": "팔월 중순, 최다 득표는 스틸러. 팀이 포항 스틸러스로 이름을 바꾸기 전이었습니다.",
+      "caption": "팬클럽 이름\n'스틸러'",
+      "summaryPoints": [
+        "1996.8.15 투표 결과 발표",
+        "1997년 팀명 '스틸러스'"
+      ],
+      "imagePrompt": "Young Korean supporters wearing football jersey tops with bold vertical red and black stripes, plain with no logos, no lettering and no numbers, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same striped jersey, no other tops, jumping and hugging with raised arms on the stand of a compact football-only stadium, long paper streamers flying, the steel mill chimneys of the seaside town visible beyond the stadium roof, bright blue sky with towering white clouds, golden sunlight, wide shot from inside the crowd",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.15,
+      "narration": "천구백구십칠 년 가을, 정회원은 스물다섯 명. 올해 안에 서포터로 정식 발족하겠다고 다짐하죠.",
+      "caption": "정회원 25명,\n서포터를 향해",
+      "summaryPoints": [
+        "1997.10 회장 공지",
+        "올해 안 서포터 정식 발족"
+      ],
+      "imagePrompt": "Young Korean fans in mid-1990s casual clothes kneeling on a sunny rooftop, sewing and painting big plain red and black cloth flags by hand, wooden flag poles, paint cans and brushes around them, laundry fluttering in the breeze, seaside town rooftops and distant steel mill chimneys behind, bright blue sky, warm high-angle shot",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 9.26,
+      "narration": "천구백구십팔 년 일월, 이름은 포항 서포터. 하이텔 칠십여 명, 네 개 통신망을 합쳐 백오십여 명이었습니다.",
+      "caption": "1998.1\n포항 서포터",
+      "summaryPoints": [
+        "하이텔 회원 70여 명",
+        "4대 통신망 150여 명"
+      ],
+      "imagePrompt": "A big crowd of young Korean supporters wearing football jersey tops with bold vertical red and black stripes, plain with no logos, no lettering and no numbers, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same striped jersey, no other tops, packed tightly behind the goal on the stand of a compact football-only stadium and filling the frame, countless big plain red and black flags waving, drums beating, summer sun shining, a strip of bright blue sky with towering white clouds at the top, wide shot showing the size of the crowd",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.57,
+      "narration": "하이텔 축구동이 포항 서포터즈를 탄생시킨 어머니였다. 여러분 팀의 시작은 어땠나요?",
+      "caption": "축구동은\n어머니였다",
+      "summaryPoints": [
+        "1999.6 한 회원의 회고",
+        "댓글로 알려 주세요"
+      ],
+      "imagePrompt": "Bright sunny afternoon scene: a young Korean man in a plain t-shirt sitting by an open window beside a beige CRT computer with a blue text-mode screen without readable text, smiling softly as he looks out at a compact football stadium and the seaside steel town in the distance, a folded red and black striped scarf without lettering on the desk, bright blue sky with white clouds, gentle nostalgic medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_10.jpg"
+    }
+  ]
+}

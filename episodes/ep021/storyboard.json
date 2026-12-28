@@ -1,0 +1,86 @@
+{
+  "episodeId": "ep021",
+  "title": "울산HD 2027\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, winter off-season football atmosphere, deep ocean blue palette with warm amber and golden highlights, cool floodlights mixed with soft sunset light, light film grain, anonymous people seen from behind or with blurred faces, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 5.36,
+      "narration": "울산 HD가 구단 역사상 처음으로 외국인 감독을 찾고 있습니다.",
+      "caption": "울산 사상 첫\n외국인 감독?",
+      "summaryPoints": [
+        "2027 새 사령탑 물색",
+        "구단 최초 외국인"
+      ],
+      "imagePrompt": "An empty coach's dugout seat by a floodlit pitch at night, a folded dark blue jacket resting on the seat, dramatic rim light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep021/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.83,
+      "narration": "2026시즌을 3위로 마친 울산은 김현석 감독과 결별했습니다.",
+      "caption": "리그 3위 마감\n김현석 감독 결별",
+      "summaryPoints": [
+        "2026시즌 3위",
+        "체질 개선 선언"
+      ],
+      "imagePrompt": "A man in a dark coat seen from behind walking away down an empty stadium tunnel toward the light, long shadow on the floor, melancholic mood, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep021/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 6.1,
+      "narration": "유럽 우승 경력 감독, 라리가 출신 감독과 면접을 추진 중이라는 보도입니다.",
+      "caption": "유럽·라리가 출신\n감독 면접 추진",
+      "summaryPoints": [
+        "포포투 12/8 보도",
+        "익명 관계자 인용"
+      ],
+      "imagePrompt": "A sleek meeting room with a long table, two empty chairs facing each other, a tactics notebook and a football on the table, warm lamp light, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep021/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 4.94,
+      "narration": "팬들 사이에선 스페인의 파코 로페스 감독 부임설도 돌고 있습니다.",
+      "caption": "팬들 사이\n파코 로페스설",
+      "summaryPoints": [
+        "스페인 출신 감독",
+        "구단 확인 없음"
+      ],
+      "imagePrompt": "A sunny Spanish-style training ground at golden hour with orange cones and a tactics board, palm trees blurred in the background, centered composition with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep021/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 8.94,
+      "narration": "선수 쪽은 커뮤니티 루머뿐입니다. 네게바, 박찬용, 황문기의 이름이 거론되지만 확인된 건 없습니다.",
+      "caption": "커뮤니티 루머\n네게바·박찬용·황문기",
+      "summaryPoints": [
+        "※ 커뮤니티 루머",
+        "언론·구단 확인 전"
+      ],
+      "imagePrompt": "A hand holding a glowing smartphone in a dark room, blue screen light, face out of focus, blurred stadium poster on the wall, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep021/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 6.29,
+      "narration": "감독이 정해져야 영입도 움직입니다. 울산의 첫 외국인 사령탑은 누구일까요?",
+      "caption": "첫 외국인 사령탑\n누가 될까?",
+      "summaryPoints": [
+        "감독 선임이 먼저",
+        "이후 영입 본격화"
+      ],
+      "imagePrompt": "A silhouette of a coach seen from behind standing at the center circle of an empty stadium at dawn, blue sky turning amber, breath vapor in cold air, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep021/assets/s6.jpg"
+    }
+  ]
+}

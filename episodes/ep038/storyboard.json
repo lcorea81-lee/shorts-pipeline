@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep038",
+  "title": "1996 윙즈\n울산 원정 소동",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 8.84,
+      "narration": "표 없이 챔피언결정전에 들어간 윙즈 회원이 있습니다. 따라오라며 길을 터 준 사람은, 수원의 고종수 선수였죠.",
+      "caption": "표 없이 입장?\n길 터 준 고종수",
+      "summaryPoints": [
+        "1996.11 챔프전 1차전 울산",
+        "대구에서 혼자 온 회원"
+      ],
+      "imagePrompt": "At the main stand entrance of an old concrete athletics stadium with a running track, a young Korean professional footballer seen only from behind in a royal blue team training tracksuit, beckoning with his hand to follow him, and a lone young Korean fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), with a backpack, looking surprised and delighted as he follows him past a staff gate and a ticket booth, bright autumn sunlight, bright blue sky with white clouds, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep038/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.38,
+      "narration": "천구백구십육 년 십일월 초, 창단 첫해 수원이 챔피언결정전에 오릅니다. 일차전은 호랑이 굴, 울산 원정이었죠.",
+      "caption": "창단 첫해 챔프전,\n호랑이 굴 울산으로",
+      "summaryPoints": [
+        "전기 울산 vs 후기 수원",
+        "아침 7시 관광버스 출발"
+      ],
+      "imagePrompt": "Early morning at the parking lot of an old Korean stadium, a cheerful group of young Korean fans wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), boarding a white 1990s Korean tour bus, carrying rolled-up blue white and red striped flags and a plain round drum, pale morning sky turning bright blue with white clouds, long soft shadows, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep038/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 10.19,
+      "narration": "울산이 관중에게 막대풍선 이만 개를 나눠 준다는 소식. 윙즈 회원은 코웃음을 칩니다. 그게 응원 도구야? 애들 장난감이지.",
+      "caption": "막대풍선 2만 개?\n애들 장난감이지",
+      "summaryPoints": [
+        "울산, 막대풍선 2만 개 배포",
+        "\"나눠주면 축구장 안간다\""
+      ],
+      "imagePrompt": "Humorous medium close-up of a young Korean fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), smirking and holding up a long inflatable plastic stick balloon pinched between two fingers like a silly toy, behind him the home stand of an old concrete athletics stadium with a running track full of spectators waving thousands of yellow inflatable stick balloons, bright blue sky with white clouds",
+      "motion": "zoom-in",
+      "mediaPath": "ep038/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.4,
+      "narration": "텃세가 심하기로 이름난 울산. 그래서 세운 작전은, 울산의 삼성전자 직원들 틈에 섞여 함께 응원하는 것이었습니다.",
+      "caption": "텃세의 울산,\n작전은 섞여 들기",
+      "summaryPoints": [
+        "안전 위해 삼성 직원과 함께",
+        "구단과 단체관람 협의"
+      ],
+      "imagePrompt": "In the stands of an old concrete athletics stadium with a running track, a small group of young Korean fans wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), sitting squeezed in among many Korean company employees in matching plain navy work jackets, everyone cheering together, the young fans looking relieved, harbor cranes and hills beyond, bright autumn sunlight, bright blue sky, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep038/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 10.24,
+      "narration": "경기장에 도착한 윙즈 특공대. 울산 팬이 반갑게 불렀지만, 무거운 깃발만 꼭 쥔 채 지나칩니다. 적지라 긴장했던 거겠죠.",
+      "caption": "인사도 못 들은\n윙즈 특공대",
+      "summaryPoints": [
+        "울산 팬이 쓴 관람기",
+        "적지라 바짝 긴장"
+      ],
+      "imagePrompt": "Comic medium shot outside an old stadium ticket gate, in the foreground a small group of four young Korean away fans wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), walking stiffly in a tight line, visibly terrified and tense: wide anxious eyes darting sideways, cold sweat drops on their foreheads, clenched jaws, hunched shoulders, clutching heavy rolled-up blue white and red striped flags tightly against their chests with both hands, one of them wearing glasses that are slipping down his nose, while beside them a cheerful local young Korean Ulsan fan wearing an exact replica of the football jersey in the second reference image (copy only the shirt): navy and royal blue vertical stripes with thin white pinstripes, white collar, white sponsor lettering above HYUNDAI across the chest, no numbers, with jeans, grinning broadly and waving his hand high to greet them, and the away fans pretending not to notice him, many local spectators in the background glancing at the away fans, autumn trees, bright blue sky with white clouds",
+      "motion": "pan-left",
+      "mediaPath": "ep038/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.75,
+      "narration": "수원 쪽에서 소북을 나눠 주자 관중석은 아수라장. 네 개씩 챙긴 아이에 옷 속에 숨긴 아이까지, 북소리는 경기 끝까지 멈추지 않았습니다.",
+      "caption": "소북 나눠 주자\n관중석 아수라장",
+      "summaryPoints": [
+        "한 명이 소북 4개씩",
+        "전후반 내내 두두두두"
+      ],
+      "imagePrompt": "Comic chaotic scene in the concrete stands of an old concrete athletics stadium with a running track, excited Korean children and company employees grabbing small hand drums from a cardboard box, one boy happily hugging four little drums, another stuffing a drum under his jacket, drumsticks everywhere, in the foreground a young Korean man in a casual jacket covering his ears with a pained face, bright blue sky with white clouds, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep038/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.61,
+      "narration": "그리고 전반 이십일 분, 조현두의 골. 그런데 울산 팬은 북소리에 정신이 없어, 누가 넣었는지도 몰랐답니다.",
+      "caption": "전반 21분\n조현두 골!",
+      "summaryPoints": [
+        "울산 0-1 수원",
+        "\"누가 넣었는지도 몰라\""
+      ],
+      "imagePrompt": "A football striker seen from behind wearing an exact replica of the football kit in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, matching blue shorts, plain shirt back with a white number only, no lettering, striking a round black-and-white association soccer ball (not an American football) past a diving goalkeeper wearing an exact replica of the goalkeeper kit in the second reference image (copy only the clothing, not the person's face): long-sleeved royal blue goalkeeper shirt with a bold multicolored 1990s geometric pattern of red, yellow, black and white zigzags and checks across the chest and shoulders, white collar, white 'ULSAN' lettering on the chest, goalkeeper gloves, the goalkeeper is an anonymous anime character with an original face, the ball rippling the white goal net, bright blue sky with towering white clouds, golden sunlight, dramatic dynamic action shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep038/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.24,
+      "narration": "기쁨도 잠시. 일본 친구가 보내 준 마리노스 목도리를, 누군가 혼잡한 틈에 목에서 스르륵 가져갑니다.",
+      "caption": "일본에서 온 목도리,\n스르륵 사라지다",
+      "summaryPoints": [
+        "요코하마 마리노스 목도리",
+        "\"나도 당할 줄이야\""
+      ],
+      "imagePrompt": "Comic medium shot in a crowded stadium exit, a young Korean fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), cheering happily with arms raised, while from behind an anonymous hand slyly slips a blue, white and red tricolor knitted football scarf off his neck and he hasn't noticed yet, people pushing around them, golden late-afternoon sunlight, bright sky with white clouds",
+      "motion": "zoom-in",
+      "mediaPath": "ep038/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.33,
+      "narration": "집에 가는 길도 문제. 대구로 가야 하는 회원과 중학생 팬 다섯 명은 경주 톨게이트에서 내려, 지나가는 대구행 버스를 잡아탑니다.",
+      "caption": "경주 톨게이트서\n대구행 버스 잡기",
+      "summaryPoints": [
+        "대구 소녀 팬 5명과 함께",
+        "차비는 회원이 다 냄"
+      ],
+      "imagePrompt": "At a Korean highway toll gate in the late afternoon, a young Korean man wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), standing at the roadside waving both arms to flag down an approaching 1990s Korean express bus, five Korean middle school girls in casual autumn clothes standing behind him and waving too, toll booths and green hills, warm golden sunset light, sky with pink and white clouds, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep038/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 9.54,
+      "narration": "일주일 뒤 수원 이차전은 일 대 삼 패배, 준우승. 그래도 그날 울산 원정은, 웃음 가득한 이야기로 남았습니다.",
+      "caption": "합계 2:3 준우승,\n그래도 남은 이야기",
+      "summaryPoints": [
+        "11월 2차전 수원 1-3",
+        "울산 우승, 수원 준우승"
+      ],
+      "imagePrompt": "Inside a 1990s Korean tour bus at golden hour, young Korean fans wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image (copy only the shirt, not the person's face): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no numbers, worn with their own everyday jeans or cotton trousers (not kit shorts), laughing together, tired but happy, leaning on each other, a drum and rolled-up blue white and red striped flags on the seats, the window showing green hills under a warm glowing sky with white clouds, nostalgic medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep038/assets/scene_10.jpg"
+    }
+  ]
+}

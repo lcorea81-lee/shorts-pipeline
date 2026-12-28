@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep033",
+  "title": "첫 유니폼 받은 날\n쑥스러운 대학로",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.85,
+      "narration": "천구백구십육 년 어느 토요일, 수원 서포터즈가 처음으로 유니폼을 받은 날이 있었습니다.",
+      "caption": "서포터즈가\n유니폼 받은 날",
+      "summaryPoints": [
+        "1996년 어느 토요일",
+        "윙즈의 첫 정식 모임"
+      ],
+      "imagePrompt": "A young man walking down a sunlit Seoul street lined with old brick buildings and ginkgo trees, holding a plastic bag with a folded blue garment inside against his chest and smiling, puddles reflecting the clearing sky after rain, fresh breeze, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep033/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.43,
+      "narration": "매 경기 수원에 모여 목청껏 응원했지만, 제각각인 옷차림은 늘 아쉬움으로 남았습니다.",
+      "caption": "제각각이던\n응원석 옷차림",
+      "summaryPoints": [
+        "매 경기 수원에 모였지만",
+        "통일되지 못한 모습"
+      ],
+      "imagePrompt": "About a dozen young supporters cheering in an old concrete stand, each wearing different mismatched casual clothes in all kinds of colors, waving a blue white red striped flag, bright blue sky with towering white clouds, warm sunlight, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep033/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 9.5,
+      "narration": "구단에서 받아 온 유니폼은 비가 오다 갠 토요일, 대학로의 작은 카페에서 나눠 주기로 했죠. 윙즈의 첫 정식 모임이었습니다.",
+      "caption": "비 갠 토요일,\n대학로 작은 카페",
+      "summaryPoints": [
+        "구단에서 받아 온 유니폼",
+        "윙즈의 첫 정식 모임"
+      ],
+      "imagePrompt": "A narrow side street in a lively 1990s Seoul university neighborhood just after rain, wet pavement shining, sunlight breaking through clouds, a tiny cafe entrance on the second floor of an old building with a blue white red striped flag hanging by the window, young people with folded umbrellas, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep033/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 8.01,
+      "narration": "혜화동 쪽 골목의 카페 크랭크인. 스무 명이 앉기에도 좁아, 이어폰을 낀 채 한참을 헤매고서야 찾았습니다.",
+      "caption": "한참 헤매다 찾은\n카페 크랭크인",
+      "summaryPoints": [
+        "혜화동 방향 골목",
+        "스무 명도 앉기 좁은 곳"
+      ],
+      "imagePrompt": "A young man with earphones from a portable cassette player looking around a maze of small alleys, then spotting a simple flag with three plain horizontal stripes, blue on top, white in the middle, red at the bottom, with no crosses and no other shapes, hanging from a second floor window above a narrow staircase, bright clearing sky, puddles, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep033/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 8.89,
+      "narration": "좁은 계단 위 카페엔 한자 로스토크 응원가가 흘렀고, 한쪽 구석에선 이름을 확인하며 유니폼 봉지를 나눠 줬습니다.",
+      "caption": "이름 확인하며\n나눠 준 유니폼",
+      "summaryPoints": [
+        "카페엔 한자 로스토크 응원가",
+        "구석에서 봉지째 배부"
+      ],
+      "imagePrompt": "Inside a tiny cozy cafe crowded with about twenty young people, one young man at a corner table checking names on a list and handing out plastic bags, one bag opened to show a folded football jersey that is an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, warm sunlight through the window, a small cassette radio on the shelf, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep033/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 7.54,
+      "narration": "야자를 빼먹고 교복 차림으로 달려온 중고생들, 부산에서 올라온 회원까지 모두가 들떠 있었죠.",
+      "caption": "야자 빼먹고 온\n교복 차림 중고생",
+      "summaryPoints": [
+        "부산에서 올라온 회원도",
+        "모두가 들뜬 얼굴"
+      ],
+      "imagePrompt": "Excited Korean middle and high school students in 1990s school uniforms with book bags bursting through the door of a tiny cafe, grinning and out of breath, older members laughing and welcoming them, warm golden light, joyful medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep033/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.43,
+      "narration": "햇빛에 비추면 삼성과 블루윙즈 로고가 은은하게 떠오르는 무늬. 당시로선 처음 보는 유니폼이었습니다.",
+      "caption": "햇빛에 비추면\n로고가 보이는 무늬",
+      "summaryPoints": [
+        "당시로선 처음 보는 원단",
+        "가장 멋진 디자인"
+      ],
+      "imagePrompt": "Close-up of young hands holding up a new football jersey toward the bright window light, the jersey is an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, the fabric shimmering with a subtle tonal woven pattern in the sunlight, an amazed young face behind it, dust motes glowing, warm golden light",
+      "motion": "zoom-in",
+      "mediaPath": "ep033/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.84,
+      "narration": "새 유니폼을 입고 대학로를 걷자니 괜히 쑥스러웠지만, 노래방에선 축구 광고만 나오면 오레 블루윙을 외쳤습니다.",
+      "caption": "유니폼 입고\n쑥스러운 대학로",
+      "summaryPoints": [
+        "괜히 남들 시선이 신경",
+        "노래방에선 \"오레 블루윙\""
+      ],
+      "imagePrompt": "A group of young supporters walking along a busy sunlit 1990s Seoul street, every one of them wearing a short-sleeved jersey that is an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, with jeans, smiling shyly and scratching their heads as passersby glance at them, puddles after rain, bright blue sky with towering clouds, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep033/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.05,
+      "narration": "밤새 게임기로 축구 리그전을 펼치고, 다음 날엔 연세대에서 FC 하이텔과 한판 붙었습니다. 모두 파란 제복의 힘이었죠.",
+      "caption": "밤샘 게임 리그,\n다음 날엔 진짜 축구",
+      "summaryPoints": [
+        "새벽까지 게임기 리그전",
+        "연세대에서 FC 하이텔과"
+      ],
+      "imagePrompt": "Tired but cheerful young men playing football on a university dirt pitch on a bright morning, the team wearing jerseys that are an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, with blue shorts, the other team in white, trees and old campus buildings behind, sunlight and long shadows, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep033/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 9.77,
+      "narration": "나눠 준 유니폼은 수백 장이어도 경기장엔 오십 장이 안 될 때가 많았죠. 그래도 그날의 설렘은 진짜 서포터의 시작이었습니다.",
+      "caption": "유니폼 수백 장,\n경기장엔 50장",
+      "summaryPoints": [
+        "유니폼만 받고 사라진 이들",
+        "남은 사람들이 서포터"
+      ],
+      "imagePrompt": "A small but proud group of about ten young supporters standing together in a big mostly empty concrete stand, every one of them wearing a short-sleeved football jersey that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn as casual fan clothing, not a full kit: no football shorts, no football socks, no football boots, instead long casual trousers that differ per person: dark indigo jeans, light-wash jeans, beige chinos, khaki cotton pants, black jeans, grey cotton trousers, with sneakers, arms around each other's shoulders, raising a blue white red striped scarf, golden late afternoon light, towering white clouds, warm wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep033/assets/scene_10.jpg"
+    }
+  ]
+}

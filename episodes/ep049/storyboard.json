@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep049",
+  "title": "크로아티아 국기를\n흔든 대전 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 8.8,
+      "narration": "대전 시티즌 서포터들이 크로아티아 국기를 흔든 일이 있었습니다. 대전 서포터가, 왜 하필 크로아티아였을까요?",
+      "caption": "대전 서포터가\n크로아티아 국기를?",
+      "summaryPoints": [
+        "1998 대전 서포터의 고백",
+        "\"웃지 못할 일\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Medium-wide shot of a small group of young Korean supporters on an old concrete stadium terrace with a running track, only two of them wearing a football shirt that is an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean sponsor word '동아건설' in large yellow letters across the red chest, absolutely no numbers anywhere, plain shirt backs with no lettering, the rest in their own plain casual t-shirts, one young man proudly waving a large Croatian national flag with a red-and-white checkerboard shield on red, white and blue horizontal stripes high in the wind while his friends look at it, some laughing awkwardly and some scratching their heads, a big bass drum beside them, bright blue sky with towering white clouds, golden sunlight, comical slightly embarrassed mood",
+      "mediaPath": "ep049/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.33,
+      "narration": "시작은 일 년 전. 갓 창단한 대전 시티즌엔 팬클럽이 하나도 없었습니다. 누군가 게시판에 짧게 남기죠. 없으면 만듭시다.",
+      "caption": "팬클럽 없는 새 구단\n\"없으면 만듭시다\"",
+      "summaryPoints": [
+        "1997 창단한 대전 시티즌",
+        "팬클럽은 아직 없음"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Close-medium shot of a young Korean man at night-turned-dawn in a small room typing on a beige CRT computer keyboard, the screen glowing blue without readable text, determined small smile, a window behind him with early sunlight and white clouds over a Korean city, a round black-and-white association soccer ball on the desk, warm cinematic framing",
+      "mediaPath": "ep049/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 8.98,
+      "narration": "그해 여름, 한밭운동장에 육칠십 명이 모입니다. 공주에서 온 중학교 이 학년부터, 예순이 다 된 할아버지까지.",
+      "caption": "중2부터 할아버지까지\n육칠십 명",
+      "summaryPoints": [
+        "1997.8 한밭운동장 첫 모임",
+        "회원 104명 확보"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Wide shot of sixty or seventy Korean people of all ages gathered on the steps of an old concrete stadium in summer, in their own casual 1990s summer clothes, a young teenage student in a school uniform beside a smiling grey-haired grandfather, office workers and university students, everyone raising hands, in the middle a flat rectangular white banner held up by two people, front side facing the viewer, showing the club emblem from the first reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, long shadows, bright blue sky with towering white clouds, warm hopeful mood",
+      "mediaPath": "ep049/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 11.96,
+      "narration": "첫 공식 응원은 부산전. 큰북 두 개, 깃발 세 개. 아깝게 역전패했지만, 한 서포터는 이렇게 씁니다. 부산 간담이 서늘했을 거다.",
+      "caption": "\"부산 간담이\n서늘했을 거다\"",
+      "summaryPoints": [
+        "1997.8 부산전 첫 서포팅",
+        "큰북 2개·대형 깃발 3개"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Medium-wide shot of about fifty young Korean supporters on an old concrete stadium terrace with a running track, every supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean words '대전' and '시티즌' in white letters on the red chest, absolutely no numbers or digits anywhere on the shirts, front or back, plain shirt backs with no lettering, worn with their own jeans, two of them beating two big bass drums with sticks, three large flags waving in the wind: two plain solid crimson-red flags and one white flag showing the club emblem from the second reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, everyone shouting with passion, golden afternoon sunlight, blue sky with towering white clouds",
+      "mediaPath": "ep049/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 11.96,
+      "narration": "그 무렵 대전은 십오 경기 연속 무승. 그래도 관중석의 한 팬은 씁니다. 서포터 덕분에 경기장 분위기가 산다. 아직은 미흡하지만, 희망은 있다.",
+      "caption": "\"미흡하다,\n하지만 희망은 있다\"",
+      "summaryPoints": [
+        "1997.8 15경기 연속 무승",
+        "\"서포터 덕에 분위기가 산다\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Lonely but warm shot of a few young Korean supporters on a half-empty old stadium terrace after a match, the supporters wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean words '대전' and '시티즌' in white letters on the red chest, absolutely no numbers or digits anywhere on the shirts, front or back, plain shirt backs with no lettering, worn with their own jeans, one still beating a big bass drum, others clapping, scattered spectators leaving, a flat rectangular white banner hung flat on the railing, front side facing the viewer, showing the club emblem from the second reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, late afternoon golden light, long shadows, blue sky with clouds, bittersweet determined mood",
+      "mediaPath": "ep049/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 11.21,
+      "narration": "시월엔 정식 모집 공고가 올라옵니다. 모집은 계속됩니다, 지구가 멸망하지 않는 한. 그리고 십이월, 이름을 얻습니다. 사커 레전드.",
+      "caption": "\"지구가 멸망하지\n않는 한\"",
+      "summaryPoints": [
+        "1997.10 서포터 정식 모집",
+        "1997.12 사커 레전드 등록"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Warm medium shot of young Korean football fans in casual 1990s clothes and a middle-aged man in a suit sitting around a table in a small sunny office, shaking hands and smiling, papers without readable text and a round black-and-white association soccer ball on the table, on the wall a flat poster showing the club emblem from the first reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, a window showing a stadium and blue sky with white clouds outside",
+      "mediaPath": "ep049/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 13.07,
+      "narration": "하지만 현실은 가난했습니다. 응원가가 모자라 일본 리그 응원가를 빌려 부르고, 유니폼이 없어 새 회원은 떠났죠. 깃발마저 모자라, 결국 크로아티아 국기까지.",
+      "caption": "응원가도 깃발도\n모자랐다",
+      "summaryPoints": [
+        "응원가 부족, J리그 응원가까지",
+        "유니폼 부족에 떠난 신입"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Humorous warm medium shot inside a small cluttered supporters' room, young Korean supporters sitting on the floor around a cassette player singing from handwritten lyric sheets with no readable text, one opening a nearly empty cardboard box with only two football shirts inside, each shirt an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean sponsor word '동아건설' in large yellow letters across the red chest, absolutely no numbers anywhere, plain shirt backs with no lettering, everyone else in plain casual t-shirts, a broken drumstick and a few small plain flags on the floor, one supporter holding up a large Croatian national flag with a red-and-white checkerboard shield on red, white and blue horizontal stripes with a sheepish grin while others laugh, sunlight through the window, blue sky with white clouds outside",
+      "mediaPath": "ep049/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 12.19,
+      "narration": "그래도 이들은 바다를 건넙니다. 천구백구십팔 년, 청소년 대표팀을 응원하러 태국 치앙마이로. 최악엔 두 명뿐일 수도 있었지만, 일곱 명이 날아갔죠.",
+      "caption": "두 명일 뻔했던\n태국 원정",
+      "summaryPoints": [
+        "1998.10 태국 치앙마이 원정",
+        "서포터 7명, 5박 6일"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Medium-wide shot of seven young Korean supporters in plain red football shirts with no lettering standing on a tropical stadium terrace, palm trees and green hills behind, holding a plain red flag, shouting and clapping toward the pitch, bright tropical sun, blue sky with towering white clouds, hot humid air, passionate mood",
+      "mediaPath": "ep049/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.96,
+      "narration": "다른 팀 팬도 응원을 보냅니다. 구단은 가난해도, 서포터의 열정이 있는 이상 앞날은 어둡지 않다.",
+      "caption": "\"열정이 있는 이상\n어둡지 않다\"",
+      "summaryPoints": [
+        "1998.11 다른 팀 팬의 글",
+        "재정은 열악, 열정은 최고"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Wide shot of a 1990s Korean tour bus driving along a sunny countryside highway, young Korean supporters leaning out of the windows cheering, the supporters wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean words '대전' and '시티즌' in white letters on the red chest, absolutely no numbers or digits anywhere on the shirts, front or back, plain shirt backs with no lettering, worn with their own jeans, one holding a flat rectangular white banner out of the window with both hands, front side facing the viewer, showing the club emblem from the second reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, others waving plain crimson flags, rice fields and green mountains, bright blue sky with towering white clouds, wind and motion, joyful road trip mood",
+      "mediaPath": "ep049/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 11.03,
+      "narration": "그리고 이천 년, 부산 서포터가 씁니다. 파워도, 의욕도, 목소리도 대전 서포터가 제일 잘하더라. 여러분 팀의 첫 응원은 어땠나요?",
+      "caption": "\"목소리는\n대전이 제일\"",
+      "summaryPoints": [
+        "2000.10 부산 서포터의 글",
+        "크로아티아 국기에서 최고 목소리로"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic wide shot of a lively home stand of an old concrete multi-purpose stadium with a running track, a crowd of young Korean supporters raising arms and singing, every supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): deep crimson-red body with a white polo collar, two thin black horizontal lines across the upper chest, white-and-black stripes down the shoulders and sleeves, a wide white horizontal band across the lower half of the shirt divided by three thin black horizontal lines, a small adidas logo on the right chest and a small round club badge on the left chest, the Korean sponsor word '동아건설' in large yellow letters across the red chest, absolutely no numbers or digits anywhere on the shirts, front or back, plain shirt backs with no lettering, worn with their own jeans, big bass drums, plain crimson and white flags waving, in the front row a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club emblem from the second reference image (a smiling cartoon lion giving a thumbs-up inside a green ring with a black-and-white soccer ball behind it, a yellow ribbon reading 'CITIZEN' in red letters) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, confetti in the wind, green hills beyond, brilliant blue summer sky with towering white clouds, golden sunlight, hopeful triumphant mood",
+      "mediaPath": "ep049/assets/scene_10.jpg"
+    }
+  ]
+}

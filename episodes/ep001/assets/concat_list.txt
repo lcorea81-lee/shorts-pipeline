@@ -1,0 +1,2 @@
+file 'C:/shorts-pipeline/episodes/ep001/assets/s1.wav'
+file 'C:/shorts-pipeline/episodes/ep001/assets/s2.wav'

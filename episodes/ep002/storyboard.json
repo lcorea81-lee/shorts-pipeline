@@ -1,0 +1,62 @@
+{
+  "episodeId": "ep002",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 3.64,
+      "narration": "커피가 코드를 짜주는 게 아닙니다.",
+      "caption": "커피가 코드를\n짜주는 게 아니다?",
+      "motion": "zoom-in"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.98,
+      "narration": "우리 뇌는 하루 종일 아데노신이라는 피로 물질을 쌓습니다.",
+      "caption": "뇌에 쌓이는\n피로 물질 아데노신",
+      "motion": "pan-left"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.93,
+      "narration": "카페인은 이 아데노신이 붙을 자리를 먼저 차지해 버립니다.",
+      "caption": "카페인이\n자리를 먼저 차지",
+      "motion": "zoom-out"
+    },
+    {
+      "id": "s4",
+      "durationSec": 4.57,
+      "narration": "그래서 피곤하다는 신호가 뇌에 전달되지 않는 거죠.",
+      "caption": "피곤 신호가\n차단된다",
+      "motion": "pan-right"
+    },
+    {
+      "id": "s5",
+      "durationSec": 5.68,
+      "narration": "여기에 도파민까지 살짝 올라가서 집중력과 의욕이 따라옵니다.",
+      "caption": "도파민 상승\n집중력 업",
+      "motion": "zoom-in"
+    },
+    {
+      "id": "s6",
+      "durationSec": 6.06,
+      "narration": "또 하나, 커피를 내리는 그 몇 분이 머리를 식히는 짧은 휴식이 됩니다.",
+      "caption": "커피 내리는 시간\n= 뇌의 휴식",
+      "motion": "pan-left"
+    },
+    {
+      "id": "s7",
+      "durationSec": 5.17,
+      "narration": "막혔던 버그의 답이 커피 타다가 떠오르는 이유가 바로 이겁니다.",
+      "caption": "버그 해결은\n커피 타다가",
+      "motion": "zoom-out"
+    },
+    {
+      "id": "s8",
+      "durationSec": 5.72,
+      "narration": "단, 하루 네 잔을 넘기면 오히려 집중력이 떨어지니 조심하세요.",
+      "caption": "하루 4잔 넘으면\n역효과 주의",
+      "motion": "zoom-in"
+    }
+  ]
+}

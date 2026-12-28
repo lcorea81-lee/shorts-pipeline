@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep017",
+  "title": "꼴찌 광주FC\n기적의 잔류",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, cold December night stadium under floodlights, vivid yellow and deep red color palette with warm golden highlights, breath vapor in cold air, light film grain, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.39,
+      "narration": "28경기 무승 꼴찌가, 연장에서 살아남았습니다!",
+      "caption": "28경기 무승 꼴찌\n연장 끝 생존!",
+      "summaryPoints": [
+        "정규리그 최하위",
+        "승강PO 극적 잔류"
+      ],
+      "imagePrompt": "Players in plain yellow kits seen from behind leaping together in wild celebration on a floodlit pitch at night, yellow confetti and breath vapor in cold air, low-angle shot, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep017/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 7.68,
+      "narration": "2026년 광주FC. 이정효 감독이 떠나고 이정규 감독이 지휘봉을 잡았습니다.",
+      "caption": "이정효 떠나고\n이정규 체제",
+      "summaryPoints": [
+        "감독 교체",
+        "선수 보강 제약"
+      ],
+      "imagePrompt": "A coach in a dark coat seen from behind standing alone at the edge of a technical area, looking at an empty floodlit pitch, cold mist, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep017/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.45,
+      "narration": "3월부터 9월까지, K리그 역대 최장 28경기 연속 무승.",
+      "caption": "역대 최장\n28경기 연속 무승",
+      "summaryPoints": [
+        "3월~9월 무승",
+        "K리그 역대 최장"
+      ],
+      "imagePrompt": "A lone player in a plain yellow kit seen from behind sitting on the wet grass with head bowed after the final whistle, empty stands and dimming floodlights, cold drizzle, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep017/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 7.41,
+      "narration": "결국 5승 14무 19패, K리그1 12위. 승강 플레이오프로 밀려납니다.",
+      "caption": "5승14무19패\n최하위 12위",
+      "summaryPoints": [
+        "38경기 5승 14무 19패",
+        "승강 PO행"
+      ],
+      "imagePrompt": "A narrow concrete stadium tunnel seen from behind a player in a plain yellow kit, a dim staircase leading up toward a harsh bright pitch, dramatic backlight, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep017/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.66,
+      "narration": "상대는 K리그2 3위 서울 이랜드. 1차전 원정은 1대 1 무승부.",
+      "caption": "1차전 원정\n이랜드와 1-1",
+      "summaryPoints": [
+        "상대: K리그2 3위",
+        "12월 9일 1-1"
+      ],
+      "imagePrompt": "Two rows of players, one in plain yellow kits and one in plain navy kits, seen from behind lining up on a compact city stadium pitch before kickoff, bright floodlights, tense atmosphere, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep017/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 5.87,
+      "narration": "12월 12일 홈 2차전. 후반 16분, 서진석에게 선제골을 내줍니다.",
+      "caption": "후반 16분\n서진석 선제골 허용",
+      "summaryPoints": [
+        "12월 12일 홈 2차전",
+        "0-1 끌려가"
+      ],
+      "imagePrompt": "A goalkeeper in a plain grey kit seen from behind kneeling in the goalmouth as the ball sits in the rippling net, stunned yellow-clad home fans blurred in the stands, floodlit night, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep017/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 6.24,
+      "narration": "강등까지 남은 시간은 단 몇 분. 그런데 후반 추가시간, 기적의 동점골!",
+      "caption": "후반 추가시간\n기적의 동점골!",
+      "summaryPoints": [
+        "합계 2-2 원점",
+        "연장전 돌입"
+      ],
+      "imagePrompt": "A football flying past a diving goalkeeper into the top corner of the net in a blur of motion, net rippling under floodlights, dynamic close-up centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep017/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 6.2,
+      "narration": "연장 전반 3분, 상대 골키퍼의 실수를 가로챈 패스. 아이데일이 마무리합니다!",
+      "caption": "연장 3분\n아이데일 역전골",
+      "summaryPoints": [
+        "GK 패스 실수 가로채",
+        "2-1 역전"
+      ],
+      "imagePrompt": "A player in a plain yellow kit seen from behind sprinting toward the corner flag with arms spread wide, home fans in yellow erupting behind the barrier, floodlit night, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep017/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 6.85,
+      "narration": "결승골의 주인공은 올여름 서울 이랜드에서 온 선수. 친정팀에 비수를 꽂았습니다.",
+      "caption": "친정팀에 꽂은\n잔류의 비수",
+      "summaryPoints": [
+        "여름 이랜드서 이적",
+        "합계 3-2 잔류"
+      ],
+      "imagePrompt": "A section of home fans seen from behind waving yellow scarves and flags above their heads under exploding confetti, golden floodlight haze, wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep017/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 6.24,
+      "narration": "꼴찌에서 살아남은 광주FC. 2027년에도 K리그1에서 만납니다!",
+      "caption": "2027년에도\nK리그1 광주!",
+      "summaryPoints": [
+        "1부 잔류 확정",
+        "2027 반등 도전"
+      ],
+      "imagePrompt": "A single football resting on the center spot of an empty floodlit pitch with warm yellow light washing over the stands, dramatic symmetrical composition, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep017/assets/s10.jpg"
+    }
+  ]
+}

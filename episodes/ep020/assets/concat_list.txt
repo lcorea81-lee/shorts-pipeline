@@ -1,0 +1,6 @@
+file 'C:/shorts-pipeline/episodes/ep020/assets/s1.wav'
+file 'C:/shorts-pipeline/episodes/ep020/assets/s2.wav'
+file 'C:/shorts-pipeline/episodes/ep020/assets/s3.wav'
+file 'C:/shorts-pipeline/episodes/ep020/assets/s4.wav'
+file 'C:/shorts-pipeline/episodes/ep020/assets/s5.wav'
+file 'C:/shorts-pipeline/episodes/ep020/assets/s6.wav'

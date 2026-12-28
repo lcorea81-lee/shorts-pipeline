@@ -1,0 +1,52 @@
+{
+  "episodeId": "ep010",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, cold winter evening stadium atmosphere, deep blue and white color palette with warm floodlight highlights, light film grain, anonymous players with faces turned away or in shadow, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 3.46,
+      "narration": "수원삼성이 노린다는 황재원, 대체 누구일까요?",
+      "caption": "수원이 노린\n황재원, 누구?",
+      "imagePrompt": "A lone football player in a plain blue training jacket seen from behind standing at the mouth of a dark stadium tunnel, bright floodlit pitch glowing ahead, mist in cold air, centered subject with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep010/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.18,
+      "narration": "2002년생 오른쪽 풀백. 대구FC에서 프로에 데뷔했습니다.",
+      "caption": "02년생\n오른쪽 풀백",
+      "imagePrompt": "A young right back in a plain sky blue kit sprinting down the right touchline with the ball at his feet, face blurred by motion, rainy night stadium under floodlights, low side-angle tracking shot, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep010/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.85,
+      "narration": "항저우 아시안게임에선 막내로 주전을 꿰차고 금메달까지 따냈죠.",
+      "caption": "AG 막내 주전\n금메달까지",
+      "imagePrompt": "A shining gold medal on a ribbon held up in a gloved hand against a blurred night stadium with confetti and warm floodlight bokeh, close-up centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep010/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 6.1,
+      "narration": "올 시즌 끝으로 계약 만료. 해외 이적 아니면 수원행이 유력하다는 말이 돌았습니다.",
+      "caption": "계약 만료 FA\n해외냐, 수원이냐",
+      "imagePrompt": "A football player's silhouette standing at a crossroads of two empty stadium corridors, one lit cool blue and one lit warm white, viewed from behind, symmetrical centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep010/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.48,
+      "narration": "그런데 최근엔 대전행 루머까지. 공식 발표 전까진 아무도 모릅니다. 여러분 생각은요?",
+      "caption": "대전설까지 등장\n결말은?",
+      "imagePrompt": "An empty stadium seat row at dusk with a single plain blue scarf draped over one seat, distant floodlights flickering on, moody cinematic lighting, centered subject with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep010/assets/s5.jpg"
+    }
+  ]
+}

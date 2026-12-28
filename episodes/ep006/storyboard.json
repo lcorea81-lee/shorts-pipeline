@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep006",
+  "fps": 30,
+  "visualStyle": "Cinematic photorealistic football supporter culture, deep royal blue, white and red color palette, stadium floodlights with dramatic haze and flare smoke, anonymous fans with faces not distinguishable, no logos, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.5,
+      "narration": "수원의 파란 물결, 그랑블루를 아시나요?",
+      "caption": "수원의 파란 물결\n그랑블루",
+      "imagePrompt": "A massive wave of fans holding blue flags and scarves high in a packed floodlit stand at night, blue haze drifting, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep006/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.82,
+      "narration": "시작은 1995년 12월, PC통신 축구동호회였습니다.",
+      "caption": "1995년 12월\nPC통신에서 시작",
+      "imagePrompt": "A vintage 1990s beige computer with a glowing CRT monitor on a cluttered desk in a dark room, a blue football scarf draped over the chair, warm lamp light, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep006/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.28,
+      "narration": "신생팀 수원을 응원하려 모인 작은 모임이었죠.",
+      "caption": "신생팀 수원을\n응원하던 작은 모임",
+      "imagePrompt": "A small group of young fans seen from behind gathered around a table with hand-painted blue banners and paint cans, warm indoor light, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep006/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 3.9,
+      "narration": "여러 팬클럽이 사이버윙즈로 뭉쳤습니다.",
+      "caption": "팬클럽 통합\n사이버윙즈",
+      "imagePrompt": "Many hands of different people joining together over a blue and white striped scarf, soft dramatic backlight, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep006/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.28,
+      "narration": "이후 이름을 그랑블루로 바꿉니다. 거대한 푸름이란 뜻이죠.",
+      "caption": "그랑블루\n'거대한 푸름'",
+      "imagePrompt": "A vast deep blue ocean surface under soft light rays from above, calm and majestic, centered horizon composition with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep006/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 5.32,
+      "narration": "2001년 빅버드가 완공되자 북쪽 N석에 자리잡았습니다.",
+      "caption": "2001년 빅버드\nN석에 둥지",
+      "imagePrompt": "A modern football stadium with a sweeping curved roof shaped like spread wings, glowing under evening sky, wide exterior centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep006/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 4.31,
+      "narration": "N석의 함성은 K리그 응원 문화를 이끌었죠.",
+      "caption": "K리그 응원 문화를\n이끈 N석",
+      "imagePrompt": "A giant blue and white tifo banner unfurling over an entire stadium stand at night, floodlights cutting through haze, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep006/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 5.87,
+      "narration": "2012년, 하이랜드와 통합해 프렌테 트리콜로가 탄생합니다.",
+      "caption": "2012년 통합\n프렌테 트리콜로",
+      "imagePrompt": "Two large supporter flags, one blue and one tricolor blue white red, crossing each other on poles against a floodlit night sky with smoke, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep006/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 5.56,
+      "narration": "청백적 삼색 전선, 열두 번째 선수가 되겠다는 뜻입니다.",
+      "caption": "삼색 전선\n12번째 선수",
+      "imagePrompt": "A single plain blue football jersey hanging in a dim locker room under a spotlight, back view, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep006/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.6,
+      "narration": "이름은 바뀌어도 수원의 푸른 함성은 계속됩니다.",
+      "caption": "푸른 함성은\n계속된다",
+      "imagePrompt": "Fans seen from behind raising blue scarves toward a bright floodlit pitch as blue smoke rises, epic wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep006/assets/s10.jpg"
+    }
+  ]
+}

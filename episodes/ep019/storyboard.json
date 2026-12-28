@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep019",
+  "title": "2027 전북현대\n루머 vs 공식",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, winter off-season football club atmosphere, deep emerald green and charcoal palette with warm golden highlights, soft overcast light mixed with floodlights, light film grain, anonymous people seen from behind or with blurred faces, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 3.83,
+      "narration": "벤투가 K리그로 돌아왔습니다. 그것도 전북으로.",
+      "caption": "벤투가\nK리그로?",
+      "summaryPoints": [
+        "2027 전북 새 사령탑",
+        "전 국가대표 감독"
+      ],
+      "imagePrompt": "A grey-haired man in a dark winter coat seen from behind walking out of a stadium tunnel toward a green floodlit pitch, dramatic rim light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep019/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 7.36,
+      "narration": "12월 3일, 포르투갈 매체가 먼저 터뜨렸습니다. 벤투가 전북과 계약했다는 보도였죠.",
+      "caption": "시작은\n포르투갈 보도",
+      "summaryPoints": [
+        "12월 3~4일 현지 보도",
+        "계약서 서명설"
+      ],
+      "imagePrompt": "A stack of folded newspapers and a smartphone glowing on a cafe table in Lisbon morning light, shallow depth of field, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep019/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 7.87,
+      "narration": "당시 루머는 3년 계약에 연봉 250만 유로, 우리 돈 약 36억 원이었습니다.",
+      "caption": "루머: 3년\n연봉 250만 유로",
+      "summaryPoints": [
+        "3년 계약설",
+        "연봉 약 36억 원설"
+      ],
+      "imagePrompt": "A fountain pen resting on a blank contract on a dark wooden desk under a warm hanging lamp, moody low-key lighting, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep019/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 6.71,
+      "narration": "그리고 12월 10일, 전북이 공식 발표했습니다. 제11대 사령탑, 파울루 벤투.",
+      "caption": "12월 10일\n공식 발표",
+      "summaryPoints": [
+        "제11대 감독 선임",
+        "구단 공식 발표"
+      ],
+      "imagePrompt": "An empty press conference table with a single microphone and a green tablecloth in a dim room, spotlight from above, centered symmetrical shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep019/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 8.01,
+      "narration": "그런데 계약 기간은 3년이 아닌 2년, 2028년까지입니다. 연봉은 비공개입니다.",
+      "caption": "실제는 2년\n2028년까지",
+      "summaryPoints": [
+        "3년설 → 2년 확정",
+        "연봉은 비공개"
+      ],
+      "imagePrompt": "A desk calendar flipped to a new year page beside a green coffee mug on a dark desk, soft window light, centered composition with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep019/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 7.41,
+      "narration": "포르투갈 코치 네 명도 함께 옵니다. 수석, 전력분석, 골키퍼, 피지컬 코치까지.",
+      "caption": "포르투갈 코치\n4명 동반 합류",
+      "summaryPoints": [
+        "수석·전력분석",
+        "골키퍼·피지컬"
+      ],
+      "imagePrompt": "Four men in dark green training jackets seen from behind standing side by side on a training pitch, tactics board on a tripod nearby, overcast winter light, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep019/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 6.99,
+      "narration": "같은 날, 엉뚱한 루머도 터졌습니다. 이승우가 전북을 떠난다는 이적설이었죠.",
+      "caption": "같은 날 터진\n이승우 이적설",
+      "summaryPoints": [
+        "커뮤니티발 루머",
+        "상대 구단 미특정"
+      ],
+      "imagePrompt": "A young football player in a plain green kit seen from behind sitting alone on a locker room bench, head slightly lowered, cool fluorescent light, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep019/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 6.24,
+      "narration": "근거는 벤투와의 과거 불화설. 하지만 선수 측은 사실무근이라고 일축했습니다.",
+      "caption": "선수 측\n\"사실무근\"",
+      "summaryPoints": [
+        "불화설은 근거 없음",
+        "선수 측 즉각 부인"
+      ],
+      "imagePrompt": "A smartphone face down on a wooden bench next to football boots in a quiet locker room, soft side light, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep019/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 6.66,
+      "narration": "전북도 선수를 팔 생각이 없다고 선을 그었습니다. 선수 영입 발표는 아직 없습니다.",
+      "caption": "전북도 부인\n영입 발표는 아직",
+      "summaryPoints": [
+        "매각 계획 없음",
+        "선수 영입 공식 발표 0"
+      ],
+      "imagePrompt": "An empty green stadium seen from the stands on a grey winter day, rows of empty seats in the foreground, quiet off-season mood, wide centered shot with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep019/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 7.13,
+      "narration": "벤투는 1월 입국해 전지훈련을 지휘합니다. 2027 전북, 반등할 수 있을까요?",
+      "caption": "2027 전북\n반등할까?",
+      "summaryPoints": [
+        "1월 입국·전지훈련",
+        "2026시즌 리그 5위"
+      ],
+      "imagePrompt": "A group of players in green training kits seen from behind jogging on a sunny warm-weather training pitch at golden hour, long shadows, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep019/assets/s10.jpg"
+    }
+  ]
+}

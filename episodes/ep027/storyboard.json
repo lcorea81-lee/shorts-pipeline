@@ -1,0 +1,139 @@
+{
+  "episodeId": "ep027",
+  "title": "2027 울산HD\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.25,
+      "narration": "울산의 겨울, 가장 큰 영입은 선수가 아니라 감독입니다.",
+      "caption": "가장 큰 영입은\n감독?",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "감독 자리부터 공석"
+      ],
+      "imagePrompt": "Wide shot of an empty modern football stadium with blue seats, a large hanging banner showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, an empty coach's dugout chair in the foreground, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep027/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.71,
+      "narration": "울산은 김현석 감독과 올 시즌을 끝으로 결별했습니다.",
+      "caption": "김현석 감독과\n결별 확정",
+      "summaryPoints": [
+        "11월 12일 구단 공식 발표",
+        "상호 합의, 계약 비연장"
+      ],
+      "imagePrompt": "A middle-aged football coach in a plain royal blue club tracksuit with the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored printed large on the back, seen from behind, walking slowly away along the touchline of a sunlit pitch toward the tunnel, long shadow on the grass, warm afternoon light, gentle breeze, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep027/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.15,
+      "narration": "구위였던 팀을 맡아 리그 이위까지 끌어올린 뒤였습니다.",
+      "caption": "9위 팀을\n2위로 올렸다",
+      "summaryPoints": [
+        "2025시즌 9위 팀 부임",
+        "결별 발표 당시 리그 2위"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image seen from the back: plain royal blue shirt with yellow collar and yellow stripes over the shoulders, royal blue shorts and blue socks, celebrating together in front of a cheering crowd waving flags showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, arms raised, yellow and blue confetti in the sunlight, bright blue sky with towering clouds, joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep027/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.59,
+      "narration": "후임 후보로는 일본 대표팀을 이끈 모리야스 하지메 감독이 거론됐습니다.",
+      "caption": "후임 후보설,\n모리야스 감독",
+      "summaryPoints": [
+        "前 일본 대표팀 감독",
+        "구단 \"후보 중 한 명\""
+      ],
+      "imagePrompt": "A neatly folded blue coach's jacket resting on an empty dugout seat beside a tactics board with magnetic pieces, sunlit stadium pitch in the background, soft warm light, gentle breeze, medium close-up, no readable text",
+      "motion": "zoom-in",
+      "mediaPath": "ep027/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 4.43,
+      "narration": "다만 구단은 제안이나 접촉은 없었다고 선을 그었습니다.",
+      "caption": "구단 \"접촉은\n없었다\"",
+      "summaryPoints": [
+        "국내외 후보 명단 검토",
+        "공식 제안·접촉은 없음"
+      ],
+      "imagePrompt": "A quiet club office desk by a bright window, several blank candidate folders spread out next to a closed laptop and a cup of tea, sunlight streaming in, potted plant swaying in the breeze, calm medium close-up, no readable text",
+      "motion": "pan-right",
+      "mediaPath": "ep027/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.94,
+      "narration": "최근엔 잉글랜드 왓퍼드 감독 후보로도 이름이 오르고 있습니다.",
+      "caption": "모리야스,\n왓퍼드행설도",
+      "summaryPoints": [
+        "12월 16일 보도",
+        "유럽행 가능성 주목"
+      ],
+      "imagePrompt": "A charming English town with red brick houses and a small football ground under a bright blue sky with fluffy white clouds, green hedgerows, warm sunlight, gentle breeze, wide establishing shot",
+      "motion": "pan-left",
+      "mediaPath": "ep027/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 3.69,
+      "narration": "선수 쪽 소문은 아직 출처가 불분명합니다.",
+      "caption": "선수 루머는\n출처 불분명",
+      "summaryPoints": [
+        "언론사 표기 없는 정리글",
+        "단독·공식 보도 미확인"
+      ],
+      "imagePrompt": "Many paper airplanes drifting through a bright blue sky above a grassy hill by the sea, some caught by the wind and scattering in different directions, towering white clouds, warm sunlight, wide dreamy shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep027/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.9,
+      "narration": "영입설로는 네게바, 박찬용, 황문기의 이름이 나옵니다.",
+      "caption": "IN 설: 네게바·\n박찬용·황문기",
+      "summaryPoints": [
+        "네게바 영입설",
+        "박찬용 FA 영입설",
+        "황문기(강원) 영입설"
+      ],
+      "imagePrompt": "Three football players in plain grey training bibs seen from behind, standing side by side at the edge of a sunlit pitch looking toward a blue-seated stadium, tall grass and clouds ahead, cinematic wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep027/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.2,
+      "narration": "이탈 후보로는 말컹, 페드링요, 벤지 등 외국인 공격수들이 거론됩니다.",
+      "caption": "OUT 설: 말컹·\n페드링요·벤지",
+      "summaryPoints": [
+        "외국인 공격수 3명",
+        "새 감독 전술 따라 변수"
+      ],
+      "imagePrompt": "Three football players seen from behind wearing an exact replica of the jersey in the first reference image seen from the back: plain royal blue shirt with yellow collar and yellow stripes over the shoulders, royal blue shorts and blue socks, walking down a sunlit stadium tunnel toward a bright open pitch, a large flag on the tunnel wall showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, long shadows on the floor, warm light flooding in, medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep027/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 7.5,
+      "narration": "새 감독이 정해져야 선수 이동도 본격화될 전망입니다. 여러분이 원하는 감독은 누구인가요?",
+      "caption": "새 감독 결정이\n먼저!",
+      "summaryPoints": [
+        "감독 선임 후 개편 본격화",
+        "원하는 감독 댓글로"
+      ],
+      "imagePrompt": "Fans gathered on a grassy hill overlooking a football stadium near the sea, every single person wearing the same outfit: an exact replica of the jersey in the first reference image: royal blue shirt, yellow crew collar, yellow stripes over the shoulders, yellow sponsor logo and yellow brand logo on the chest, thin yellow side piping, matched with royal blue shorts and blue socks, no other clothing styles, blue and yellow scarves, two fans in front holding up a flat rectangular banner with both hands, the banner front side facing the viewer and showing the club crest from the second reference image exactly as it appears there, with the lettering reading correctly left to right, never mirrored or reversed, bright blue sky with towering white clouds, golden sunlight and wind lifting their scarves, wide hopeful shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep027/assets/scene_10.jpg"
+    }
+  ]
+}

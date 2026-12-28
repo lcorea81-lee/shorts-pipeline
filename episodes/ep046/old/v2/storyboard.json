@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep046",
+  "title": "하이텔에서 태어난\n수원 윙즈",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 11.35,
+      "narration": "천구백구십오년 겨울, 하이텔 축구동에 이런 글이 올라옵니다. 아무도 동의 안 하더라도, 저 혼자서라도 수원 팬클럽을 출범시키렵니다.",
+      "caption": "\"저 혼자서라도\n수원 팬클럽을\"",
+      "summaryPoints": [
+        "1995년 12월 하이텔 축구동",
+        "혼자라도 팬클럽 출범 선언"
+      ],
+      "imagePrompt": "A determined young Korean man in a mid-1990s sweater typing alone at a beige CRT computer with a blue text-mode screen without readable text, a dial-up modem blinking on the desk, a small room with a sunny window showing bright blue winter sky and white clouds, fist clenched with resolve, medium close-up",
+      "motion": "zoom-in",
+      "mediaPath": "ep046/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 15.25,
+      "narration": "그해 가을, 삼성의 새 구단 이름이 블루윙즈로 정해지자 축구동이 들썩였죠. 대구의 한 회원은 이렇게 썼습니다. 내년부터 수원을 응원합시다. 저는 이미 미칠 준비가 되어 있습니다.",
+      "caption": "\"저는 이미\n미칠 준비가 됐다\"",
+      "summaryPoints": [
+        "새 구단 이름 블루윙즈",
+        "\"내년부터 수원을 응원합시다\""
+      ],
+      "imagePrompt": "An excited young Korean man in a mid-1990s sweater jumping up from his chair in front of a beige CRT computer, holding up a printed club brochure that shows the crest exactly as in the first reference image (facing the camera, not mirrored), autumn trees and bright blue sky through the window, warm sunlight, dynamic medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep046/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 12.89,
+      "narration": "혼자서라도 하겠다던 글쓴이는 다음 날 다시 씁니다. 우선 우리 셋만으로라도 조촐하게 시작하죠. 구단이 깃발을 안 주면, 자비를 털어서라도 만들어 휘두르겠다고요.",
+      "caption": "\"우리 셋만으로라도\n조촐하게\"",
+      "summaryPoints": [
+        "처음 손든 사람은 세 명",
+        "깃발은 자비로라도 만든다"
+      ],
+      "imagePrompt": "Three mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) sitting on the floor of a small sunny room cutting and sewing a homemade blue, white and red tricolour flag with scissors and fabric, laughing together, plain fabric with no symbols, sunlight streaming through a window with blue sky and clouds, cozy wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep046/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.59,
+      "narration": "다음 날 축구동 송년회에는 수원 구단 직원이 찾아왔습니다. 유럽식 클럽 운영, 축구 전용구장 이야기에 회원들의 눈이 반짝였죠.",
+      "caption": "송년회에 찾아온\n구단 직원",
+      "summaryPoints": [
+        "유럽식 클럽 운영 구상",
+        "축구 전용구장의 꿈"
+      ],
+      "imagePrompt": "A friendly Korean club staff member in a suit and tie standing and explaining with open hands to a group of mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) seated around long tables at a simple 1990s restaurant year-end party, the young men leaning forward with sparkling eyes, plain posters without text, bright winter daylight through large windows with blue sky, warm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep046/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 13.35,
+      "narration": "십이월 말 토요일 밤, 축구동 대화방에 첫 모임이 열립니다. 회원은 다섯 명. 대구, 대전, 인천, 서울. 사는 곳은 달라도 응원할 팀은 하나였습니다.",
+      "caption": "대화방 첫 모임\n회원은 다섯 명",
+      "summaryPoints": [
+        "대구·대전·인천·서울",
+        "사는 곳 달라도 팀은 하나"
+      ],
+      "imagePrompt": "A four-panel split composition showing four different mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) each at a beige CRT computer in different small rooms in different Korean cities, all typing and smiling at the same moment, warm desk lamps, each window showing a different cityscape under bright blue sky with white clouds, symmetrical layout",
+      "motion": "zoom-out",
+      "mediaPath": "ep046/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.89,
+      "narration": "그날 밤, 일곱 회원으로 팬클럽이 공식 출범합니다. 약칭은 윙즈. 이름 앞의 에프씨는 축구클럽이 아니라 팬클럽의 약자였죠.",
+      "caption": "일곱 회원으로\n'윙즈' 출범",
+      "summaryPoints": [
+        "약칭은 '윙즈'",
+        "FC는 팬클럽의 약자"
+      ],
+      "imagePrompt": "Seven mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) crowded around a single beige CRT computer whose screen shows only a plain glowing blue field with no letters or words in a small room, all throwing their arms up and cheering in celebration, one holding a small blue paper flag, confetti of torn paper in the air, sunlight through the window with blue sky and towering white clouds, joyful wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep046/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 13.02,
+      "narration": "출범 공지엔 이런 각오가 적혔습니다. 경기장에선 미친 듯이 응원하고, 온라인에선 게시판을 살찌우겠다. 그리고 마지막 한 줄. 근데 시즌 시작될 때까지 뭘 해야 되나?",
+      "caption": "\"근데 시즌까지\n뭘 해야 되나?\"",
+      "summaryPoints": [
+        "경기장에선 열광적 응원",
+        "온라인 게시판 살찌우기"
+      ],
+      "imagePrompt": "A young Korean man in a mid-1990s padded jacket sitting alone on the empty concrete steps of a big old stadium stand in winter, chin in hand, looking bored and puzzled at the empty pitch, a rolled-up homemade tricolour flag beside him, crisp bright blue sky with fluffy white clouds, warm sunlight, comical wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep046/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 15.49,
+      "narration": "천구백구십육년 일월, 윙즈는 나우누리 팬클럽과 함께 수원 구단을 찾아갑니다. 응원도구 대여, 유니폼, 무료입장 카드까지 약속을 받았고, 두 통신망은 연합 팬클럽으로 손을 잡았습니다.",
+      "caption": "구단 방문,\n연합 팬클럽으로",
+      "summaryPoints": [
+        "응원도구·유니폼·ID카드 약속",
+        "하이텔+나우누리 연합"
+      ],
+      "imagePrompt": "Four mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) sitting across a desk from a friendly Korean club staff member in a shirt and tie in a small stadium office, two of the young men shaking hands across the desk, drums, horns and rolled flags stacked in the corner, big window with bright blue sky and white clouds, warm sunlight, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep046/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 11.82,
+      "narration": "그리고 봄, 첫 홈경기. 넓은 수원 종합운동장 골대 뒤에 모인 건 열 명 남짓이었습니다. 그래도 그날, 윙즈의 첫 단체 응원이 시작됐죠.",
+      "caption": "골대 뒤에\n열 명 남짓",
+      "summaryPoints": [
+        "1996년 봄 첫 홈경기",
+        "윙즈의 첫 단체 응원"
+      ],
+      "imagePrompt": "About ten mid-1990s Korean young men in casual winter clothes (sweaters, padded jackets, jeans) standing together in a nearly empty huge concrete stadium stand behind the goal, waving a homemade blue white red tricolour flag and throwing white toilet paper streamers, beating a drum, vast empty seats around them, green pitch below, bright spring blue sky with towering white clouds, warm sunlight, wide shot from behind the group",
+      "motion": "zoom-out",
+      "mediaPath": "ep046/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 11.49,
+      "narration": "대화방 다섯 명으로 시작한 윙즈는 사이버윙즈, 그랑블루를 거쳐 지금의 프렌테 트리콜로로 이어집니다. 여러분이 처음 수원을 응원한 날은 언제였나요?",
+      "caption": "다섯 명에서 시작해\n지금의 응원석으로",
+      "summaryPoints": [
+        "윙즈→사이버윙즈→그랑블루",
+        "지금의 프렌테 트리콜로"
+      ],
+      "imagePrompt": "A large crowd of young Korean supporters in a sunlit stadium stand, every single supporter wearing the same jersey exactly as in the first reference image, front row holding up a flat rectangular banner with both hands, front side facing the viewer, showing the crest exactly as in the second reference image, not mirrored, blue white red tricolour flags waving, bright blue sky with towering white clouds, warm golden sunlight, plain shirt fronts with no numbers, low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep046/assets/scene_10.jpg"
+    }
+  ]
+}

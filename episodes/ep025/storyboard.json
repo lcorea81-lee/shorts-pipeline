@@ -1,0 +1,139 @@
+{
+  "episodeId": "ep025",
+  "title": "1996 타도LG\n연막탄 사건",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.24,
+      "narration": "천구백구십육 년 유월 십육 일, 안양 경기장에 붉은 연기가 피어올랐습니다.",
+      "caption": "1996.6.16\n안양의 붉은 연기",
+      "summaryPoints": [
+        "슈퍼매치와 지지대더비의 시작점",
+        "타도LG 연막탄 사건"
+      ],
+      "imagePrompt": "Thick red smoke drifting upward over the stands of an old open-air football stadium, the stands completely packed with a huge sellout crowd of about thirty thousand spectators, a small group of young fans in blue, white and red behind the goal, bright summer sky with towering white clouds, dramatic wide establishing shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep025/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.43,
+      "narration": "수원 서포터 삼십여 명이 원정 응원에 나선 날이었죠.",
+      "caption": "수원 서포터\n30여 명의 원정",
+      "summaryPoints": [
+        "윙즈·센슈얼아베·청익",
+        "삼성전자 연수생 2천여 명 관람"
+      ],
+      "imagePrompt": "About thirty young Korean fans in plain blue and white shirts walking together toward a stadium gate with a big drum, the leader holding up a large white flag printed with the navy 'Blue Wings' wing logo from the reference image, flag front side facing the camera so the logo reads correctly and is not mirrored, logo reproduced faithfully from the reference image, sunlit trees and breezy summer afternoon, medium tracking shot",
+      "motion": "pan-right",
+      "mediaPath": "ep025/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 11.72,
+      "narration": "연고지 안양을 두고도 전국 경기장을 옮겨 다니던 안양엘지치타스. 앰프와 치어걸 응원은 경기 집중과 자발적 응원문화를 방해했습니다.",
+      "caption": "떠도는 안양LG치타스,\n앰프·치어걸 응원",
+      "summaryPoints": [
+        "연고지 두고 전국 유랑 경기",
+        "앰프·치어걸이 응원 방해"
+      ],
+      "imagePrompt": "A sunlit stadium with the stands completely packed with a huge sellout crowd of about thirty thousand spectators; huge stacked loudspeakers stand on the running track blasting music toward the stands, while cheerleaders with pom-poms dance in the very front row of the spectator stands; a few young Korean supporters in their twenties in plain blue t-shirts sit among the crowd covering their ears and frowning, unable to focus on the match, bright blue sky with towering white clouds, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep025/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 4.57,
+      "narration": "아이디어는 전날 밤 티비에서 본 유럽 응원문화 방송이었죠.",
+      "caption": "힌트는 전날 본\n유럽 응원문화 방송",
+      "summaryPoints": [
+        "라이벌 엠블럼 종이 찢기",
+        "그리고 홍염"
+      ],
+      "imagePrompt": "A young man sitting on the floor of a small 1990s Korean apartment watching an old CRT television glowing with images of a European stadium, summer night breeze through an open window and curtains, cozy close shot",
+      "motion": "none",
+      "mediaPath": "ep025/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.32,
+      "narration": "홍염이 없어 연막탄을 썼는데, 파란색을 못 구해 빨간색이었습니다.",
+      "caption": "파란색이 없어\n빨간 연막탄",
+      "summaryPoints": [
+        "원래 원했던 건 파란 연기",
+        "구할 수 있던 건 빨간색뿐"
+      ],
+      "imagePrompt": "Close-up of young hands placing a small cardboard box of red smoke canisters tied with string on a sunlit concrete stadium ledge, rolled blue and white flags beside it, the box resting on a blue and white supporter scarf printed with the navy 'Blue Wings' wing logo from the reference image on a white panel, logo reading correctly and not mirrored, empty stands and green grass behind, bright daylight, shallow depth of field",
+      "motion": "zoom-in",
+      "mediaPath": "ep025/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 9.91,
+      "narration": "수원이 일 대 영으로 앞선 하프타임, 전지 네 장에 쓴 타도엘지를 한가운데부터 찢고 나와, 연막탄 달린 깃발을 흔들었습니다.",
+      "caption": "타도LG 전지 찢고\n연막탄 깃발!",
+      "summaryPoints": [
+        "전지 4장 이어 쓴 ‘타도 LG’",
+        "깃발 꼭대기에 연막탄"
+      ],
+      "imagePrompt": "In the stands behind the goal, with the stadium completely packed with a huge sellout crowd of about thirty thousand spectators, Korean supporters in their mid-twenties in 1990s jeans and plain blue or white t-shirts hold up a huge banner made of four large white poster sheets taped together in a two-by-two grid; bold black brush lettering reads Korean '타도' on the top half and a large crimson 'LG' in flowing cursive script on the bottom half; the banner is ripped open down the middle and a supporter in a white t-shirt has burst through the ragged tear with an excited face, waving a tall flagpole whose white flag is printed with the navy 'Blue Wings' wing logo from the reference image, logo not mirrored; a lit red smoke canister is tied to the very top of the flagpole, pouring thick red smoke; bright blue sky with towering white clouds, low-angle shot",
+      "motion": "pan-left",
+      "mediaPath": "ep025/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 4.2,
+      "narration": "후반엔 알라올의 골까지 터지며 이 대 영으로 달아났죠.",
+      "caption": "후반 알라올 골,\n2대0!",
+      "summaryPoints": [
+        "알라올 댄스 세리머니",
+        "원정석은 열광의 도가니"
+      ],
+      "imagePrompt": "A tall football player in a solid blue jersey with a small navy 'Blue Wings' wing logo from the reference image on the left chest, no number on the shirt, celebrating a goal with a joyful dance on a lush green pitch, facing the camera so the chest logo reads correctly and is not mirrored, logo reproduced faithfully from the reference image, small group of fans jumping behind the goal, the stands completely packed with a huge sellout crowd of about thirty thousand spectators in the background, sunlight and drifting clouds, wide action shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep025/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.52,
+      "narration": "연막탄이 꺼져갈 무렵, 불을 끄려고 찢어진 전지를 밟고 있던 그때, 경기장 시큐리티가 달려왔습니다.",
+      "caption": "연막 끄던 중\n시큐리티 출동",
+      "summaryPoints": [
+        "꺼져가는 연막탄 수습",
+        "전지 밟던 중 시큐리티 도착"
+      ],
+      "imagePrompt": "Young Korean supporters in plain blue and white t-shirts stamping on torn white poster paper on the concrete stands to put out a dying red smoke canister, last wisps of red smoke curling up, two stadium security guards in bright yellow vests hurrying up the stairs toward them, the stands completely packed with a huge sellout crowd of about thirty thousand spectators all around them, bright afternoon sunlight and blue sky, medium shot",
+      "motion": "none",
+      "mediaPath": "ep025/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 11.31,
+      "narration": "엘지 홈경기장, 삼성전자 연수생 이천 명 앞에서 찢긴 타도엘지. 마침 엘지그룹 수뇌부까지 경기를 보고 있었으니, 구단이 예민할 만도 했죠.",
+      "caption": "삼성전자 연수생 앞,\n예민해진 LG",
+      "summaryPoints": [
+        "삼성전자 연수생 2천 명 관람",
+        "LG그룹 수뇌부도 관람 중",
+        "법적 대응까지 거론"
+      ],
+      "imagePrompt": "A sunlit stadium with the stands completely packed with a huge sellout crowd of about thirty thousand spectators; one whole section is filled with young Korean company trainees in matching plain white shirts; in a glass VIP box above the stands, several stern older executives in dark suits watch with displeased faces; in the foreground two stadium staff members in crimson jackets frown with crossed arms, bright blue sky with towering white clouds, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep025/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 10.01,
+      "narration": "이듬해부터는 안양 서포터즈도 경기장을 찾아왔죠. 수원과 서울, 수원과 안양, 라이벌의 첫 불씨로 기억되는 날입니다.",
+      "caption": "라이벌의\n첫 불씨",
+      "summaryPoints": [
+        "안양, 서포터에 눈뜨다",
+        "훗날 슈퍼매치·지지대더비로"
+      ],
+      "imagePrompt": "Two groups of fans facing each other across a sunlit stadium packed with tens of thousands of spectators under a vast blue sky with towering white clouds; the left group in blue waves a large white flag printed with the navy 'Blue Wings' wing logo from the first reference image, the right group in crimson waves a large crimson-and-yellow flag printed with the LG shield crest from the second reference image, both flags show their front side facing the camera so the emblems read correctly left-to-right and are not mirrored, both emblems copied exactly from the reference images with identical shapes and lettering, no invented letters or extra words anywhere on the flags, flags billowing in the breeze, epic wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep025/assets/scene_10.jpg"
+    }
+  ]
+}

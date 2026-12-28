@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep030",
+  "title": "하이텔 축구동은\n유공만 응원했나?",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.55,
+      "narration": "1995년 하이텔 축구동, 동대문에서 유공만 응원했을까요?",
+      "caption": "유공만\n응원했을까?",
+      "summaryPoints": [
+        "1995 하이텔 축구동",
+        "동대문운동장 응원"
+      ],
+      "imagePrompt": "A few young fans seen from behind standing in the empty stands of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands, one holding a plain orange flag with no logo, looking out at the pitch, bright afternoon sun, towering white clouds, wide nostalgic shot",
+      "motion": "pan-right",
+      "mediaPath": "ep030/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.62,
+      "narration": "당시 동대문운동장은 유공, 일화, LG 세 팀이 함께 쓰는 홈구장이었습니다.",
+      "caption": "동대문 = 3팀\n공동 홈",
+      "summaryPoints": [
+        "유공·일화·LG",
+        "서울 연고 세 팀"
+      ],
+      "imagePrompt": "Wide aerial view of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands, three plain flags in orange, yellow and red with no logos fluttering on poles above the main stand, busy city streets and old buildings around it, bright summer sky with towering clouds",
+      "motion": "zoom-out",
+      "mediaPath": "ep030/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 6.57,
+      "narration": "축구동이 고른 팀은 유공. 인기도, 팬서비스도 가장 없는 팀이었기 때문입니다.",
+      "caption": "왜 유공?\n인기·팬서비스 0",
+      "summaryPoints": [
+        "가장 인기 없는 팀",
+        "팬서비스도 없던 팀"
+      ],
+      "imagePrompt": "Nearly empty concrete stands of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands, a handful of quiet spectators scattered far apart, a lone plain orange flag draped over a railing, a small group of young fans seen from behind arriving with a drum, long afternoon shadows, warm sunlight, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep030/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 4.76,
+      "narration": "목표는 하나, 응원문화를 팬의 힘으로 만들어 가는 것이었죠.",
+      "caption": "응원문화를\n팬의 힘으로",
+      "summaryPoints": [
+        "축구동의 목표",
+        "응원문화를 팬의 힘으로"
+      ],
+      "imagePrompt": "Several young fans seen from behind standing up together in old concrete stands, raising their arms and singing toward a sunlit pitch, a big plain drum beside them, wind lifting a plain flag, bright blue sky with towering clouds, hopeful low angle shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep030/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.57,
+      "narration": "주말 경기는 운영진이 단체 관람을 공지하고, 평일엔 누구나 번개를 열었습니다.",
+      "caption": "주말은 공지,\n평일은 번개",
+      "summaryPoints": [
+        "주말: 운영진 단체 관람",
+        "평일: 누구나 번개 모임"
+      ],
+      "imagePrompt": "A bulky 1990s beige CRT monitor on a desk by an open window, glowing blue screen with abstract white lines of a text-based online bulletin board, no readable text, a dial-up telephone beside it and a football match schedule calendar pinned on the wall with no readable text, summer breeze moving the curtain, sunlight streaming in, cozy medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep030/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.38,
+      "narration": "그런데 실제로는 거의 모든 경기를 찾아가, 유공이 아닌 팀도 자주 응원했습니다.",
+      "caption": "실제론\n거의 모든 경기",
+      "summaryPoints": [
+        "동대문 거의 전 경기",
+        "유공 아닌 팀도 응원"
+      ],
+      "imagePrompt": "Young fans seen from behind in the stands of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands waving three plain flags in orange, yellow and red with no logos at the same time, cheering happily, bright afternoon sunlight, towering white clouds, lively wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep030/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 7.36,
+      "narration": "1995년 6월 22일엔 5연패에 빠진 LG를 응원하자는 글까지 올라왔습니다.",
+      "caption": "5연패 LG도\n응원하자!",
+      "summaryPoints": [
+        "1995년 6월 22일 게시글",
+        "5연패 중인 LG 응원 제안"
+      ],
+      "imagePrompt": "Close-up of a 1990s CRT monitor glowing blue in a sunlit room, abstract white text lines with no readable text, a hand on a keyboard, a plain red and black scarf with no logo hanging on the chair beside it, warm sunlight and a gentle breeze from the window",
+      "motion": "pan-left",
+      "mediaPath": "ep030/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.52,
+      "narration": "포항을 응원한 날도 있었고, 이 일은 훗날 포항 원정에서 공짜 입장으로 돌아왔죠.",
+      "caption": "동대문 포항 응원\n→ 공짜 입장",
+      "summaryPoints": [
+        "포항도 응원한 기억",
+        "포항 원정 때 무료 입장"
+      ],
+      "imagePrompt": "A smiling middle-aged stadium staff member waving young fans through an open gate of a compact football-only stadium, steel mill chimneys in the distance, the fans seen from behind carrying a plain flag and a drum, golden evening light, pink clouds, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep030/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.24,
+      "narration": "모이는 인원은 개막전이나 결승전에 삼사십 명, 평소엔 스무 명도 안 됐습니다.",
+      "caption": "평소엔\n20명 미만",
+      "summaryPoints": [
+        "개막·결승 30~40명",
+        "평소엔 20명 미만"
+      ],
+      "imagePrompt": "A small cluster of about fifteen young fans seen from behind standing together in the vast empty stands of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands, rows of empty seats all around them, one plain flag and a drum, bright late afternoon sun, towering clouds, very wide shot emphasizing how few they are",
+      "motion": "pan-right",
+      "mediaPath": "ep030/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.71,
+      "narration": "유공만이 아니라, 축구 자체를 응원했던 사람들. 여러분은 어느 팀을 응원하셨나요?",
+      "caption": "유공만이 아닌,\n축구를 응원",
+      "summaryPoints": [
+        "유공만 응원한 건 아니었다",
+        "여러분의 응원팀은?"
+      ],
+      "imagePrompt": "Young fans seen from behind sitting on the top row of the stands of an old 1990s downtown Seoul concrete stadium with a red running track around the pitch and city buildings beyond the stands at golden sunset, a plain flag folded beside them and a drum, the city skyline glowing, the pitch below bathed in warm light, peaceful nostalgic wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep030/assets/scene_10.jpg"
+    }
+  ]
+}

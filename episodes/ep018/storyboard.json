@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep018",
+  "title": "순위 상관없이\n강등된 김천상무",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, cold late-autumn stadium under floodlights, muted military olive green and deep navy palette with soft amber highlights, breath vapor in cold air, light film grain, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.02,
+      "narration": "몇 위를 해도, 무조건 강등되는 팀이 있습니다.",
+      "caption": "몇 위를 해도\n무조건 강등",
+      "summaryPoints": [
+        "2026 김천상무",
+        "순위 무관 강등"
+      ],
+      "imagePrompt": "A lone player in a plain olive green kit seen from behind walking down a dim stadium tunnel toward a bright floodlit pitch, dramatic backlight, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep018/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 2.85,
+      "narration": "바로 군팀, 김천 상무입니다.",
+      "caption": "주인공은\n군팀 김천상무",
+      "summaryPoints": [
+        "국군체육부대 팀",
+        "K리그1 소속"
+      ],
+      "imagePrompt": "A row of players in plain olive green kits seen from behind standing at attention in a line on a floodlit pitch, crisp cold night air, wide symmetrical shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep018/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.92,
+      "narration": "이유는 성적이 아닙니다. 김천시와의 연고 협약이 올해로 끝났기 때문입니다.",
+      "caption": "이유는 성적 아닌\n연고 협약 만료",
+      "summaryPoints": [
+        "김천시 협약 종료",
+        "2026시즌까지"
+      ],
+      "imagePrompt": "An empty stadium seat area with rows of plain folding seats under a single floodlight, a scarf left draped on one seat, cold mist, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep018/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 5.13,
+      "narration": "그래서 2027시즌 K리그1 라이선스를 받지 못했습니다.",
+      "caption": "2027 K리그1\n라이선스 불발",
+      "summaryPoints": [
+        "1부 자격 미발급",
+        "자동 K리그2행"
+      ],
+      "imagePrompt": "A football resting on the edge of a dark wooden conference table under a hanging lamp, papers blurred in the background, moody low-key lighting, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep018/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.43,
+      "narration": "시즌 내내 강등이 정해진 채로 뛰었지만, 상위팀을 잡는 고춧가루 부대였습니다.",
+      "caption": "강등 확정에도\n고춧가루 부대",
+      "summaryPoints": [
+        "상위팀 발목 잡기",
+        "끝까지 투혼"
+      ],
+      "imagePrompt": "A player in a plain olive green kit seen from behind making a sliding tackle on wet grass, spray of water droplets under floodlights, dynamic low-angle action shot centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep018/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 5.5,
+      "narration": "김천시는 9월, 시민구단 전환을 하지 않기로 최종 결정했습니다.",
+      "caption": "김천시\n시민구단 전환 포기",
+      "summaryPoints": [
+        "2026년 9월 결정",
+        "새 구단 창단 없음"
+      ],
+      "imagePrompt": "A quiet small-city stadium exterior at dusk with lights slowly switching off, empty plaza and closed gates, cool blue hour tones, wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep018/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 4.29,
+      "narration": "2027년부터 상무는 연맹이 직접 운영합니다.",
+      "caption": "2027년부터\n연맹 직영 체제",
+      "summaryPoints": [
+        "프로연맹 직접 운영",
+        "연고지는 미정"
+      ],
+      "imagePrompt": "A neatly folded olive green training jersey placed on a locker room bench under a soft overhead light, empty lockers behind, calm atmosphere, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep018/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 4.71,
+      "narration": "그리고 연고지가 바뀌어도, 상무는 K리그2에만 참가합니다.",
+      "caption": "앞으로 상무는\nK리그2에만",
+      "summaryPoints": [
+        "1부 승격 자격 제외",
+        "2부 상시 참가"
+      ],
+      "imagePrompt": "A closed iron gate in front of a brightly lit stadium at night, seen from outside through the bars, the glowing pitch out of reach, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep018/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 5.27,
+      "narration": "한편 K리그1은 2027년부터 14개 팀으로 늘어납니다.",
+      "caption": "K리그1은\n14개 팀으로 확대",
+      "summaryPoints": [
+        "2027시즌부터",
+        "승강 구도 변화"
+      ],
+      "imagePrompt": "An aerial view of a large floodlit football stadium at night surrounded by city lights, vibrant green pitch glowing in the center, wide establishing shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep018/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.71,
+      "narration": "1부 무대를 떠나는 불사조 상무. 여러분은 어떻게 보시나요?",
+      "caption": "1부 떠나는\n불사조 상무",
+      "summaryPoints": [
+        "K리그1 마지막 시즌",
+        "댓글로 의견 주세요"
+      ],
+      "imagePrompt": "Players in plain olive green kits seen from behind waving to a small group of fans in the stands after the final whistle, warm amber floodlight haze, emotional wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep018/assets/s10.jpg"
+    }
+  ]
+}

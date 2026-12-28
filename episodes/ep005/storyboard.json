@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep005",
+  "fps": 30,
+  "visualStyle": "Cinematic photorealistic football imagery, deep royal blue and white color palette, stadium floodlights with dramatic rim lighting, light haze, shallow depth of field, anonymous players with faces not visible, no logos, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.52,
+      "narration": "수원삼성 영입 루머, 강준혁은 누구?",
+      "caption": "수원 영입 루머\n강준혁 누구?",
+      "imagePrompt": "Silhouette of an anonymous football player in a plain blue kit standing in a dark tunnel facing a bright floodlit pitch, backlit with haze, centered subject with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep005/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.4,
+      "narration": "강준혁은 99년생 측면 수비수입니다.",
+      "caption": "99년생\n측면 수비수",
+      "imagePrompt": "An anonymous full-back in a plain kit sprinting along the touchline with the ball, face turned away, floodlit night stadium with blurred crowd, centered side view with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep005/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.43,
+      "narration": "강원에서 34경기 1골 2도움을 기록했죠.",
+      "caption": "강원에서\n34경기 1골 2도움",
+      "imagePrompt": "A football resting on the white touchline of a wet grass pitch under floodlights, droplets glistening, low-angle close-up centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep005/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 5.12,
+      "narration": "K리그1 베스트11 오른쪽 수비수 후보에도 올랐습니다.",
+      "caption": "K리그1 베스트11\n후보",
+      "imagePrompt": "A golden trophy glowing on a dark pedestal with soft spotlight and floating dust particles, deep blue background, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep005/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 4.64,
+      "narration": "왼쪽, 오른쪽 가리지 않는 게 최대 장점.",
+      "caption": "좌우 가리지 않는\n멀티 풀백",
+      "imagePrompt": "Overhead tactical view of a floodlit football pitch with glowing blue lines highlighting both flanks, dramatic night lighting, centered top-down composition with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep005/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 6.49,
+      "narration": "수원은 이정효 감독과 K리그2 우승, 4년 만에 1부로 돌아옵니다.",
+      "caption": "K리그2 우승\n4년 만의 1부 복귀",
+      "imagePrompt": "Blue and white confetti raining over an empty floodlit stadium pitch at night, celebratory atmosphere, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep005/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 5.68,
+      "narration": "하지만 최지묵, 정동윤과 결별하며 측면에 공백이 생겼죠.",
+      "caption": "측면 자원 이탈\n생긴 공백",
+      "imagePrompt": "An empty blue team bench in a quiet stadium at dusk, a single folded jersey left on a seat, moody cool lighting, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep005/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 5.03,
+      "narration": "보도에 따르면 수원은 적지 않은 이적료를 투자했다고 합니다.",
+      "caption": "적지 않은\n이적료 투자?",
+      "imagePrompt": "A pen resting on blank contract papers on a dark wooden desk, a blue football scarf beside it, warm desk lamp with blue shadows, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep005/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 4.09,
+      "narration": "다만 아직 구단 공식 발표 전입니다.",
+      "caption": "아직\n공식 발표 전",
+      "imagePrompt": "A smartphone glowing face up on a stadium seat with a blank bright screen, blurred floodlights in the background, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep005/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 6.71,
+      "narration": "강준혁, 수원 측면의 해답이 될까요? 댓글로 알려주세요!",
+      "caption": "수원 측면의 해답?\n댓글로!",
+      "imagePrompt": "A huge crowd of fans waving blue and white scarves in a packed floodlit stadium at night, faces not distinguishable, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep005/assets/s10.jpg"
+    }
+  ]
+}

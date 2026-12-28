@@ -1,0 +1,190 @@
+{
+  "episodeId": "ep033",
+  "title": "우리의 소원은\n선수 유니폼",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 9.77,
+      "narration": "엑스라지로 받은 유니폼, 머리가 안 들어갑니다. 천구백구십육 년, 수원 서포터즈 윙즈가 처음 유니폼을 받은 날 이야기입니다.",
+      "caption": "XL인데\n머리가 안 들어가",
+      "summaryPoints": [
+        "1996 수원 서포터즈 윙즈",
+        "첫 유니폼을 받던 날"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Comical full-body shot of a young Korean man standing on the concrete steps of an old stadium stand, both feet on the step, wearing jeans and sneakers, pulling a football jersey that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest down over his head but his head is stuck inside the too-small collar so only his messy hair pokes out, both arms stretched up in the sleeves, his whole body including legs clearly visible, two friends beside him doubled over laughing, bright blue sky with towering white clouds, warm sunlight, medium wide shot, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.01,
+      "narration": "시작은 오월 개막전 준비 보고. 유니폼은 물량 확보가 안 돼서, 다음 경기에 열 벌 정도 준다고 했죠.",
+      "caption": "물량 확보가\n안 돼서...",
+      "summaryPoints": [
+        "1996년 5월 초 준비 보고",
+        "다음 경기에 10벌 정도"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "About a dozen young supporters cheering in an old concrete stand, each wearing different mismatched casual clothes in all kinds of colors, waving a blue white red striped flag, bright blue sky with towering white clouds, warm sunlight, wide shot",
+      "mediaPath": "ep033/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 6.1,
+      "narration": "유월 초, 구단과 협의에 나섭니다. 선수단과 똑같은 유니폼을 입고 싶다고요.",
+      "caption": "선수단과\n똑같은 유니폼",
+      "summaryPoints": [
+        "6월 초 구단과 협의",
+        "팀 유니폼을 원해"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Two earnest young Korean men in mid-1990s casual clothes (t-shirts, jeans, caps) sitting across a desk from a friendly middle-aged club staff member in a short-sleeved shirt and tie in a small stadium office, leaning forward and pleading with hands pressed together, an electric fan, big window with sunny blue sky and green trees, medium shot",
+      "mediaPath": "ep033/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 8.06,
+      "narration": "며칠 뒤 회의 결과가 올라옵니다. 그동안 우리의 소원이었던 선수 유니폼, 유월 중순 경기 때 지급!",
+      "caption": "우리의 소원,\n6월 중순 지급!",
+      "summaryPoints": [
+        "6월 초 회의 결과",
+        "6월 중순 경기 때 지급"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Three young Korean men in mid-1990s casual clothes (t-shirts, jeans, caps) crowded around a beige CRT computer with a blue text-mode screen without readable text in a small room, jumping up with both arms raised in joy and shouting, a dial-up modem, sunny window with blue sky and white clouds, energetic medium shot",
+      "mediaPath": "ep033/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.43,
+      "narration": "다음 날엔 스무 벌로 늘었다는 소식. 받는 순서는 경기장에 열심히 온 순서였죠.",
+      "caption": "열심히 온\n순서대로",
+      "summaryPoints": [
+        "곧 20벌로 늘어",
+        "출석 순서로 선정"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "A young Korean man in a mid-1990s t-shirt sitting on old concrete stadium steps, seriously checking names in a small notebook with a pen, a few young Korean men in mid-1990s casual clothes (t-shirts, jeans, caps) peeking over his shoulder nervously hoping to see their names, bright blue sky with towering white clouds, medium shot",
+      "mediaPath": "ep033/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 8.61,
+      "narration": "그런데 유니폼을 판다는 말에 서운한 글도 올라옵니다. 그동안 응원했는데 돈 받고 판다니, 대기업이 짜게 논다.",
+      "caption": "대기업이\n짜게 논다",
+      "summaryPoints": [
+        "6월 중순 회원의 글",
+        "판매 계획에 서운함"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "A young Korean man in a mid-1990s t-shirt sitting at a beige CRT computer with a blue text-mode screen without readable text, pouting with puffed cheeks and a grumpy frown, both of his two hands resting on the keyboard typing hard, exactly two arms, anatomically correct hands, a small piggy bank on the desk, summer afternoon sunlight through the window, comical medium close-up",
+      "mediaPath": "ep033/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 9.4,
+      "narration": "드디어 유월 중순, 수원 대 부천 경기. 열일곱 벌이 지급됐고, 유니폼 입은 윙즈는 스포츠 뉴스에도 나왔습니다.",
+      "caption": "6월 중순,\n17벌 지급",
+      "summaryPoints": [
+        "6월 중순 수원 대 부천",
+        "스포츠뉴스에 윙즈가"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "A small but proud group of about ten young supporters standing together in a big mostly empty concrete stand, every one of them wearing a short-sleeved football jersey that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn as casual fan clothing, not a full kit: no football shorts, no football socks, no football boots, instead long casual trousers that differ per person: dark indigo jeans, light-wash jeans, beige chinos, khaki cotton pants, black jeans, grey cotton trousers, with sneakers, arms around each other's shoulders, raising a blue white red striped scarf, golden late afternoon light, towering white clouds, warm wide shot, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 10.47,
+      "narration": "그날 밤 올라온 글. 오늘 유니폼 입어서 무진장 기분 좋았어요. 평소 입고 싶었던 윙즈 유니폼을 갖게 돼 너무나 고맙다는 글도요.",
+      "caption": "무진장\n기분 좋았어요",
+      "summaryPoints": [
+        "그날 밤 회원 글",
+        "평소 입고 싶던 유니폼"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Close-up of young hands holding up a new football jersey toward the bright window light, the jersey is an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, the fabric shimmering with a subtle tonal woven pattern in the sunlight, an amazed young face behind it, dust motes glowing, warm golden light, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 9.45,
+      "narration": "그리고 새벽에 올라온 또 다른 글. 투엑스라지로 신청했는데 엑스라지를 받았다고요. 엑스라지로 받은 제 유니폼, 작아여.",
+      "caption": "XL로 받은\n제 유니폼.. 작아여",
+      "summaryPoints": [
+        "XXL로 신청했는데",
+        "새벽에 올라온 글"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Comical shot of a tall broad-shouldered young Korean man standing in front of a mirror in his small bedroom at dawn, wearing long blue jeans (no football shorts) and a football jersey that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, but the jersey is clearly two sizes too small: skin-tight across his chest, sleeves squeezing his upper arms, the hem riding up above his belly button showing his stomach, he looks at himself with a sad comical face, soft early morning light, pale blue sky outside the window, medium shot, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 15.07,
+      "narration": "운영진은 공평하게 정리합니다. 먼저 받은 유니폼과 돈 주고 사야 하는 유니폼, 그 값을 나눠 신청자 모두가 오륙천 원 정도로 비슷하게 내도록 했죠. 지방 회원에겐 우편으로 보냈고요.",
+      "caption": "공평하게 나눠\n모두 5~6천 원",
+      "summaryPoints": [
+        "받은 유니폼, 살 유니폼",
+        "값을 나눠 5~6천 원씩"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "A few young Korean men in mid-1990s casual clothes (t-shirts, jeans, caps) around a small table smiling and putting folded paper money without readable text into a plain paper envelope, wrapped parcels tied with string stacked beside them ready for mailing, warm sunlight through the window, cozy medium shot",
+      "mediaPath": "ep033/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 11.72,
+      "narration": "유월 말, 비가 오다 갠 토요일. 대학로의 작은 카페 크랭크인에서 윙즈의 첫 정모가 열렸고, 구단 배려로 원가에 받은 유니폼을 나눠 줬습니다.",
+      "caption": "대학로 첫 정모,\n2차 배부",
+      "summaryPoints": [
+        "6월 말 카페 크랭크인",
+        "원가로 받은 20벌"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "A narrow side street in a lively 1990s Seoul university neighborhood just after rain, wet pavement shining, sunlight breaking through clouds, a tiny cafe entrance on the second floor of an old building with a blue white red striped flag hanging by the window, young people with folded umbrellas, wide shot",
+      "mediaPath": "ep033/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 7.41,
+      "narration": "야자를 빼먹고 교복 차림으로 달려온 중고생, 부산에서 올라온 회원까지 모두가 들떠 있었죠.",
+      "caption": "야자 빼먹고 온\n교복 차림 중고생",
+      "summaryPoints": [
+        "부산에서 올라온 회원도",
+        "모두가 들뜬 얼굴"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Excited Korean middle and high school students in 1990s school uniforms with book bags bursting through the door of a tiny cafe, grinning and out of breath, older members laughing and welcoming them, warm golden light, joyful medium shot",
+      "mediaPath": "ep033/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 7.78,
+      "narration": "그 유니폼을 입고 대학로를 활보합니다. 괜히 쑥스러웠지만, 노래방에선 오레 블루윙을 외쳤죠.",
+      "caption": "유니폼 입고\n대학로 활보",
+      "summaryPoints": [
+        "괜히 남들 시선이 신경",
+        "노래방에선 \"오레 블루윙\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "A group of young supporters walking along a busy sunlit 1990s Seoul street, every one of them wearing a short-sleeved jersey that is an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, with jeans, smiling shyly and scratching their heads as passersby glance at them, puddles after rain, bright blue sky with towering clouds, wide shot, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 6.94,
+      "narration": "다음 날엔 연세대에서 에프씨 하이텔과 한판. 여러분의 첫 유니폼은, 사이즈가 맞았나요?",
+      "caption": "여러분의 첫 유니폼,\n사이즈는?",
+      "summaryPoints": [
+        "다음 날 FC 하이텔과 한판",
+        "댓글로 알려 주세요"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Tired but cheerful young men playing football on a university dirt pitch on a bright morning, the team wearing jerseys that are an exact replica of the football jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, with blue shorts, the other team in white, trees and old campus buildings behind, sunlight and long shadows, wide shot, the jerseys have no number at all on the front or back, plain chest below the logo",
+      "mediaPath": "ep033/assets/scene_14.jpg"
+    }
+  ]
+}

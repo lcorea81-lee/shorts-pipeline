@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep048",
+  "title": "축구 불모지에서\n태어난 초록 함성",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 10.47,
+      "narration": "전북은 역시 축구의 불모지였군. 텅 빈 관중석을 본 누군가는 이렇게 썼습니다. 그런데 그 불모지가, 초록으로 뒤덮입니다.",
+      "caption": "\"전북은 역시\n축구의 불모지\"",
+      "summaryPoints": [
+        "1996.5 하이텔 축구동의 혹평",
+        "불모지에서 태어난 서포터즈"
+      ],
+      "imagePrompt": "Dramatic wide shot of a nearly empty concrete stand of an old multi-purpose stadium with a running track, rows of bare grey benches, a single young Korean fan sitting alone, the fan wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the Korean sponsor word '티뷰론' in large yellow letters across the chest, a small round club badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, holding a small hand-made pennant showing the cartoon mascot from the second reference image (an orange-brown dinosaur in a green shirt kicking a soccer ball), a gust of wind blowing a paper cup across the steps, players tiny on the green pitch far below, green hills beyond, bright blue sky with towering white clouds casting big moving shadows, lonely yet hopeful mood, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 9.4,
+      "narration": "시작은 천구백구십오 년 하이텔 축구동. 우리 전북은 팬클럽 없나? 다른 팀 팬클럽뿐인 게시판에 던진 질문이었죠.",
+      "caption": "우리 전북은\n팬클럽 없나?",
+      "summaryPoints": [
+        "1995.9 축구동 질문 글",
+        "곧 이어진 팬클럽 모집"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young Korean man in a plain white t-shirt sitting at a beige CRT computer with a blue text-mode PC chat screen without readable text, scratching his head with a puzzled smile, a dial-up modem with blinking lights, a round black-and-white association soccer ball on the floor, open window showing green rice paddies and low hills under a bright blue sky, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep048/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 10.7,
+      "narration": "하지만 관중석은 썰렁했습니다. 경기를 본 한 축구팬은 이렇게까지 씁니다. 엄청 썰렁한 관중수, 전북 정신 차려라!",
+      "caption": "썰렁한 관중석,\n\"정신 차려라!\"",
+      "summaryPoints": [
+        "1996.5 썰렁한 홈 관중",
+        "\"역시 축구의 불모지\""
+      ],
+      "imagePrompt": "Wide shot of a half-empty sunny stand of an old concrete multi-purpose stadium with a running track, scattered local spectators in casual 1990s summer clothes, a tiny group of six young Korean fans sitting close together, all six wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the Korean sponsor word '티뷰론' in large yellow letters across the chest, a small round club badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, two of them holding a flat rectangular white banner held up with both hands, front side facing the viewer, showing the cartoon mascot from the second reference image (an orange-brown dinosaur in a green shirt kicking a soccer ball) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, looking hopeful, green hills and a blue sky with big white clouds beyond, gentle wind",
+      "motion": "pan-right",
+      "mediaPath": "ep048/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.63,
+      "narration": "일 년이 지나도 마찬가지. 전북인들 모이자, 비록 다섯에서 일곱 명뿐이겠지만. 그래도 누군가는 손을 들었습니다.",
+      "caption": "다섯에서 일곱 명,\n그래도 모이자",
+      "summaryPoints": [
+        "1997.7 \"5~7명뿐이겠지만\"",
+        "1997.10 서포터 공식 모집"
+      ],
+      "imagePrompt": "Low-angle shot of six young Korean friends standing in a circle on a sunny grassy hill overlooking an old stadium, all six wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the Korean sponsor word '티뷰론' in large yellow letters across the chest, a small adidas logo on the right chest and a small club crest on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, each one raising a hand high toward the sky in a pledge, one holding a round black-and-white association soccer ball under his arm, wind blowing their hair and the tall grass, brilliant blue sky with towering white clouds, golden sunlight, hopeful and determined mood",
+      "motion": "zoom-out",
+      "mediaPath": "ep048/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 8.94,
+      "narration": "천구백구십칠 년 십일월 이십구일, 다이노스의 열두 번째 선수가 되겠다는 모임이 이름을 얻습니다. 퍼펙트디노.",
+      "caption": "열두 번째 선수,\n퍼펙트디노",
+      "summaryPoints": [
+        "1997.11.29 퍼펙트디노 시작",
+        "1997.12 축구동 서포터 등록"
+      ],
+      "imagePrompt": "A young Korean woman and man pinning up a large recruitment poster on a sunny university bulletin board, the poster showing the club emblem from the second reference image (a fierce blue-green triceratops head and fist above yellow-red 'DINOS' lettering) large in the center with no other text, both wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the Korean sponsor word '티뷰론' in large yellow letters across the chest, a small adidas logo on the right chest and a small club crest on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, both seen from behind with plain shirt backs, no lettering, no logos and no numbers on the backs, autumn sunlight and a light breeze, ginkgo trees and blue sky behind, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.43,
+      "narration": "구단도 움직였습니다. 경기장 안에 이십 평 사무실, 그리고 유니폼까지 내줬죠.",
+      "caption": "경기장 사무실,\n유니폼까지",
+      "summaryPoints": [
+        "1998 시즌 개막 공식 창단",
+        "종합경기장 20평 사무실"
+      ],
+      "imagePrompt": "Bright sunlit room inside an old concrete stadium building, young Korean supporters happily unpacking cardboard boxes of football shirts and holding them up, the shirts are exact replicas of the shirt in the first reference image: bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the word 'SONATA' in large yellow capital letters across the chest with a small blue 'EF' above it, a small adidas logo and a Hyundai logo on the upper chest, absolutely no numbers on any shirt, the supporters themselves in plain white t-shirts, on the wall a flat rectangular white banner pinned flat to the wall, front side facing the viewer, showing the club emblem from the second reference image (a fierce blue-green triceratops head and fist above yellow-red 'DINOS' lettering) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, rolled flags and a big bass drum in the corner, a window showing the running track and green pitch outside, warm wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep048/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.38,
+      "narration": "응원가도 깃발도 직접 만들었습니다. 남을 따라 하지 말고, 남이 따라 하게 만들자.",
+      "caption": "남이 따라 하게\n만들자",
+      "summaryPoints": [
+        "응원가·구호·깃발 자체 제작",
+        "응원가 다른 팀에도 개방"
+      ],
+      "imagePrompt": "Young Korean supporters sitting on the grass outside a stadium on a sunny day, every supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the word 'SONATA' in large yellow capital letters across the chest with a small blue 'EF' above it, a small adidas logo and a Hyundai logo on the upper chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, painting large flat flags on spread-out white cloth, the finished flag in front facing the viewer showing the club emblem from the second reference image (a fierce blue-green triceratops head and fist above yellow-red 'DINOS' lettering) exactly, not mirrored, one beating a big bass drum with two drumsticks while others sing from handwritten lyric sheets without readable text, paint buckets and brushes around, blue sky with towering white clouds, gentle breeze, overhead wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 13.4,
+      "narration": "어느 날 새벽 세 시, 통신 게시판에 신인 골키퍼가 직접 글을 남깁니다. 퍼펙트 디노 모두 주목, 승전보를 전합니다. 서포터들은 이런 맛에 산다며 기뻐했죠.",
+      "caption": "\"퍼펙트 디노\n모두 주목!\"",
+      "summaryPoints": [
+        "1998.6 선수가 직접 쓴 승전보",
+        "통신에서 만난 선수와 서포터"
+      ],
+      "imagePrompt": "Early dawn in a small Korean room, the first golden sunrise light pouring through the window, a young Korean supporter leaning toward a beige CRT computer screen glowing blue without readable text, the supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the word 'SONATA' in large yellow capital letters across the chest with a small blue 'EF' above it, a small adidas logo and a Hyundai logo on the upper chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, eyes wide and a huge joyful grin, both fists raised in excitement, a goalkeeper glove and a round black-and-white soccer ball on the desk, a small poster on the wall showing the club emblem from the second reference image (a fierce blue-green triceratops head and fist above yellow-red 'DINOS' lettering), pink and gold sky with clouds outside, warm close-medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 12.98,
+      "narration": "안양과의 홈경기, 얼마나 두드렸는지 북이 찢어졌습니다. 북 없이 떠난 수원 원정. 소리는 수원 서포터에게 졌지만, 열정만큼은 그 누구보다 대단했다고 합니다.",
+      "caption": "찢어진 북,\n북 없는 수원 원정",
+      "summaryPoints": [
+        "안양전 홈: 응원하다 북 찢어짐",
+        "수원 원정: 소리 져도 열정은"
+      ],
+      "imagePrompt": "A single vertical image split into two stacked panels separated by a thin clean white horizontal border line, no other text anywhere. In both panels every Jeonbuk supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): bright royal blue body with a large white V-shaped panel across the upper chest and shoulders, a teal-green angular mountain-shaped panel on the lower left front, a small red angular patch on the lower right front, blue collar, yellow cuff bands on the sleeves, the word 'SONATA' in large yellow capital letters across the chest with a small blue 'EF' above it, a small adidas logo and a Hyundai logo on the upper chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey. TOP PANEL: on a sunny concrete home terrace of an old multi-purpose stadium with a running track, a young Korean supporter drumming so hard on a big bass drum that the drumhead rips open, friends around him gasping and laughing, behind them a flat rectangular white banner hung flat on the railing, front side facing the viewer, showing the club emblem from the second reference image (a fierce blue-green triceratops head and fist above yellow-red 'DINOS' lettering) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, green hills behind. BOTTOM PANEL: at a big away stadium, a small group of about ten of these supporters with no drums, shouting with all their might, fists raised, faces full of passion, while across the stadium a huge crowd of home supporters in blue and white shirts waves large plain solid blue flags and plain blue-white striped flags with no symbols, no circles, no national flags, no banners, no signs and no lettering anywhere in the stadium, bright blue summer sky with towering white clouds in both panels, golden sunlight",
+      "motion": "pan-right",
+      "mediaPath": "ep048/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 13.72,
+      "narration": "그리고 매드 그린 보이즈. 이천 년 여름, 원정 온 수원 팬마저 감탄한 초록 연막. 불모지라던 전주는, 그렇게 초록이 됐습니다. 여러분 팀의 응원은 어떻게 시작됐나요?",
+      "caption": "불모지라던 전주,\n초록이 되다",
+      "summaryPoints": [
+        "1999.11 MGB 홈페이지 개설",
+        "2000.7 원정팬도 감탄한 연막"
+      ],
+      "imagePrompt": "Epic wide shot of a packed home stand of an old concrete multi-purpose stadium with a running track, hundreds of young Korean supporters raising their arms and singing, every supporter wearing a football jersey top that is an exact replica of the shirt in the first reference image (copy only the shirt): dark green body with thin yellow vertical pinstripes, yellow collar and yellow sleeve cuffs, a wide yellow V band across the lower chest, white lower body, the word 'SONATA' in white capital letters across the chest with 'EF' above it, small adidas and Hyundai logos and a small shield crest on the upper chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans, everyone in the same jersey, bright green smoke flares billowing into the wind, in the front row a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club emblem from the second reference image (a yellow-and-white striped shield with a red hand, a soccer ball and green 'Dinos' script) exactly as in the reference, not mirrored, lettering reading left to right, no other text on the banner, other plain green and yellow flags waving, green hills and a traditional Korean city beyond, brilliant blue summer sky with towering white clouds, golden sunlight",
+      "motion": "zoom-out",
+      "mediaPath": "ep048/assets/scene_10.jpg"
+    }
+  ]
+}

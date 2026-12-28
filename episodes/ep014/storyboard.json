@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep014",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, late autumn evening stadium under floodlights, deep red and navy blue color palette with warm golden highlights, light haze and film grain, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 3.88,
+      "narration": "수원FC가 1년 만에 K리그1로 돌아옵니다!",
+      "caption": "수원FC\n1년 만의 승격!",
+      "imagePrompt": "Players in plain red and navy kits seen from behind leaping in celebration on a floodlit pitch, red confetti and smoke in the air, low-angle shot, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep014/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.41,
+      "narration": "2025년, 충격의 강등. 수원FC는 2부로 떨어졌습니다.",
+      "caption": "2025년\n충격의 강등",
+      "imagePrompt": "A lone player in a plain red kit seen from behind kneeling on a wet pitch after the final whistle, empty stands and fading floodlights, cold rain, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep014/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 3.5,
+      "narration": "새 시즌, 지휘봉을 잡은 건 박건하 감독.",
+      "caption": "박건하호\n출항",
+      "imagePrompt": "A football coach in a dark navy coat seen from behind walking out of a stadium tunnel toward a bright pitch, dramatic backlight, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep014/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 3.92,
+      "narration": "그는 팬들에게 약속했습니다. 반드시 승격하겠다고.",
+      "caption": "팬들과의 약속\n반드시 승격",
+      "imagePrompt": "A football coach seen from behind facing a stand of fans holding red and navy scarves above their heads, warm floodlight glow, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep014/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 4.9,
+      "narration": "올 시즌 K리그2는 1위와 2위가 1부로 바로 올라갑니다.",
+      "caption": "1·2위\n다이렉트 승격",
+      "imagePrompt": "Two glowing golden staircases rising side by side from a dark football pitch toward a bright sky above a stadium, symbolic and cinematic, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep014/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 4.8,
+      "narration": "11월 21일, 김포 원정. 1대 0, 귀중한 승리.",
+      "caption": "11.21 김포 원정\n1-0 승리",
+      "imagePrompt": "A player in a plain red kit seen from behind raising a fist toward a small section of travelling away fans in red, compact stadium under evening floodlights, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep014/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 4.85,
+      "narration": "그리고 다음 날, 서울 이랜드가 비기면서 2위가 확정됩니다.",
+      "caption": "다음 날\n2위 확정!",
+      "imagePrompt": "A group of fans in red scarves seen from behind cheering in front of a large blurred television screen in a dim room, warm lamp light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep014/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 2.71,
+      "narration": "강등 1년 만의 다이렉트 승격!",
+      "caption": "강등 1년 만\n다이렉트 승격",
+      "imagePrompt": "Red and navy flares and confetti exploding above a packed stand of fans seen from behind, golden floodlight haze, wide shot centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep014/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 3.6,
+      "narration": "박건하 감독은 약속을 지킬 수 있어 기쁘다고 말했죠.",
+      "caption": "약속을\n지켰다",
+      "imagePrompt": "A football coach seen from behind applauding toward cheering stands under floodlights, red confetti drifting down, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep014/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 7.22,
+      "narration": "우승팀 수원삼성과 함께 동반 승격. 2027년, 1부에서 수원 더비가 다시 열립니다!",
+      "caption": "수원 동반 승격\n1부 수원 더비",
+      "imagePrompt": "Two groups of fans seen from behind on opposite stands of a floodlit stadium, one side waving red and navy flags and the other side blue and white flags, epic wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep014/assets/s10.jpg"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "episodeId": "ep026",
+  "title": "2027 FC서울\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.99,
+      "narration": "FC서울의 겨울 이적시장, 확인된 소식은 단 하나뿐입니다.",
+      "caption": "확인된 소식은\n단 하나뿐?",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "보도로 확인된 건 1건"
+      ],
+      "imagePrompt": "Wide shot of an empty modern football stadium with black and red seats, a large hanging banner showing only the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, a single football resting on the center spot, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep026/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 5.45,
+      "narration": "열일곱 살 미드필더 정하원이 덴마크 미트윌란행을 앞두고 있습니다.",
+      "caption": "17세 정하원,\n덴마크행 임박",
+      "summaryPoints": [
+        "187cm 수비형 미드필더",
+        "행선지: 덴마크 미트윌란"
+      ],
+      "imagePrompt": "A tall teenage football player wearing an exact replica of the jersey in the first reference image: black shirt with the subtle tonal pattern, thin vertical red pinstripes down the right side of the chest, red V-collar and red cuffs, the white sponsor logo across the chest and the small brand logo, matched with plain black shorts with red side trim, with the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored on the chest exactly where it sits in the first reference image, standing on a sunlit training pitch looking toward the distant horizon with determination, breeze moving his hair, lush green grass and fluffy clouds, medium full-body shot from a slight low angle, front-facing",
+      "motion": "pan-right",
+      "mediaPath": "ep026/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.5,
+      "narration": "덴마크 매체 캄포는 양 구단이 사전 합의 직전이라고 단독 보도했습니다.",
+      "caption": "현지 매체\n\"사전 합의 직전\"",
+      "summaryPoints": [
+        "덴마크 매체 캄포 단독",
+        "세부 조건 조율 중"
+      ],
+      "imagePrompt": "A cozy Scandinavian seaside town street with colorful wooden houses, a newspaper stand with blank folded newspapers, seagulls in a bright blue sky, warm sunlight and gentle sea breeze, eye-level street shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep026/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 7.13,
+      "narration": "다만 피파 규정상 만 열여덟 살이 되는 내년 삼월 말 이후에야 이적이 가능합니다.",
+      "caption": "만 18세 이후,\n내년 3월 말부터",
+      "summaryPoints": [
+        "FIFA 미성년 이적 제한",
+        "2027년 3월 30일 이후 가능"
+      ],
+      "imagePrompt": "Close-up of a wall calendar hanging on a sunlit wooden clubhouse wall, a hand-drawn red circle on one date, spring cherry blossom branch visible through an open window, soft golden light, shallow depth of field, no readable text",
+      "motion": "zoom-out",
+      "mediaPath": "ep026/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 2.85,
+      "narration": "구단의 공식 발표는 아직 없습니다.",
+      "caption": "구단 공식 발표\n아직 없음",
+      "summaryPoints": [
+        "FC서울 공식 확인 전",
+        "합류 시점도 미정"
+      ],
+      "imagePrompt": "A quiet club office desk by a bright window, an unsigned contract folder and a fountain pen resting on it, sunlight streaming in, potted plant swaying in the breeze, calm medium close-up",
+      "motion": "pan-left",
+      "mediaPath": "ep026/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.06,
+      "narration": "그 밖의 이름들은 출처가 불분명한 설에 가깝습니다.",
+      "caption": "나머지는\n출처 불분명한 설",
+      "summaryPoints": [
+        "언론사 표기 없는 정리글",
+        "공식·단독 보도 미확인"
+      ],
+      "imagePrompt": "Many paper airplanes drifting through a bright blue sky above a grassy hill, some caught by the wind and scattering in different directions, towering white clouds, warm sunlight, wide dreamy shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep026/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.5,
+      "narration": "영입 후보로는 나상호, 박태준, 엔도 와타루의 이름이 거론됩니다.",
+      "caption": "IN 설: 나상호·\n박태준·엔도",
+      "summaryPoints": [
+        "나상호 (파지아노 오카야마)",
+        "박태준 (광주FC)",
+        "엔도 와타루 (리버풀)"
+      ],
+      "imagePrompt": "Three football players standing side by side at the edge of a sunlit pitch, all wearing the black home jersey with thin vertical red pinstripes running down the left half, red collar and red cuffs, exactly as in the first reference image, no sponsor text with the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored on the left chest, strong golden rim light from the side so their faces stay in soft shadow and unidentifiable, tall grass and clouds behind them, cinematic wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep026/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 5.27,
+      "narration": "이탈 후보로는 수비수 야잔과 클리말라의 이름이 오르내립니다.",
+      "caption": "OUT 설:\n야잔·클리말라",
+      "summaryPoints": [
+        "야잔, 사우디 관심설",
+        "클리말라 이탈 가능성"
+      ],
+      "imagePrompt": "Two football players seen from behind wearing the black home jersey with thin vertical red pinstripes running down the left half, red collar and red cuffs, exactly as in the first reference image, no sponsor text, walking down a sunlit stadium tunnel toward a bright open pitch, a large flag on the tunnel wall showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, long shadows on the floor, warm light flooding in, medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep026/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 4.62,
+      "narration": "하지만 이 설들을 뒷받침하는 언론 보도는 확인되지 않았습니다.",
+      "caption": "뒷받침하는 보도\n확인 안 됨",
+      "summaryPoints": [
+        "검색상 근거 기사 없음",
+        "단순 추측일 가능성"
+      ],
+      "imagePrompt": "A young fan with fluffy light-brown hair sitting on a wooden park bench holding a smartphone with a puzzled, thoughtful expression, wearing an exact replica of the football jersey in the first reference image (black shirt with subtle tonal pattern, thin vertical red pinstripes down the right side of the chest, red V-collar and red cuffs, white sponsor logo, small brand logo) with the club crest from the second reference image on the chest, facing the camera, not mirrored, and denim shorts, cherry blossom trees and green lawn around, fluffy clouds overhead, soft warm light, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep026/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.64,
+      "narration": "공식 발표 전까지는 루머로만 보세요. 여러분은 어떤 소식을 기다리시나요?",
+      "caption": "공식 발표 전엔\n루머일 뿐!",
+      "summaryPoints": [
+        "확정은 구단 발표로 확인",
+        "기다리는 소식 댓글로"
+      ],
+      "imagePrompt": "Fans gathered on a grassy hill overlooking a football stadium, every single person wearing the same outfit: an exact replica of the jersey in the first reference image: black shirt with the subtle tonal pattern, thin vertical red pinstripes down the right side of the chest, red V-collar and red cuffs, the white sponsor logo across the chest and the small brand logo, matched with plain black shorts with red side trim, no other clothing styles, black and red striped scarves, one fan waving a big flag showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, bright blue sky with towering white clouds, golden sunlight and wind lifting their scarves, wide hopeful shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep026/assets/scene_10.jpg"
+    }
+  ]
+}

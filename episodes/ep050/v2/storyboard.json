@@ -1,0 +1,177 @@
+{
+  "episodeId": "ep050",
+  "title": "바람의 신이 된\n제주 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 10.89,
+      "narration": "제주에 프로팀이 오기 십일 년 전, 섬에선 이미 축구표가 동났습니다. 바람의 섬 서포터들의 이야기, 그 시작은 천구백구십오 년입니다.",
+      "caption": "프로팀 오기 11년 전,\n표가 동났다",
+      "summaryPoints": [
+        "1995 제주 첫 프로축구 개막전",
+        "\"3만여 석 매진\" 소식"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Wide shot of a long line of excited 1990s Korean people of all ages queuing at a small ticket booth outside an old concrete stadium on a green volcanic island, a hand-written sold-out sign with no readable text taped on the booth window, people holding paper tickets and a round black-and-white association soccer ball, yellow rapeseed flowers and black basalt stone walls nearby, a broad gentle volcanic mountain in the distance, bright blue spring sky with towering white clouds, warm sunlight, festive nostalgic mood",
+      "mediaPath": "ep050/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 9.12,
+      "narration": "천구백구십오 년 삼월, 아디다스컵 개막전. 유공의 홈경기가 서울이 아닌 제주에서 열립니다. 상대는 엘지.",
+      "caption": "1995 개막전,\n유공 vs LG in 제주",
+      "summaryPoints": [
+        "1995.3 아디다스컵 개막",
+        "유공 홈경기를 제주에서"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Wide shot of an old 1990s concrete multi-purpose stadium with a running track packed with spectators in 1990s casual spring clothes, two football teams lining up on a patchy uneven grass pitch before kickoff, one team in plain sky-blue kits and the other in plain red kits with no lettering or numbers, a round black-and-white association soccer ball on the centre spot, palm trees and a broad gentle volcanic mountain beyond the stands, bright blue sky with towering white clouds, warm sunlight, exciting opening day mood",
+      "mediaPath": "ep050/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 13.4,
+      "narration": "피시통신엔 이런 글이 올라옵니다. 제주도 표 삼만여 석 매진, 축구 중흥의 새 역사. 하지만 유공은 영 대 삼으로 졌고, 잔디는 논바닥 같았다는 평이 남았죠.",
+      "caption": "\"제주도 표 매진,\n새 역사가 시작된다\"",
+      "summaryPoints": [
+        "PC통신 \"3만여 석 매진\"",
+        "유공 0:3 LG, \"논바닥 잔디\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Split mood composition: in the foreground a young Korean man in a small 1990s room typing excitedly on a beige CRT computer keyboard, the screen glowing blue without readable text, a window behind him; through the window an old concrete stadium where a football player in a plain sky-blue kit slips on a muddy, patchy pitch that looks like a rice paddy while a player in a plain red kit runs past with the ball, bright blue sky with white clouds, warm sunlight, slightly comical bittersweet mood",
+      "mediaPath": "ep050/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 11.91,
+      "narration": "그해 한 팬은 적습니다. 제주엔 축구팀 안 생기나. 사 년 뒤, 에프에이컵 결승을 본 팬도 씁니다. 제주에도 프로팀 하나쯤 있으면 재밌겠다.",
+      "caption": "\"제주엔 축구팀\n안 생기나\"",
+      "summaryPoints": [
+        "1995 \"제주엔 축구팀 안 생기나\"",
+        "1999 FA컵 \"프로팀 하나쯤\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Gentle wistful shot of a young Korean boy in 1990s clothes sitting on a black basalt stone wall beside a tangerine orchard, holding a round black-and-white association soccer ball on his lap and gazing at the sparkling sea where a small ferry sails toward the horizon, wind blowing the grass, a broad gentle volcanic mountain behind, bright blue sky with towering white clouds, golden afternoon sunlight, hopeful longing mood",
+      "mediaPath": "ep050/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 10.28,
+      "narration": "그리고 이천육 년 이월, 마침내 섬에 프로팀이 옵니다. 부천을 떠나온 제주 유나이티드. 부천 팬들에겐 아픈 이별이었습니다.",
+      "caption": "2006 제주 유나이티드,\n부천의 아픈 이별",
+      "summaryPoints": [
+        "2006.2 부천SK → 제주 이전",
+        "제주도 첫 프로 구단"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Wide shot of a large white passenger ferry crossing a sparkling deep blue sea toward a green volcanic island with a gentle broad mountain at its center, black basalt coastline and small villages with colorful roofs, seagulls and fresh sea breeze, a round black-and-white association soccer ball resting on the ferry deck rail in the foreground, bright blue sky with towering white clouds, warm sunlight, hopeful new beginning mood",
+      "mediaPath": "ep050/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 12.33,
+      "narration": "구단이 만든 서포터 모임 제우스가 멈추자, 도민 팬들이 스스로 모입니다. 이름은 풍백, 바람을 다스리는 신. 바람 많은 서귀포 경기장에서 따온 이름이죠.",
+      "caption": "바람 많은 경기장,\n그래서 '풍백'",
+      "summaryPoints": [
+        "구단 조직 '제우스' 중단",
+        "풍백 = 바람을 관장하는 신"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Epic wide shot of a modern football stadium with a sweeping curved white roof standing on a green coastal hillside near the sea, a gentle broad volcanic mountain rising behind it, strong wind bending the palm trees and grass, flags on poles snapping in the wind, swirling wind streaks and clouds racing across a bright blue sky, warm golden sunlight, majestic refreshing mood",
+      "mediaPath": "ep050/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 11.77,
+      "narration": "곧 인세인 아일랜더도 생겨 두 모임이 엔석을 이끕니다. 하지만 인원은 열 명 남짓까지 줄고, 이천십칠 년 겨울, 풍백은 현장 응원을 쉬어갑니다.",
+      "caption": "열 명 남짓,\n풍백이 쉬어가다",
+      "summaryPoints": [
+        "풍백·인세인 아일랜더 N석 주도",
+        "2017 시즌 후 풍백 현장 중단"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Lonely but warm wide shot of about ten young Korean supporters in plain bright orange football shirts with no lettering on a mostly empty stadium terrace, one beating a drum and others clapping, many empty seats around them, a plain orange flag fluttering in the wind, late afternoon golden light and long shadows, the sea and green hills beyond, blue sky with white clouds, bittersweet determined mood",
+      "mediaPath": "ep050/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 10.24,
+      "narration": "이천십구 년 십일월 말, 시즌 마지막 홈경기. 상대는 수원이었습니다. 이 대 사 패배, 제주는 꼴찌로 강등이 확정됩니다.",
+      "caption": "2019 마지막 홈경기,\n수원에 지고 강등",
+      "summaryPoints": [
+        "2019.11 제주 2:4 수원",
+        "최하위로 K리그2 강등"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Emotional medium-wide shot on a modern coastal stadium terrace in late autumn, Korean supporters in plain bright orange football shirts with no lettering standing silently, some covering their faces, one girl hugging a folded plain orange flag with teary eyes, on the far side of the stadium a small section of supporters in plain royal blue shirts with no lettering raising their arms, autumn wind blowing dry leaves, the sea and a broad volcanic mountain beyond, blue sky with soft white clouds, low golden sunlight, heartbreaking but quietly hopeful mood",
+      "mediaPath": "ep050/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.84,
+      "narration": "이천이십 년, 강등과 코로나 속에서 열 명 남짓이 또 모입니다. 이름은 귤케이노. 용암 대신 귤이 터지듯, 골이 터지라고.",
+      "caption": "귤 + 볼케이노\n'귤케이노'",
+      "summaryPoints": [
+        "2020 강등·코로나 속 결성",
+        "귤과 화산(볼케이노)의 합성어"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Joyful whimsical shot of a cartoonish green volcanic mountain erupting with hundreds of bright orange tangerines instead of lava, the tangerines bursting into the blue sky like fireworks, below it about ten young Korean supporters in plain bright orange football shirts with no lettering cheering with raised arms on a hill among tangerine orchards and black stone walls, towering white clouds, golden sunlight, playful hopeful mood",
+      "mediaPath": "ep050/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 13.07,
+      "narration": "그리고 이천이십오 년 십이월 초, 승강 플레이오프. 상대는 또 수원. 사천삼백 석 원정석은 팔 분 만에 매진, 오천오백여 명이 서귀포를 파랗게 물들입니다.",
+      "caption": "원정석 8분 매진,\n서귀포가 파랗게",
+      "summaryPoints": [
+        "2025.12 승강 PO 2차전",
+        "수원 원정 팬 5,500여 명"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Spectacular wide shot of the away end of a modern coastal stadium with a curved white roof completely filled by thousands of Korean supporters in plain royal blue shirts with no lettering, waving many large plain blue and white flags in a strong winter sea wind, a sea of blue against the green hills and sparkling sea beyond, on the near side home supporters in plain bright orange shirts with no lettering, crisp bright blue winter sky with towering white clouds, golden sunlight, electric big-match atmosphere",
+      "mediaPath": "ep050/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 15.86,
+      "narration": "경기 시작 오십오 초 만에 제주의 골. 이 대 영 승리, 합계 삼 대 영으로 잔류. 육 년 전 바로 그 상대에게 아픔을 되갚았죠. 관중은 만 팔천구백여 명, 구단 최다 기록이었습니다.",
+      "caption": "6년 전 그 상대에게\n되갚은 잔류",
+      "summaryPoints": [
+        "55초 선제골, 제주 2:0 승",
+        "관중 18,912명 구단 최다"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Dynamic close-medium shot of a football player in a plain bright orange kit with no lettering or numbers celebrating a goal with arms spread wide in front of the home stand, behind him a crowd of Korean supporters in plain bright orange shirts with no lettering exploding with joy, orange flags and confetti flying in the wind, a round black-and-white association soccer ball in the back of the net, bright blue winter sky with towering white clouds, golden sunlight, euphoric triumphant mood",
+      "mediaPath": "ep050/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 10.84,
+      "narration": "우려와 달리 충돌은 없었습니다. 끝까지 응원을 멈추지 않은 수원 팬들에게 제주 관계자는 말합니다. 왜 수원이 전통 명가인지 실감했다.",
+      "caption": "\"왜 수원이 명가인지\n실감했다\"",
+      "summaryPoints": [
+        "양 팀 팬 충돌 없어",
+        "\"전통 명가\" 매너 평가"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Warm respectful medium shot outside a modern coastal stadium after a match, Korean supporters in plain royal blue shirts with no lettering and supporters in plain bright orange shirts with no lettering walking side by side down a palm-lined path toward the sea, a blue-shirted fan and an orange-shirted fan nodding to each other with gentle smiles, folded flags under their arms, golden late afternoon sunlight, the sea glittering and a broad volcanic mountain in the distance, blue sky with towering white clouds, peaceful dignified mood",
+      "mediaPath": "ep050/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 9.68,
+      "narration": "이천이십육 년, 제주의 모임들은 서던모스트로 뭉칩니다. 가장 남쪽의 서포터. 여러분 팀의 가장 잊지 못할 상대는 누구인가요?",
+      "caption": "가장 남쪽의 서포터\n'서던모스트'",
+      "summaryPoints": [
+        "2026.2 서포터즈 연합 출범",
+        "1995 매진에서 서던모스트까지"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic wide shot of a lively home stand of a modern coastal stadium with a curved white roof, a large crowd of young Korean supporters and families in plain bright orange football shirts with no lettering raising arms and singing together, big bass drums, many plain orange and white flags waving in a strong sea wind, orange confetti swirling, the sparkling southern sea and a broad green volcanic mountain beyond, brilliant blue summer sky with towering white clouds, golden sunlight, hopeful triumphant mood",
+      "mediaPath": "ep050/assets/scene_13.jpg"
+    }
+  ]
+}

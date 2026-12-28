@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep051",
+  "title": "열 번째로 태어난\n천마 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 10.28,
+      "narration": "천구백구십팔 년 일월, 하이텔에 공지가 뜹니다. 열 개 팀 서포터가 모두 탄생했다. 그 마지막 열 번째, 천안 일화였죠.",
+      "caption": "\"열 개 팀 서포터즈\n모두 탄생\"",
+      "summaryPoints": [
+        "1998.1 하이텔 축구동 공지",
+        "마지막 열 번째, 천안 일화"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Nostalgic medium shot of a young Korean man in a 1990s winter sweater at a desk in a small room, leaning toward a beige CRT computer whose screen glows blue without readable text, a surprised happy face, a round black-and-white association soccer ball and a plain yellow scarf on the desk, through the frosty window a winter city with a distant stadium floodlight tower, crisp blue sky with white clouds, warm lamp light, hopeful mood",
+      "mediaPath": "ep051/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.24,
+      "narration": "리그 삼연패의 명문 일화. 하지만 팬클럽은 늘 없었습니다. 일화도 팬클럽을 만드는 게 어떨까요.",
+      "caption": "\"일화도 팬클럽을\n만드는 게 어떨까요\"",
+      "summaryPoints": [
+        "1993~95 리그 3연패 명문",
+        "1995.7 팬클럽 제안 글"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Wide shot of an old 1990s concrete stadium in Seoul with a running track, players in plain yellow kits with no lettering celebrating a goal on the pitch while the stands are mostly empty, only a few scattered spectators clapping, city buildings beyond the stands, bright summer blue sky with towering white clouds, golden sunlight, bittersweet mood of a great team with few fans",
+      "mediaPath": "ep051/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 10.15,
+      "narration": "구십육 년, 팀이 천안으로 옮기자 한 팬이 씁니다. 저는 모집할 능력이 없어요. 그리고 한 달 뒤, 그가 직접 포에버를 모집합니다.",
+      "caption": "\"모집할 능력이\n없는 것 같아요\"",
+      "summaryPoints": [
+        "1996.5 \"누가 모집할 분 없나요?\"",
+        "1996.6 팬클럽 '포에버' 모집"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Gentle medium shot of a shy young Korean man in 1990s clothes at a beige CRT computer, scratching his head with a hesitant smile, then in the same room a small hand-drawn poster on the wall with a simple yellow star and a winged horse doodle and no readable text, a window showing a small provincial Korean city with green hills, bright blue sky with white clouds, warm sunlight, humble determined mood",
+      "mediaPath": "ep051/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.5,
+      "narration": "칠월엔 기쁜 소식. 구단이 응원 도구를 빌려준대요. 수원처럼요.",
+      "caption": "\"구단이 응원 도구를\n빌려준대요\"",
+      "summaryPoints": [
+        "1996.7 구단 응원 도구 지원",
+        "\"수원처럼요\""
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Joyful medium shot of a few young Korean fans in casual 1990s summer clothes in front of a stadium office door, receiving a big bass drum, a stack of plain yellow flags with no text and megaphones from a smiling club staff member in a short-sleeved shirt, one fan jumping with excitement, old concrete stadium wall behind, bright summer blue sky with white clouds, golden sunlight",
+      "mediaPath": "ep051/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 7.36,
+      "narration": "하지만 관중석은 태극기와 회사 깃발이 뒤섞인 응원. 국가대항전이냐는 핀잔도 나왔죠.",
+      "caption": "\"국가대항전인 줄\"",
+      "summaryPoints": [
+        "1996.8 \"응원단의 태극기 남용\"",
+        "구단 응원단 vs 서포터"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Slightly comical wide shot of an old concrete stadium stand with a running track, a disorganized group of middle-aged spectators in matching company windbreakers waving large South Korean national flags and plain company flags with no text, mixed with a few young fans looking confused, nobody singing together, a young man in the foreground raising an eyebrow, bright blue sky with white clouds, golden afternoon sunlight",
+      "mediaPath": "ep051/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 9.54,
+      "narration": "구십칠 년 겨울, 부천 서포터 회장이 편지를 씁니다. 천안 서포터, 다시 일어나 주세요. 힘닿는 데까지 돕겠습니다.",
+      "caption": "\"다시 일어나\n주세요\"",
+      "summaryPoints": [
+        "1997.12 부천 서포터 회장의 글",
+        "\"힘닿는 데까지 돕겠다\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Warm medium shot of a young Korean man in his twenties wearing a plain teal scarf, typing a long message on a beige CRT computer at night, a kind encouraging smile, the blue screen glowing without readable text, a small plain yellow pennant with a winged horse doodle pinned beside the monitor as if for a friend's team, snow falling softly outside the window, warm lamp light, heartfelt mood",
+      "mediaPath": "ep051/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 10.66,
+      "narration": "십이월 말, 오룡경기장 주차장의 첫 모임. 일월, 발기인 다섯 명으로 열 번째 서포터가 등록됩니다. 이름은 아직 미정.",
+      "caption": "발기인 5명,\n이름은 미정",
+      "summaryPoints": [
+        "1997.12 오룡경기장 첫 모임",
+        "1998.1 열 번째 서포터 등록"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Medium-wide shot of five young Korean university students in 1990s winter coats and scarves standing together in a stadium parking lot in front of an old concrete stadium, breath visible in the cold air, shaking hands and laughing, one holding a notebook, a plain yellow flag with no text rolled under an arm, bare winter trees, crisp blue winter sky with white clouds, golden low sunlight, small but hopeful beginning mood",
+      "mediaPath": "ep051/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.33,
+      "narration": "넉 달 뒤에도 이런 글. 천안은 서포터 자체가 없습니다. 그해 여름 재출발, 이름은 일레븐 플러스.",
+      "caption": "다시 시작한\n'일레븐 플러스'",
+      "summaryPoints": [
+        "1998.4 \"서포터 자체가 없다\"",
+        "1998.8 '일레븐 플러스' 재등록"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Hopeful medium-wide shot of a small group of about a dozen young Korean supporters in casual 1990s summer clothes with plain yellow scarves standing together on an old concrete stadium terrace, holding up a flat plain white hand-made banner reading '11+' in big yellow letters with '일레븐 플러스' underneath, a big bass drum beside them, the stands around them mostly empty, bright summer blue sky with towering white clouds, golden sunlight",
+      "mediaPath": "ep051/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.08,
+      "narration": "구십구 년 겨울, 팀은 또 성남으로 떠납니다. 천안 서포터들은, 어떻게 되는 거죠?",
+      "caption": "\"천안 서포터들은\n어떻게 되나요?\"",
+      "summaryPoints": [
+        "1999.12 성남 연고 이전 확정",
+        "\"천안 서포터들은 어디에?\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Melancholic wide shot of an empty old concrete stadium in winter, a lone young Korean supporter in a winter coat with a plain yellow scarf standing on the terrace looking at a moving truck driving away along the road outside the stadium, snow on the empty seats, a folded plain yellow flag in his hand, pale blue winter sky with soft white clouds, low golden light, bittersweet farewell mood",
+      "mediaPath": "ep051/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 9.45,
+      "narration": "이천 년 일월, 성남에서 천마불사가 태어납니다. 천마는 죽지 않는다. 여러분 팀의 서포터는 몇 번째로 태어났나요?",
+      "caption": "천마는 죽지 않는다\n'천마불사'",
+      "summaryPoints": [
+        "2000.1 성남 서포터 천마불사 창단",
+        "\"천마는 죽지 않는다\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic hopeful wide shot of a lively crowd of young Korean supporters, many of them high school students in 1990s school uniforms and casual clothes with plain yellow scarves, cheering together on the terrace of an old city stadium with a fresh green grass pitch, raising arms toward the sky, big bass drums, plain yellow and black flags with no text, a white winged horse silhouette drawn on one large plain flag, brilliant blue spring sky with towering white clouds, golden sunlight, triumphant new beginning mood",
+      "mediaPath": "ep051/assets/scene_10.jpg"
+    }
+  ]
+}

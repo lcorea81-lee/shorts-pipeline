@@ -1,0 +1,229 @@
+{
+  "episodeId": "ep045",
+  "title": "광양에서 자란\n전남 서포터즈",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 7.82,
+      "narration": "우리 응원의 모태는 축구동 응원입니다. 천구백구십육 년, 광양에서 하이텔로 이런 글이 올라옵니다.",
+      "caption": "응원의 모태는\n축구동",
+      "summaryPoints": [
+        "1996.6 전남 팬클럽 고문",
+        "하이텔 기록으로 본 탄생기"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of young Korean supporters in football jersey tops that are an exact replica of the jersey in the first reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey, standing proudly and singing with raised scarves on the front row of the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, big plain yellow and black flags waving, bright blue summer sky with towering white clouds, golden sunlight, cinematic framing, two supporters in front holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: a cheerful cartoon dragon with horns kicking a black-and-white soccer ball, 'CHUN NAM' lettering curving above in a circle and 'Dragons' lettering below in brown script, all lettering reading left to right, not mirrored, no other text on the banner",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.05,
+      "narration": "천구백구십오 년 유월, 하이텔 회원들이 본 전남 응원은 완전히 야구 응원이었죠. 응원단장과 치어걸, 북과 방망이.",
+      "caption": "완전히\n야구 응원이네!",
+      "summaryPoints": [
+        "1995.6 축구동 관전기",
+        "응원단장은 구단 직원"
+      ],
+      "imagePrompt": "Wide shot of the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond on a sunny day, a cheerleading squad in matching uniforms and a cheer leader with a megaphone on a small platform leading spectators who bang plastic stick balloons and a big western drum like at a baseball game, a few young fans wearing football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey watching with amused surprise, bright blue sky with white clouds",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 11.86,
+      "narration": "그해 여름 하이텔에도 글이 올라옵니다. 아직 전남 팬클럽이 없는 것 같던데. 하지만 먼저 생긴 건 노상래 선수 팬클럽 헌터, 활동 회원은 두 명이었죠.",
+      "caption": "선수 팬클럽\n'헌터', 2명",
+      "summaryPoints": [
+        "1995.7 전남 팬클럽 제안",
+        "1995.8 선수 팬클럽 '헌터'"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, two young Korean men each wearing football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey sitting side by side at a beige CRT computer with a blue text-mode PC chat screen without readable text, grinning and giving each other a high five, a dial-up modem with blinking lights, a round black-and-white association soccer ball (not an American football) on the floor, open window with green hills, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.22,
+      "narration": "천구백구십육 년 봄, 한 회원이 광양으로 갑니다. 구단 사무실의 기자실을 빌려 응원 팬클럽 준비위를 차렸죠.",
+      "caption": "구단 기자실에\n준비위",
+      "summaryPoints": [
+        "1996.4 응원 팬클럽 모집",
+        "입장료 반액·응원도구 지원"
+      ],
+      "imagePrompt": "A young Korean man wearing a football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with his own jeans, no jacket arranging handwritten sign-up sheets without readable text and a telephone on a desk in a small bright office room on a high floor, a stack of plain yellow flags rolled up in the corner, a big window showing a seaside industrial town with steel mill chimneys and green mountains under a bright spring sky, warm medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 10.61,
+      "narration": "오월 광양의 개막 경기. 이날부터 전남 팬클럽이 시작됩니다. 회원은 백이십 명, 경기장에 나오는 회원은 사십 명.",
+      "caption": "1996.5\n광양 개막전",
+      "summaryPoints": [
+        "회원 약 120명",
+        "실제 활동 약 40명"
+      ],
+      "imagePrompt": "A packed crowd on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond on a bright sunny day, in the middle a group of about forty young Korean fans in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey cheering together for the first time, confetti and white toilet paper streamers flying, bright blue sky with towering white clouds, golden sunlight, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.01,
+      "narration": "고문은 이렇게 적었습니다. 다른 구단과 달리 축구동이 아니라 지역에서 모인 순수 지역 모임. 하지만 응원의 모태는 축구동이라고요.",
+      "caption": "순수\n지역 모임",
+      "summaryPoints": [
+        "1996.6 팬클럽 소개 글",
+        "응원 모델은 축구동"
+      ],
+      "imagePrompt": "Young Korean fans of all kinds from a small seaside town, high school students, office workers and steel mill workers in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey, gathering together in a sunny town square in front of a small plain white bus with no lettering or writing on it, laughing and introducing themselves, steel mill chimneys and green mountains in the background, bright blue sky with white clouds, warm medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.85,
+      "narration": "게다가 공짜 이미지는 주기 싫다며, 운영진을 빼고는 모두 반값 입장권을 직접 샀죠.",
+      "caption": "공짜는 싫다,\n반값 입장",
+      "summaryPoints": [
+        "1996.6 고문의 글",
+        "운영진 빼고 모두 반액 입장"
+      ],
+      "imagePrompt": "Young Korean fans in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey lining up cheerfully at the small ticket window of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, each paying with their own coins and paper bills, one proudly holding up a plain paper ticket without readable text, bright summer sunshine, blue sky with white clouds, warm medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.84,
+      "narration": "유월엔 앰프 금지에 맞춰 응원단장의 마이크까지 없앱니다. 이제 전남은 팬클럽 응원단의 시대가 될 겁니다.",
+      "caption": "마이크까지\n없앴다",
+      "summaryPoints": [
+        "1996.6 앰프 금지 따라",
+        "팬클럽 응원단의 시대"
+      ],
+      "imagePrompt": "On the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, a young Korean fan in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey cheerfully unplugging and setting down a microphone and a big loudspeaker, while behind him a group of young fans in the same yellow t-shirts blow long plastic horns and clap with their own voices, bright summer sunlight, blue sky with white clouds, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.82,
+      "narration": "서서 응원하는 건 처음부터 길을 들였고, 꽃가루와 두루마리 휴지는 빠질 수 없는 소도구가 됐죠.",
+      "caption": "스탠딩 응원,\n두루마리 휴지",
+      "summaryPoints": [
+        "1996.6 고문의 글",
+        "응원 소도구 무료 지급"
+      ],
+      "imagePrompt": "Young Korean supporters in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey standing and jumping together on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, throwing long white toilet paper rolls that unfurl into streamers across the sky and handfuls of colorful confetti, joyful faces, bright blue summer sky with towering white clouds, golden sunlight, wide shot from inside the crowd",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 7.41,
+      "narration": "그리고 부탁 하나. 목동이나 수원으로 원정 가면, 응원은 이렇게 하는 거라고 축구동이 보여 달라고요.",
+      "caption": "응원은 이렇게,\n보여 주세요",
+      "summaryPoints": [
+        "1996.6 고문의 부탁",
+        "목동·수원 원정 기획"
+      ],
+      "imagePrompt": "A young Korean man in a football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with his own jeans, no jacket sitting at a beige CRT computer with a blue text-mode screen without readable text in a sunny room, smiling hopefully and pressing his palms together as if asking a favor, a dial-up modem with blinking lights, a window showing steel mill chimneys and green mountains, bright daytime, medium close-up",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 10.93,
+      "narration": "팔월 말 수원 대 전남. 윙즈 게시판에 글이 뜹니다. 광양에서 원정 응원단이 수원으로 온다는군요. 선진 응원을 가르쳐 줍시다.",
+      "caption": "광양에서\n수원으로 온다",
+      "summaryPoints": [
+        "1996.8.31 윙즈 게시판",
+        "수원 대 전남 당일"
+      ],
+      "imagePrompt": "Outside the gate of a big old open-air concrete multi-purpose stadium with a running track around the pitch, packed with spectators on a bright summer afternoon, a few young Korean fans wearing short-sleeved football jersey tops that is an exact replica of the jersey in the first reference image (copy only the shirt): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, absolutely no numbers or digits on the shirt, front or back, with their own jeans, smiling and waving a warm welcome as a chartered bus arrives and a group of young fans in football jersey tops that are an exact replica of the jersey in the second reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey step off carrying rolled-up plain yellow flags, bright blue sky with towering white clouds, warm wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 8.47,
+      "narration": "정작 그 고문은 바빠서 못 갑니다. 삼십 분 거리 광양 경기도 못 가는 신세라며, 마음으로 선전을 빌었죠.",
+      "caption": "정작 고문은\n못 갔다",
+      "summaryPoints": [
+        "1996.8.31 고문의 글",
+        "마음으로 선전분투"
+      ],
+      "imagePrompt": "A young Korean man in a football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with his own jeans, no jacket sitting at a desk piled high with papers and folders in a sunny small office, looking out the window with a wistful smile and his hands clasped, a small transistor radio on the desk, steel mill chimneys and green mountains outside, bright daytime, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 8.84,
+      "narration": "그날 수원엔 관중 삼만 오천 명. 광양에서 온 응원단은 골대 뒤에 자리를 잡고 열심히 응원했습니다.",
+      "caption": "광양 응원단,\n골대 뒤에",
+      "summaryPoints": [
+        "1996.8.31 관중 3만 5천",
+        "수원 회원의 관전기"
+      ],
+      "imagePrompt": "Wide shot of a big old open-air concrete multi-purpose stadium with a running track around the pitch, packed with spectators on a bright sunny afternoon, the stands filled with a huge crowd, and behind the goal a small but loud group of young fans in football jersey tops that are an exact replica of the jersey in the second reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey standing, waving plain yellow flags and blowing long plastic horns, while on the side stand a group of fans wearing short-sleeved football jersey tops that is an exact replica of the jersey in the first reference image (copy only the shirt): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, absolutely no numbers or digits on the shirt, front or back cheer with blue flags, bright blue sky with towering white clouds, golden sunlight",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 8.19,
+      "narration": "경기는 영 대 영. 한 전남 팬은 원정 와서 응원까지 보여 준 광양의 새바람조기회에 고맙다고 적었죠.",
+      "caption": "0:0, 그리고\n고마운 새바람",
+      "summaryPoints": [
+        "1996.8.31 0:0 무승부",
+        "'새바람조기회'에 감사"
+      ],
+      "imagePrompt": "After the match, a group of cheerful middle-aged and young Korean men in football jersey tops that are an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): white short-sleeved shirt with bold diagonal dark green stripes sweeping across the lower body, green sleeves with red and white cuffs, a few red diagonal stripes on the upper chest, yellow Korean sponsor lettering '대신증권' (exactly these four Hangul characters: 대 신 증 권) outlined in black across the chest, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey, some with sports towels around their necks like members of a local morning football club, standing together behind the goal of a big old open-air concrete multi-purpose stadium with a running track around the pitch, packed with spectators, clapping and waving to the players on the pitch, bright late afternoon sunshine, blue sky with white clouds, warm medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_14.jpg"
+    },
+    {
+      "id": "scene_15",
+      "durationSec": 8.66,
+      "narration": "천구백구십칠 년 가을, 이제 이름은 서포터. 유럽식 응원, 선수와 함께 뛰는 열두 번째 선수를 모집합니다.",
+      "caption": "12번째 선수를\n모집합니다",
+      "summaryPoints": [
+        "1997.10 서포터 공식 모집",
+        "유럽식 응원 지향"
+      ],
+      "imagePrompt": "A group of teenage Korean high school students and young adults in football jersey tops that are an exact replica of the jersey in the first reference image (copy only the shirt, not the hanger or background): bright yellow short-sleeved shirt with fine tonal vertical pinstripes, white collar with black and red trim, black Korean sponsor lettering '포스코개발' (exactly these five Hangul characters: 포 스 코 개 발) on the chest, small black Korean '전남' on the right sleeve, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey, standing in a line on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, raising long plain yellow scarves above their heads together, two supporters in front holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: a cheerful cartoon dragon with horns kicking a black-and-white soccer ball, 'CHUN NAM' lettering curving above in a circle and 'Dragons' lettering below in brown script, all lettering reading left to right, not mirrored, no other text on the banner, autumn sunshine, bright blue sky with white clouds, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_15.jpg"
+    },
+    {
+      "id": "scene_16",
+      "durationSec": 9.36,
+      "narration": "천구백구십팔 년, 순천의 한 고등학생이 가입 인사를 남깁니다. 전남 드래곤즈 서포터입니다. 위너 드래곤.",
+      "caption": "고교생 서포터,\n위너드래곤~",
+      "summaryPoints": [
+        "1998.5 가입 인사",
+        "서포터 대부분 고교생"
+      ],
+      "imagePrompt": "A Korean high school boy wearing a football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt, not the hanger or background): orange-yellow short-sleeved shirt, white collar with red and black trim, large black Korean sponsor lettering '포스틸' (exactly these three Hangul characters: 포 스 틸) across the chest, small umbro logo, absolutely no numbers or digits anywhere on the shirt, front or back, worn with his own jeans, no jacket, with a long plain yellow scarf without lettering around his neck, typing happily at a beige CRT computer with a blue text-mode screen without readable text in a sunny bedroom, school books on the desk, a window showing a small town and green mountains, bright daytime, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_16.jpg"
+    },
+    {
+      "id": "scene_17",
+      "durationSec": 11.45,
+      "narration": "천구백구십구 년엔 서포터즈 위너드래곤즈의 소개 글. 축구동에게 응원을 배우던 광양의 팬들이었죠. 여러분 팀은 누구에게 응원을 배웠나요?",
+      "caption": "누구에게\n응원을 배웠나요?",
+      "summaryPoints": [
+        "1999.3 '위너드래곤즈' 소개",
+        "댓글로 알려 주세요"
+      ],
+      "imagePrompt": "A huge crowd of Korean fans all wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the shirt, not the hanger or background): golden yellow short-sleeved shirt, white polo collar with red trim, large black Korean sponsor lettering '포스틸' (exactly these three Hangul characters: 포 스 틸) across the chest, small Reebok logo on the right chest, black Korean '전남' on the left sleeve, small club crest on the left chest, absolutely no numbers or digits anywhere on the shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every Jeonnam fan wearing the same jersey, packed tightly into the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond and filling the frame, countless big plain yellow and black flags with no lettering waving, no banners with text, no advertising boards, drums beating, summer sun shining, a strip of bright blue sky with towering white clouds at the top, wide shot showing the size of the crowd, two supporters in front holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: a cheerful cartoon dragon with horns kicking a black-and-white soccer ball, 'CHUN NAM' lettering curving above in a circle and 'Dragons' lettering below in brown script, all lettering reading left to right, not mirrored, no other text on the banner",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_17.jpg"
+    }
+  ]
+}

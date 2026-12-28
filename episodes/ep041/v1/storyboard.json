@@ -1,0 +1,112 @@
+{
+  "episodeId": "ep041",
+  "title": "부천 서포터즈\n헤르메스 이야기",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.06,
+      "narration": "PC통신 축구팬들의 응원에서 시작된 부천의 서포터즈, 헤르메스 이야기입니다.",
+      "caption": "PC통신에서 시작된\n부천 헤르메스",
+      "summaryPoints": [
+        "1995년 하이텔에서 시작",
+        "부천FC1995의 뿌리"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of young Korean supporters in mid-1990s casual clothes (t-shirts, jeans, caps) with plain football scarves standing proudly on an old concrete terrace, holding up a big plain flag that flutters in the wind, bright blue summer sky with towering white clouds behind them, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep041/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.84,
+      "narration": "천구백구십오 년 오월, PC통신 하이텔 축구동호회 회원들이 동대문운동장 단체 응원에 나섰습니다.",
+      "caption": "하이텔 회원들\n동대문으로",
+      "summaryPoints": [
+        "1995.5.6 유공-일화전",
+        "하이텔 축구동 단체관람"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young man at a beige CRT computer with a blue text-mode PC chat screen without readable text, a dial-up modem with blinking lights on the desk, football posters without readable text on the wall, window open to green trees and blue sky, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep041/assets/scene_02.jpg"
+    },
+    {
+      "durationSec": 7.87,
+      "motion": "zoom-out",
+      "id": "scene_03",
+      "narration": "처음엔 일화, 유공, LG를 가리지 않았지만, 점차 유공 코끼리를 중심으로 응원했죠.",
+      "caption": "유공 코끼리\n중심으로",
+      "summaryPoints": [
+        "처음엔 팀 안 가린 응원",
+        "유공 코끼리 서포터 (전신)"
+      ],
+      "imagePrompt": "A few dozen young Korean supporters in mid-1990s casual clothes (t-shirts, jeans, caps), no team kits, no scarves cheering together in a nearly empty huge old concrete city stadium stand, one blowing a horn, one beating a small drum, others clapping with raised arms, a small plain handmade white flag, wide shot showing the vast empty seats around them, bright sunny day, blue sky and white clouds",
+      "mediaPath": "ep041/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.71,
+      "narration": "이듬해 유공이 부천으로 연고를 옮기자, 응원단도 목동운동장으로 따라갔습니다.",
+      "caption": "부천으로,\n목동으로",
+      "summaryPoints": [
+        "1996 서울 연고 공동화",
+        "홈경기는 목동운동장"
+      ],
+      "imagePrompt": "A cheerful group of young Korean supporters in mid-1990s casual clothes (t-shirts, jeans, caps) with plain football scarves riding a sunny commuter train together, carrying rolled flags and a drum, looking out the window at green suburban fields and low-rise buildings of a growing city, warm light streaming in, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep041/assets/scene_04.jpg"
+    },
+    {
+      "durationSec": 7.96,
+      "motion": "zoom-in",
+      "id": "scene_05",
+      "narration": "수원 윙즈가 생기며 세는 크게 줄었지만, 남은 이들은 천구백구십칠 년 헤르메스라는 이름을 얻었습니다.",
+      "caption": "남은 이들,\n헤르메스가 되다",
+      "summaryPoints": [
+        "1997년 헤르메스로 명칭",
+        "1997.9 부천SK 서포터 클럽"
+      ],
+      "imagePrompt": "A small loyal band of about ten young Korean supporters in mid-1990s casual clothes (t-shirts, jeans, caps), no team kits, no scarves standing close together in a large mostly empty old stadium stand, proudly unfurling a brand new plain red banner without readable text, one older man in front holding a drum, determined smiles, bright summer sunlight, towering white clouds in a blue sky, medium wide shot",
+      "mediaPath": "ep041/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 5.87,
+      "narration": "하지만 이천육 년 이월, 부천 SK는 연고지를 제주로 옮겼습니다.",
+      "caption": "팀이 떠났다",
+      "summaryPoints": [
+        "2006년 2월",
+        "부천SK → 제주 이전"
+      ],
+      "imagePrompt": "An empty stadium stand on a clear late-winter afternoon, a single football scarf left draped over a plastic seat, an airplane flying away across the pale blue sky toward the distant sea, long shadows, quiet melancholic but bright mood, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep041/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 7.87,
+      "narration": "팬들은 부천을 떠날 수 없었고, 이천칠 년 시민들과 함께 부천 FC 천구백구십오를 만들었습니다.",
+      "caption": "시민구단\n부천FC1995",
+      "summaryPoints": [
+        "2006.3 창단 시민모임",
+        "2007년 창단"
+      ],
+      "imagePrompt": "A newly formed amateur football team in plain kits posing for a group photo on a green pitch, cheering supporters and families clapping behind the low fence, confetti in the air, bright summer sunlight, blue sky with towering clouds, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep041/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 7.82,
+      "narration": "팀 이름 속 천구백구십오는 응원이 시작된 해. 그리고 이천이십오 년, 부천은 K리그 원에 올랐습니다.",
+      "caption": "1995, 그 해를\n이름에 담다",
+      "summaryPoints": [
+        "1995 = 응원이 시작된 해",
+        "2025 K리그1 첫 승격"
+      ],
+      "imagePrompt": "A packed modern stadium stand of joyful supporters celebrating with arms raised, scarves held high and a huge plain flag waving, streamers and confetti, a few older fans with tears of joy among young fans, golden sunset-like sunlight in a bright blue sky with towering white clouds, dynamic wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep041/assets/scene_08.jpg"
+    }
+  ]
+}

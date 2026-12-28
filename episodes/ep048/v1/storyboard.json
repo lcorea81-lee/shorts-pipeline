@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep048",
+  "title": "전북 서포터즈는\n이렇게 태어났다",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 7.82,
+      "narration": "다섯 명에서 일곱 명뿐일 거라던 전북 팬들. 그들이 어떻게 전주의 관중석을 초록으로 물들였을까요?",
+      "caption": "다섯 명에서\n초록 관중석까지",
+      "summaryPoints": [
+        "하이텔 기록으로 본 탄생기",
+        "1995 → 1999 전북 서포터즈"
+      ],
+      "imagePrompt": "Low-angle hero shot of a group of young Korean supporters in plain green football shirts with no text, no numbers and no logos, worn with their own jeans, standing on the front row of an old concrete multi-purpose stadium with a running track, waving large plain green and white flags with a friendly cartoon dinosaur silhouette, green smoke drifting in the wind, green hills and low-rise rooftops of a traditional Korean city beyond, bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.57,
+      "narration": "천구백구십오 년 구월, 하이텔 축구동에 한 전북 팬이 묻습니다. 앗, 우리 전북은 팬클럽 없나?",
+      "caption": "우리 전북은\n팬클럽 없나?",
+      "summaryPoints": [
+        "1995.9 축구동 질문 글",
+        "다른 팀 선수 팬클럽뿐"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young Korean man in a plain white t-shirt sitting at a beige CRT computer with a blue text-mode PC chat screen without readable text, scratching his head with a puzzled smile, a dial-up modem with blinking lights, a round black-and-white association soccer ball (not an American football) on the floor, open window showing green rice paddies and low hills under a bright blue sky, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep048/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 7.36,
+      "narration": "곧 팬클럽 모집 글이 올라옵니다. 거창할 건 없고, 전북 경기 있을 때 응원하는 정도만 하자고요.",
+      "caption": "거창할 것 없이\n응원만 하자",
+      "summaryPoints": [
+        "1995.9 첫 팬클럽 모집",
+        "목표는 전북의 후기 우승"
+      ],
+      "imagePrompt": "A young Korean man in a plain green t-shirt typing excitedly at a beige CRT computer by a sunny window, a hand-drawn paper sign without readable text and a small green flag on the desk, sunlight and a breeze moving the curtain, view of a quiet Korean town with green hills outside, warm close-medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep048/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 10.98,
+      "narration": "하지만 모임은 쉽게 커지지 않았습니다. 천구백구십칠 년 여름에도 글이 올라오죠. 전북인들 모이자, 비록 다섯에서 일곱 명뿐이겠지만.",
+      "caption": "전북인들\n모이자!",
+      "summaryPoints": [
+        "1997.7 \"5~7명뿐이겠지만\"",
+        "관중 적은 홈경기 걱정"
+      ],
+      "imagePrompt": "Wide shot of a half-empty sunny stand of an old concrete multi-purpose stadium with a running track, scattered local spectators in casual 1990s summer clothes, a tiny group of six young Korean fans in plain green t-shirts sitting close together, one holding a small hand-made green flag, looking hopeful, green hills and a blue sky with big white clouds beyond, gentle wind",
+      "motion": "pan-right",
+      "mediaPath": "ep048/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 8.1,
+      "narration": "그해 시월, 다이노스 서포터 공식 모집이 시작됩니다. 다이노스의 열두 번째 선수로 한번 뛰어 보자고요.",
+      "caption": "다이노스의\n열두 번째 선수",
+      "summaryPoints": [
+        "1997.10 서포터 공식 모집",
+        "\"우리 고장 프로팀을 위해\""
+      ],
+      "imagePrompt": "A young Korean woman and man in plain green t-shirts pinning up a hand-drawn recruitment poster without readable text, decorated only with a cute cartoon dinosaur drawing, on a sunny university bulletin board, autumn sunlight and a light breeze, ginkgo trees and blue sky behind, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.56,
+      "narration": "천구백구십칠 년 십일월, 퍼펙트디노라는 이름으로 작은 모임이 시작되고, 십이월에는 하이텔 축구동에 전북 서포터로 정식 등록됩니다.",
+      "caption": "퍼펙트디노\n정식 등록",
+      "summaryPoints": [
+        "1997.11.29 퍼펙트디노 시작",
+        "1997.12 축구동 서포터 등록"
+      ],
+      "imagePrompt": "A small circle of young Korean friends in winter jackets with green scarves smiling and clasping hands together in the middle of a sunny park near an old stadium, a cartoon dinosaur plush toy and a soccer ball on the bench beside them, crisp clear winter daylight, blue sky with white clouds, warm low-angle shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep048/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 11.03,
+      "narration": "구십팔 시즌 개막과 함께 공식 창단. 구단은 종합경기장 안에 이십 평 남짓한 사무실을 내주고, 유니폼까지 무상으로 지원합니다.",
+      "caption": "경기장 사무실,\n유니폼까지 지원",
+      "summaryPoints": [
+        "1998 시즌 개막 공식 창단",
+        "종합경기장 20평 사무실"
+      ],
+      "imagePrompt": "Bright sunlit room inside an old concrete stadium building, young Korean supporters happily unpacking cardboard boxes of plain green football shirts with no text and no numbers, rolled flags and a big bass drum in the corner, a window showing the running track and green pitch outside, sunlight streaming in, warm wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep048/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 11.45,
+      "narration": "응원가와 구호, 깃발까지 직접 만들었습니다. 남을 따라 하기보다, 남이 따라 할 수 있는 응원을 하자. 응원가는 다른 서포터즈에도 열었죠.",
+      "caption": "남이 따라 할\n응원을 하자",
+      "summaryPoints": [
+        "응원가·구호·깃발 자체 제작",
+        "응원가 다른 팀에도 개방"
+      ],
+      "imagePrompt": "Young Korean supporters sitting on the grass outside a stadium on a sunny day, painting large green and white flags with a cartoon dinosaur on spread-out cloth, one strumming a guitar while others sing from handwritten lyric sheets without readable text, paint buckets and brushes around, blue sky with towering white clouds, gentle breeze, overhead wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep048/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.33,
+      "narration": "안양과의 홈경기에선 너무 열렬히 응원하다 북이 찢어졌습니다. 새 북을 사고, 찢어진 북도 고쳐서 다시 경기장에 나섰죠.",
+      "caption": "북이 찢어질 만큼\n뜨거웠던 응원",
+      "summaryPoints": [
+        "1998.9 찢어진 북 수리",
+        "새 북 들고 익산 홈경기로"
+      ],
+      "imagePrompt": "Close-medium shot of a young Korean supporter in a plain green shirt with no text, laughing while holding up a big bass drum with a torn drumhead, friends around him repairing another drum with tape, on the sunny concrete terrace of an old multi-purpose stadium with a running track, green flags fluttering, blue sky with white clouds",
+      "motion": "pan-right",
+      "mediaPath": "ep048/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 13.54,
+      "narration": "그리고 천구백구십구 년 십일월, 매드 그린 보이즈 홈페이지가 열립니다. 이천 년 여름, 원정 온 수원 팬마저 감탄한 연막탄. 전북 서포터즈는 이렇게 태어났습니다.",
+      "caption": "매드 그린 보이즈,\n전주를 물들이다",
+      "summaryPoints": [
+        "1999.11 MGB 홈페이지 개설",
+        "2000.7 원정팬도 감탄한 연막"
+      ],
+      "imagePrompt": "Epic wide shot of a packed home stand of an old concrete multi-purpose stadium with a running track, hundreds of young Korean supporters in plain green shirts with no text and no numbers raising their arms and singing, bright green smoke flares billowing into the wind, large green flags with a cartoon dinosaur waving, green hills and a traditional Korean city beyond, brilliant blue summer sky with towering white clouds, golden sunlight",
+      "motion": "zoom-out",
+      "mediaPath": "ep048/assets/scene_10.jpg"
+    }
+  ]
+}

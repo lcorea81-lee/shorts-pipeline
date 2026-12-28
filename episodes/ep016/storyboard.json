@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep016",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, cold early December night stadium under floodlights, sky blue and deep navy color palette with warm golden highlights, breath vapor in cold air, light film grain, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.43,
+      "narration": "꼴찌 강등 1년 만에, 대구FC가 1부로 돌아옵니다!",
+      "caption": "대구FC\n1년 만의 승격!",
+      "imagePrompt": "Players in plain sky blue kits seen from behind leaping together in celebration on a floodlit pitch at night, sky blue confetti and breath vapor in cold air, low-angle shot, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep016/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.04,
+      "narration": "2025년, K리그1 최하위. 대구는 2부로 떨어졌습니다.",
+      "caption": "2025년\nK리그1 최하위",
+      "imagePrompt": "A lone player in a plain sky blue kit seen from behind sitting on the grass with head bowed after the final whistle, empty stands and dimming floodlights, cold drizzle, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep016/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.5,
+      "narration": "2026년 정규리그 4위. 승격하려면 플레이오프를 뚫어야 했죠.",
+      "caption": "정규리그 4위\n험난한 PO",
+      "imagePrompt": "A narrow stadium tunnel seen from behind a player in a plain sky blue kit, a long steep staircase of light leading up toward a bright pitch, dramatic backlight, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep016/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 7.03,
+      "narration": "준플레이오프, 화성FC와 1대 1. 순위가 높은 대구가 다음 단계로 올라갑니다.",
+      "caption": "준PO 화성전\n1-1 진출",
+      "imagePrompt": "Players in plain sky blue kits seen from behind shaking hands and walking off a floodlit pitch together, relieved posture, cool night air, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep016/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 5.97,
+      "narration": "12월 5일, 서울 이랜드 원정. 비기면 끝, 무조건 이겨야 했습니다.",
+      "caption": "12.5 이랜드 원정\n무조건 승리",
+      "imagePrompt": "A row of players in plain sky blue kits seen from behind standing arm in arm on the touchline before kickoff, a packed compact city stadium under bright floodlights ahead, tense atmosphere, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep016/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 2.71,
+      "narration": "전반 18분, 세라핌의 선제골!",
+      "caption": "전반 18분\n세라핌 선제골",
+      "imagePrompt": "A football flying past a diving goalkeeper into the net in a blur of motion, net rippling under floodlights, dynamic close-up centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep016/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 3.41,
+      "narration": "후반 21분, 고재현이 쐐기를 박습니다.",
+      "caption": "후반 21분\n고재현 쐐기골",
+      "imagePrompt": "A player in a plain sky blue kit seen from behind sprinting toward the corner flag with arms spread wide, travelling fans in sky blue cheering behind the barrier, floodlit night, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep016/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 4.39,
+      "narration": "2대 0 완승. 대구가 K리그1 복귀를 확정합니다!",
+      "caption": "2-0 완승\n승격 확정!",
+      "imagePrompt": "A section of travelling away fans seen from behind waving sky blue scarves and flags above their heads under exploding confetti, golden floodlight haze, wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep016/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 6.85,
+      "narration": "2016년 이후 구단 역사상 두 번째 승격. 10년을 함께한 세징야와 함께 이룬 승격입니다.",
+      "caption": "구단 두 번째 승격\n세징야와 함께",
+      "imagePrompt": "A veteran player in a plain sky blue kit with the number hidden, seen from behind raising both arms toward cheering fans under floodlights, sky blue confetti drifting down, emotional cinematic moment, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep016/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.15,
+      "narration": "2027년 K리그1, 대구의 반격이 시작됩니다!",
+      "caption": "2027 K리그1\n대구의 반격",
+      "imagePrompt": "A single football resting on the center spot of an empty floodlit pitch with sky blue light washing over the stands, dramatic symmetrical composition, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep016/assets/s10.jpg"
+    }
+  ]
+}

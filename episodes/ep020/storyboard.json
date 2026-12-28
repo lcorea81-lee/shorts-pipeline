@@ -1,0 +1,86 @@
+{
+  "episodeId": "ep020",
+  "title": "1부 복귀 수원\n영입 루머 체크",
+  "fps": 30,
+  "visualStyle": "Cinematic sports documentary photography, winter off-season football atmosphere, deep royal blue palette with crisp white and subtle red accents, cool floodlights mixed with warm golden highlights, light film grain, anonymous people seen from behind or with blurred faces, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.85,
+      "narration": "3년 만에 1부로 돌아온 수원 삼성. 누구와 함께 싸울까요?",
+      "caption": "3년 만의 1부\n누구와 싸울까?",
+      "summaryPoints": [
+        "2027 K리그1 복귀",
+        "겨울 이적시장 주목"
+      ],
+      "imagePrompt": "Fans in plain blue scarves seen from behind raising their arms in a packed stadium stand under bright floodlights, blue smoke drifting, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep020/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 5.22,
+      "narration": "11월 8일, 용인을 2대 0으로 꺾고 승격을 확정했습니다.",
+      "caption": "11월 8일\n승격 확정",
+      "summaryPoints": [
+        "용인FC전 2-0 승",
+        "2023 강등 후 3년"
+      ],
+      "imagePrompt": "Players in plain blue kits seen from behind celebrating together in a huddle on a floodlit pitch at night, confetti in the air, centered wide shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep020/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.87,
+      "narration": "11월 21일엔 경남을 3대 1로 잡고 K리그2 우승까지 차지했죠.",
+      "caption": "K리그2 우승까지\n이정효 첫해 매직",
+      "summaryPoints": [
+        "경남전 3-1 승",
+        "승격+우승 동시 달성"
+      ],
+      "imagePrompt": "A silver trophy on a pedestal at the center of a dark stadium pitch, blue and white streamers falling, spotlight from above, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep020/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 5.32,
+      "narration": "커뮤니티에선 박태준, 심상민, 강준혁의 이름이 거론됩니다.",
+      "caption": "커뮤니티 루머\n박태준·심상민·강준혁",
+      "summaryPoints": [
+        "※ 커뮤니티 루머",
+        "언론·구단 확인 전"
+      ],
+      "imagePrompt": "A hand holding a glowing smartphone in a dark room, blue screen light illuminating the face from below with the face out of focus, blurred stadium poster on the wall, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep020/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 5.5,
+      "narration": "하지만 모두 커뮤니티 루머일 뿐, 언론 확인이나 구단 발표는 없습니다.",
+      "caption": "언론 확인·발표\n아직 없음",
+      "summaryPoints": [
+        "구단 공식 발표 없음",
+        "확인 전엔 루머일 뿐"
+      ],
+      "imagePrompt": "An empty blue locker room with a single plain white jersey hanging on a hook, soft cold light from above, quiet waiting mood, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep020/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 5.18,
+      "narration": "명가의 1부 복귀 시즌, 첫 오피셜의 주인공은 누가 될까요?",
+      "caption": "첫 오피셜\n주인공은 누구?",
+      "summaryPoints": [
+        "이정효 2년 차",
+        "K리그1 생존이 목표"
+      ],
+      "imagePrompt": "A coach in a dark navy coat seen from behind standing alone at the edge of an empty winter pitch at dawn, breath vapor in cold air, golden sunrise behind the stadium, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep020/assets/s6.jpg"
+    }
+  ]
+}

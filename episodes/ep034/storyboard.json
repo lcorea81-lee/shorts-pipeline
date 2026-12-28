@@ -1,0 +1,151 @@
+{
+  "episodeId": "ep034",
+  "title": "2027 포항\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.22,
+      "narration": "포항의 겨울, 십칠 년 만에 외국인 감독이 온다는 보도가 나왔습니다.",
+      "caption": "17년 만의\n외국인 감독?",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "새 감독 선임이 1순위"
+      ],
+      "imagePrompt": "Wide shot of an empty seaside football stadium with steelworks chimneys in the far distance, a flat rectangular banner hanging from the stands showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, an empty coach's dugout chair in the foreground, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep034/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.71,
+      "narration": "포항은 시월 삼십일, 박태하 감독과 계약을 해지했습니다.",
+      "caption": "박태하 감독과\n결별",
+      "summaryPoints": [
+        "10월 30일 구단 공식 발표",
+        "김성재 대행 체제로 마무리"
+      ],
+      "imagePrompt": "A middle-aged football coach seen from behind wearing a club training jacket in black with red trim, matching the colors of the jersey in the first reference image, with the club crest from the second reference image, reproduced accurately, printed on the back, walking slowly away along the touchline of a sunlit pitch toward the tunnel, long shadow on the grass, warm afternoon light, gentle breeze, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep034/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.83,
+      "narration": "올 시즌은 리그 구위, 오 년 만에 파이널 에이 진출에도 실패했습니다.",
+      "caption": "리그 9위,\n파이널A 실패",
+      "summaryPoints": [
+        "11승 12무 15패, 승점 45",
+        "5년 만의 파이널A 탈락"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: red and black horizontal hooped shirt with sponsor logos as shown, black shorts and black socks, sitting on the grass of a sunlit pitch with heads bowed after a match, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a banner in the half-empty stands, bright blue sky with drifting clouds, quiet melancholy wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep034/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.69,
+      "narration": "십이월 십육일에는 김영완 전력강화실장이 새 단장으로 선임됐습니다.",
+      "caption": "김영완\n신임 단장 선임",
+      "summaryPoints": [
+        "12월 16일 구단 발표",
+        "첫 과제는 새 감독 선임"
+      ],
+      "imagePrompt": "A man in a dark suit seen from behind standing at a large office window, looking down at a sunlit football pitch, a tidy desk with blank documents and a coffee cup in the foreground, the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, framed on the wall, bright blue sky and white clouds outside, calm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep034/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.32,
+      "narration": "후임으로는 네덜란드 출신, 서른아홉 살 멜빈 보엘 감독이 거론됩니다.",
+      "caption": "후임 유력,\n멜빈 보엘",
+      "summaryPoints": [
+        "1987년생 네덜란드 출신",
+        "로마노 \"포항과 합의\""
+      ],
+      "imagePrompt": "A tactics board with magnetic pieces leaning on an empty dugout bench, a small orange scarf draped over the bench beside a folded coach's jacket, a distant windmill painted on a mural behind the stadium seats, sunlit pitch in the background, soft warm light, gentle breeze, medium close-up, no readable text",
+      "motion": "pan-right",
+      "mediaPath": "ep034/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.15,
+      "narration": "고 어헤드 이글스를 이끌며 유로파리그에서 애스턴 빌라를 꺾기도 했습니다.",
+      "caption": "유로파리그서\n빌라 격파",
+      "summaryPoints": [
+        "前 고 어헤드 이글스 감독",
+        "강한 압박·유망주 기용"
+      ],
+      "imagePrompt": "Football players in plain unbranded red and yellow kits, seen from behind, pressing high and closing down an opponent in plain unbranded claret kit near the halfway line, packed European stadium with cheering crowd, bright afternoon sunlight, towering white clouds, dynamic wide action shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep034/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.06,
+      "narration": "이 년 계약에 코치 두 명이 함께 온다는 보도도 있지만, 공식 발표는 아직입니다.",
+      "caption": "2년 계약설,\n공식 발표 전",
+      "summaryPoints": [
+        "보도: 2년 계약·코치 2명",
+        "구단 공식 발표 아직"
+      ],
+      "imagePrompt": "Close-up of blank contract papers and a fountain pen resting on a wooden table beside a window, the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, embossed on a folder, sunlit stadium pitch visible through the window, warm golden light, soft breeze moving a curtain, no readable text",
+      "motion": "zoom-out",
+      "mediaPath": "ep034/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 5.83,
+      "narration": "선수 쪽에선 에프씨안양의 스물두 살 윙어 채현우 영입 보도가 나왔습니다.",
+      "caption": "안양 채현우\n영입 보도",
+      "summaryPoints": [
+        "현 소속: FC안양",
+        "스포츠한국 단독(12/14)"
+      ],
+      "imagePrompt": "A young winger seen from behind in a plain grey training bib and black shorts, dribbling the ball at speed down the wing of a sunlit training pitch, face not visible, cones and goals in the background, green hills and bright blue sky with towering clouds, dynamic low-angle tracking shot",
+      "motion": "pan-right",
+      "mediaPath": "ep034/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.73,
+      "narration": "광주의 에프에이 공격수 신창무, 전남의 준족 윙어 정지용 영입 보도도 잇따랐습니다.",
+      "caption": "신창무·정지용\n영입 보도",
+      "summaryPoints": [
+        "신창무: 광주 FA (스포츠서울)",
+        "정지용: 전남 (엑스포츠뉴스)"
+      ],
+      "imagePrompt": "Two football players seen from behind in plain grey training bibs and black shorts, one a left-footed attacker striking a ball, the other a fast winger sprinting down the touchline, faces not visible, sunlit training pitch with green hills, bright blue sky with towering white clouds, dynamic wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep034/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.59,
+      "narration": "출처가 불분명한 설로는 유강현, 강상우 영입설도 돌고 있습니다.",
+      "caption": "출처 불분명한\n설도 돈다",
+      "summaryPoints": [
+        "IN설: 유강현·강상우 등",
+        "언론 보도는 미확인"
+      ],
+      "imagePrompt": "Three football players in plain grey training bibs seen from behind as dark silhouettes, standing far apart on a sunlit training pitch, faces not visible, long shadows on the grass, scattered footballs, bright blue sky with drifting clouds, mysterious yet calm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep034/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 6.01,
+      "narration": "새 감독과 함께 스틸러스가 부활할 수 있을지, 공식 발표를 지켜봐야겠습니다.",
+      "caption": "스틸러스 부활,\n지켜보자",
+      "summaryPoints": [
+        "공식 발표 전까지는 루머",
+        "구단 공식 채널 확인"
+      ],
+      "imagePrompt": "Joyful supporters seen from behind in the stands, every single supporter wearing an exact replica of the jersey in the first reference image: red and black horizontal hooped shirt with sponsor logos as shown, black shorts and black socks, two of them holding up a flat rectangular banner with both hands, front side facing the viewer, showing the club crest from the second reference image, reproduced accurately, not mirrored, confetti in the sunlight, bright blue sky with towering white clouds, uplifting wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep034/assets/scene_11.jpg"
+    }
+  ]
+}

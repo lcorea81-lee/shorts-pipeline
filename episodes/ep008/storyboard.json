@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep008",
+  "fps": 30,
+  "visualStyle": "Nostalgic 1990s Korean film photography look, warm faded colors with heavy grain, old concrete stadium under floodlights, dramatic red smoke contrasting with deep blue accents, anonymous people with faces not distinguishable, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 3.85,
+      "narration": "K리그 네거티브 응원의 시작일까요?",
+      "caption": "네거티브 응원의\n시작?",
+      "imagePrompt": "Thick red smoke billowing over an old concrete stadium stand at night under floodlights, silhouettes of fans seen from behind, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep008/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.76,
+      "narration": "1996년 6월 16일, 안양 원정.",
+      "caption": "1996.6.16\n안양 원정",
+      "imagePrompt": "A small group of fans seen from behind walking up concrete stadium steps carrying blue flags rolled up, evening light, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep008/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.91,
+      "narration": "수원 응원 모임 윙즈가 안양 LG 홈구장을 찾았습니다.",
+      "caption": "윙즈, 안양 LG\n홈구장으로",
+      "imagePrompt": "A small cluster of away fans in blue seen from behind in a corner of a large mostly empty old stadium, floodlights glaring, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep008/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 3.3,
+      "narration": "후반전 선수 입장 순간.",
+      "caption": "후반전\n선수 입장",
+      "imagePrompt": "Anonymous football players in plain kits walking out onto a floodlit pitch seen from behind at a low angle, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep008/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 4.21,
+      "narration": "타도 LG라고 적은 종이 네 장을 찢으며",
+      "caption": "'타도! LG'\n종이 4장을 찢다",
+      "imagePrompt": "Four large sheets of paper held up side by side above a stadium railing being torn apart by anonymous hands, the paper surfaces blank and facing away, scraps flying in the floodlight with a red glow from below, centered with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep008/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 3.42,
+      "narration": "붉은 연막탄을 피웠습니다.",
+      "caption": "붉은 연막탄",
+      "imagePrompt": "A burning red smoke flare held up in the stands with dense crimson smoke swirling against a dark night sky and floodlights, faces hidden, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep008/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 5.17,
+      "narration": "장면은 TV로 나갔고, 경기 뒤 언론에도 오르내렸죠.",
+      "caption": "TV 중계\n경기 후 언론까지",
+      "imagePrompt": "A vintage 1990s CRT television showing a blurry image of red smoke in a stadium, sitting in a dim living room, nostalgic film grain, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep008/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 3.78,
+      "narration": "신문은 치졸한 응원이라 비판했습니다.",
+      "caption": "언론\n\"치졸한 응원\"",
+      "imagePrompt": "A stack of folded vintage newspapers on a wooden table under a desk lamp, pages blurred and unreadable, warm nostalgic light, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep008/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 4.64,
+      "narration": "삼성과 LG 고위층까지 얘기가 올라갔다고 하죠.",
+      "caption": "삼성·LG\n고위층까지",
+      "imagePrompt": "Two empty leather executive chairs facing each other across a long dark boardroom table, dramatic side light through blinds, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep008/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.93,
+      "narration": "수원과 안양, 라이벌 역사의 한 장면입니다.",
+      "caption": "수원 vs 안양\n라이벌의 한 장면",
+      "imagePrompt": "A blue scarf and a red scarf lying crossed on old concrete stadium steps under floodlights, faint red smoke drifting, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep008/assets/s10.jpg"
+    }
+  ]
+}

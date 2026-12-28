@@ -1,0 +1,34 @@
+{
+  "episodeId": "ep003",
+  "fps": 30,
+  "visualStyle": "Cinematic photorealistic, dark blue night ambience with warm monitor glow, shallow depth of field, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.64,
+      "narration": "새벽 두 시, 왜 코딩이 더 잘될까요?",
+      "caption": "새벽 2시,\n코딩이 잘되는 이유",
+      "imagePrompt": "A developer silhouetted in front of a glowing monitor typing intently, dark room lit only by the screen and a small desk lamp, centered subject with clean negative space at top and bottom",
+      "mediaPath": "",
+      "motion": "zoom-in"
+    },
+    {
+      "id": "s2",
+      "durationSec": 9.44,
+      "narration": "알림도, 메신저도, 말 거는 사람도 없습니다. 방해가 사라지면 뇌는 깊은 몰입에 들어갑니다.",
+      "caption": "알림 0개,\n방해 0번",
+      "imagePrompt": "A smartphone lying face down and silent beside a mechanical keyboard on a dark wooden desk, soft blue moonlight from a window and warm screen glow, centered top-down shot with clean negative space at top and bottom",
+      "mediaPath": "",
+      "motion": "pan-left"
+    },
+    {
+      "id": "s3",
+      "durationSec": 6.13,
+      "narration": "다만 수면 부족은 집중력을 갉아먹으니, 새벽 코딩은 가끔만 즐기세요.",
+      "caption": "단, 잠은\n꼭 챙기세요",
+      "imagePrompt": "A laptop gently closing on a desk as early dawn light begins to fill a quiet room, cool blue fading into soft orange sunrise tones, centered medium shot with clean negative space at top and bottom",
+      "mediaPath": "",
+      "motion": "zoom-out"
+    }
+  ]
+}

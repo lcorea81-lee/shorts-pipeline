@@ -1,0 +1,164 @@
+{
+  "episodeId": "ep041",
+  "title": "팬클럽 없는 팀,\n부천 헤르메스",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.48,
+      "narration": "천구백구십칠 년, 목동 근처 중학생이 묻습니다. 유공은 팬클럽이 없나요?",
+      "caption": "\"유공은\n팬클럽이 없나요?\"",
+      "summaryPoints": [
+        "1997.6 하이텔 축구동 질문",
+        "목동 근처 사는 중3 학생"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Nostalgic medium shot of a Korean middle school boy in a 1990s school uniform sitting at a desk in a small apartment room, typing on a beige CRT computer whose screen glows blue without readable text, a round black-and-white association soccer ball under the desk, through the window an old concrete stadium with floodlight towers visible beyond rows of apartment blocks, bright blue sky with towering white clouds, warm afternoon sunlight, hopeful curious mood",
+      "mediaPath": "ep041/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 9.63,
+      "narration": "사실 처음이 아니었습니다. 구십오 년, 유공 코끼리 회원 가입이 줄을 잇지만, 응원 모임이 아닌 구단 멤버십이었죠.",
+      "caption": "1995, 구단 멤버십\n가입 행렬",
+      "summaryPoints": [
+        "1995.3 유공 코끼리 회원 가입",
+        "응원 모임 아닌 구단 멤버십"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Warm medium shot of a cheerful young Korean man in 1990s casual clothes at his front door opening a large envelope from a football club, pulling out a small fan book, a plastic membership card and paper match tickets with no readable text, a little elephant mascot drawing on the envelope, his younger sibling peeking excitedly, sunny apartment corridor with potted plants, bright blue spring sky with white clouds, golden sunlight, joyful nostalgic mood",
+      "mediaPath": "ep041/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 7.78,
+      "narration": "하지만 마음은 제각각. 저는 역시 포항 팬, 탈퇴 못 하나요? 회원 모임도 오래가지 못했습니다.",
+      "caption": "회원 모임도\n오래가지 못했다",
+      "summaryPoints": [
+        "\"저는 역시 포항 팬\"",
+        "회원 모임도 오래가지 못해"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Bittersweet wide shot of an almost empty old concrete stadium terrace in the late afternoon, a few scattered young Korean fans in casual 1990s clothes sitting far apart from each other, one walking away up the steps, a forgotten plain folded flag and a small drum left on a seat, long shadows, dry leaves blowing in the wind, blue sky with soft white clouds, golden light, quiet melancholy mood",
+      "mediaPath": "ep041/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.94,
+      "narration": "구십육 년, 팀은 부천으로 갔지만 홈은 서울 목동. 부천 팬클럽은 없습니까?",
+      "caption": "\"부천 팬클럽은\n없습니까?\"",
+      "summaryPoints": [
+        "1996 부천 연고, 홈경기는 목동",
+        "1996.6 \"부천 팬클럽은 없습니까?\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Close-medium shot of a young Korean man in 1990s clothes at a beige CRT computer, pausing with a slightly embarrassed smile as he presses the backspace key, the blue screen glowing without readable text, a small city stadium with floodlights seen through the window under a bright summer sky with towering white clouds, warm sunlight, gentle humorous mood",
+      "mediaPath": "ep041/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 3.55,
+      "narration": "팔월에도, 시월에도 같은 질문. 대답은 없었죠.",
+      "caption": "8월에도, 10월에도\n같은 질문",
+      "summaryPoints": [
+        "1996.8 \"없는 거 같은디\"",
+        "1996.10 \"가입하고 싶습니다\""
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Gentle lonely composition of three different young Korean fans in 1990s clothes in three separate small rooms shown side by side, each at a beige CRT computer with a blue glowing screen without readable text, waiting with chin in hand, a calendar on the wall turning from summer to autumn, autumn leaves outside one window and summer clouds outside another, soft golden light, wistful waiting mood",
+      "mediaPath": "ep041/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 9.5,
+      "narration": "빈자리는 윤정환 팬클럽 제리가 채웠습니다. 이듬해 오월, 한 골수팬이 묻자 답은 같았죠. 현재는 없습니다.",
+      "caption": "\"현재는\n없습니다\"",
+      "summaryPoints": [
+        "윤정환 팬클럽 '제리'",
+        "1997.5 \"현재는 없습니다\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Medium-wide shot of a small group of young Korean fans in casual 1990s clothes on an old concrete stadium terrace, holding up a plain white hand-made cloth banner reading '윤정환 팬클럽' in navy and '제리' in large red letters, cheering for one player, many empty seats around them, bright blue sky with white clouds, golden sunlight, warm but slightly lonely mood",
+      "mediaPath": "ep041/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 7.13,
+      "narration": "엿새 뒤, 그 골수팬이 직접 손을 듭니다. 팬클럽이 없다는 건 안타까운 일.",
+      "caption": "\"유공 팬클럽이 없다는 건\n안타까운 일\"",
+      "summaryPoints": [
+        "1997.5 질문 엿새 뒤",
+        "직접 팬클럽 결성 제안"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Determined close-medium shot of a young Korean man in his twenties in 1990s clothes typing on a beige CRT computer late at night, the screen glowing blue without readable text, a desk lamp, a round black-and-white association soccer ball and a small pennant on the shelf, through the window the night city with a stadium's dark floodlight towers, a hint of dawn sky with clouds, hopeful resolute mood",
+      "mediaPath": "ep041/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.67,
+      "narration": "동의 글이 달립니다. 목동 응원은 북 세 개만 두들기더라.",
+      "caption": "\"아직도\n팬클럽이 없다니\"",
+      "summaryPoints": [
+        "1997.5 \"북 세 개만 두들기더라\"",
+        "참여는 아직 적어"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Chaotic, disorganized, slightly comical medium-wide shot set entirely inside the spectator stand of an old 1990s Korean concrete stadium, no running track visible, only ONE young Korean man alone on the terrace steps wildly banging three big bass drums on a rack, out of rhythm, a drumstick flying, small children running and chasing each other along the steps between them, a few puzzled spectators, and on a lower step in the foreground one young man sitting with arms crossed, sighing with a disappointed face, bright blue sky with towering white clouds, golden sunlight",
+      "mediaPath": "ep041/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.66,
+      "narration": "팔월, 그 중학생이 다시 묻습니다. 누구 없나요? 며칠 뒤, 서포터 모집 공고.",
+      "caption": "\"누구\n없나요?\"",
+      "summaryPoints": [
+        "1997.8 \"누구 없나요?\"",
+        "1997.8 서포터 모집 공고"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Medium shot of the same Korean middle school boy in a summer school uniform standing alone on an old concrete stadium terrace, looking around the empty seats with his hand shading his eyes, a round black-and-white association soccer ball under his arm, in the distance a young man pinning a plain paper notice with no readable text on a board near the stadium gate, bright summer blue sky with towering white clouds, golden sunlight, hopeful turning-point mood",
+      "mediaPath": "ep041/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.69,
+      "narration": "구월, 발기인 열네 명. 시월, 축구동 다섯 번째 서포터로 등록.",
+      "caption": "발기인 14명,\n다섯 번째 등록",
+      "summaryPoints": [
+        "1997.9 발기인 14명",
+        "1997.10 축구동 서포터 등록"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Warm group shot of fourteen young Korean football fans of different ages in casual 1990s autumn clothes gathered around a table in a small sunny community room, smiling and shaking hands, a sheet of paper with signatures but no readable text in the middle, a round black-and-white association soccer ball and a plain red scarf on the table, a window showing autumn trees and blue sky with white clouds, golden light, joyful founding mood",
+      "mediaPath": "ep041/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 6.1,
+      "narration": "목동 첫 응원. 한 회원은 씁니다. 이 재밌는 걸 왜 전엔 몰랐을까.",
+      "caption": "\"이 재밌는 걸\n왜 몰랐을까\"",
+      "summaryPoints": [
+        "1997.10 부천서포터즈의 첫 응원",
+        "티·모자·목도리 나눔"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Three-quarter side view from about 45 degrees, rows of seats and the front railing receding diagonally, lively shot of young Korean supporters gathered together in one section of the stand for their very first meeting, smiling and clapping, a young woman in the front row clapping with sparkling eyes as if seeing a match for the first time; every single supporter wears the same long-sleeve t-shirt that is an exact replica of the shirt in the first reference image (copy only the shirt), no jackets, worn with jeans, plain teal-cyan knitted scarves matching the shirt with short bright yellow fringe tassels only at the ends, about 40 percent wear plain teal-cyan baseball caps; the stadium setting copies the second reference photo: an old 1990s Korean stadium stand with rows of orange-red plastic seats behind the group, a long flat red cloth banner stretched along the front railing reading '소리가 좋은 엔진오일' in white letters like the reference photo, no drums, no flags; autumn sunlight, blue sky with white clouds",
+      "mediaPath": "ep041/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 7.87,
+      "narration": "십이월, 이름은 헤르메스. 부천의 열두 번째 선수. 여러분 팀의 팬클럽은 몇 번 만에 생겼나요?",
+      "caption": "공식 명칭\n'헤르메스'",
+      "summaryPoints": [
+        "1997.12 공식 명칭 '헤르메스'",
+        "구호 \"To be number One\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic hopeful wide shot of a big crowd of young Korean supporters packed together in the stand, raising their arms and cheering toward a bright winter sky, like a proud group photo; every single supporter wears the same long-sleeve t-shirt that is an exact replica of the shirt in the first reference image (copy only the shirt), no jackets, worn with jeans, plain teal-cyan knitted scarves matching the shirt with short bright yellow fringe tassels only at the ends, about 40 percent wear plain teal-cyan baseball caps; the stadium setting copies the second reference photo: an old 1990s Korean stadium stand with rows of orange-red plastic seats behind the group, a long flat red cloth banner stretched along the front railing reading '소리가 좋은 엔진오일' in white letters like the reference photo, the stadium name '목동종합운동장' shown on the stand structure above the seats, no drums, no flags; crisp blue sky with towering white clouds, golden sunlight, triumphant new beginning mood",
+      "mediaPath": "ep041/assets/scene_12.jpg"
+    }
+  ]
+}

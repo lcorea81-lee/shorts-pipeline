@@ -1,0 +1,242 @@
+{
+  "episodeId": "ep040",
+  "title": "안양 서포터즈\nRED 이야기",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.48,
+      "narration": "안양에 프로축구 팀이 오자, 붉은 서포터즈가 태어났습니다.",
+      "caption": "안양에 태어난\n붉은 서포터즈",
+      "summaryPoints": [
+        "안양 LG 치타스 서포터즈",
+        "이름은 RED"
+      ],
+      "imagePrompt": "Low-angle shot of a group of young Korean football supporters standing proudly on old concrete stadium terraces, all wearing short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: red shirt with thin white vertical pinstripes, white open polo collar, large white Korean '디지털' and 'LG' sponsor lettering with black outline across the chest, small round club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, waving big plain red flags and a plain wooden drum with a blank white drumhead, red flags snapping in the wind, bright midsummer blue sky with towering white clouds, strong golden sunlight, epic cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.8,
+      "narration": "천구백구십육 년, 엘지 치타스는 서울 동대문을 떠나 안양에 자리를 잡았습니다.",
+      "caption": "1996년,\nLG 안양으로",
+      "summaryPoints": [
+        "동대문 떠난 서울 3팀",
+        "안양종합운동장 시대"
+      ],
+      "imagePrompt": "Wide aerial establishing shot of a 1990s Korean satellite city with low apartment blocks and green mountains around it, an old open-air athletics stadium with a red running track around a green football pitch in the middle of the town, a team bus with plain red stripes driving along a tree-lined road toward the stadium, bright summer blue sky with towering fluffy white clouds, warm sunlight, high angle",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.71,
+      "narration": "하지만 첫해 응원석은 앰프 소리와 치어리더가 주인공이었죠.",
+      "caption": "첫해 응원석은\n앰프와 치어리더",
+      "summaryPoints": [
+        "앰프·치어리더 중심 응원",
+        "자발적 서포터 문화는 아직"
+      ],
+      "imagePrompt": "Old concrete football stadium stands in daylight, a row of cheerleaders in plain red and white uniforms with pom-poms dancing on a small stage in front of the stands next to big loudspeakers and a loud amplifier, scattered spectators sitting and watching politely, a few bored faces, green pitch below, bright blue sky with white clouds, sunny afternoon, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep040/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.45,
+      "narration": "그해 유월, 수원 서포터즈는 안양 원정에서 타도 엘지를 외쳤습니다.",
+      "caption": "1996.6.16\n타도 LG",
+      "summaryPoints": [
+        "안양 원정, 수원 2:0 승",
+        "붉은 연막 퍼포먼스"
+      ],
+      "imagePrompt": "In the stands behind the goal of a packed old open-air stadium, young Korean supporters in 1990s jeans and plain blue or white t-shirts hold up a huge banner made of four large white poster sheets taped together in a two-by-two grid, the tape seams clearly visible; exactly one big hand-painted character centered on each of the four sheets: top-left sheet '타' and top-right sheet '도' in bold black brush strokes, bottom-left sheet 'L' and bottom-right sheet 'G' in large crimson brush strokes, so the banner reads '타 도' on the top line and 'L G' on the bottom line, no other letters; the banner is ripped open down the middle and a supporter bursts through the ragged tear with an excited face, waving a tall flagpole whose white flag shows the navy 'Blue Wings' wing logo from the reference image, logo not mirrored, a lit red smoke canister at the top of the flagpole pouring thick red smoke, bright blue sky with towering white clouds, low-angle shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.71,
+      "narration": "당시 수원 서포터의 회고에선, 이 사건이 안양이 서포터를 돌아보는 계기가 됐다고 합니다.",
+      "caption": "안양을\n깨운 계기?",
+      "summaryPoints": [
+        "수원청익실록 저자의 평가",
+        "회고 속 주장"
+      ],
+      "imagePrompt": "A thoughtful young Korean football fan in a plain red t-shirt standing alone on empty old concrete stadium terraces after a match, looking across the pitch at drifting traces of red smoke fading into the sky, scattered torn white paper on the steps, gentle breeze in his hair, bright afternoon sky with towering white clouds, golden sunlight, reflective medium shot from behind",
+      "motion": "pan-left",
+      "mediaPath": "ep040/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 9.22,
+      "narration": "안양 팬들은 천구백구십육 년부터 서포터즈 결성을 준비했습니다. 경기장을 찾던 축구팬들이 하나둘 뜻을 모았죠.",
+      "caption": "1996년부터\n결성 준비",
+      "summaryPoints": [
+        "경기장 찾던 안양 팬들",
+        "1996년부터 결성 준비"
+      ],
+      "imagePrompt": "Cozy daytime scene in a small 1990s Korean cafe with sunlight streaming through big windows, a circle of young Korean football fans in casual 1990s clothes leaning over a wooden table covered with hand-drawn flag sketches, a stack of red fabric and a match schedule poster, excited smiling faces, green trees and blue sky with white clouds outside the window, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 13.95,
+      "narration": "그리고 천구백구십칠 년 사월 이십육일, 대전과의 홈경기. 레드의 첫 공식 응원이었습니다. 응원하려고 모인 단체이기에, 결성일 대신 이날을 공식 기록으로 남겼죠.",
+      "caption": "1997.4.26\n첫 공식 응원",
+      "summaryPoints": [
+        "안양 홈 대전전 데뷔",
+        "결성일 대신 데뷔일 기록"
+      ],
+      "imagePrompt": "Young Korean supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: red shirt with thin white vertical pinstripes, white open polo collar, large white Korean '디지털' and 'LG' sponsor lettering with black outline across the chest, small round club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, standing together on old concrete stadium terraces and proudly raising a huge flat rectangular white flag with both hands, front side facing the viewer, showing the shield emblem from the second reference image reproduced faithfully, red center stripe with yellow sides, white cursive LG lettering and a white ribbon banner, lettering reading left to right, not mirrored, bright midsummer blue sky with towering white clouds, golden sunlight, triumphant low-angle shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.71,
+      "narration": "그해부터 안양 서포터즈도 수원 원정길에 오르기 시작했죠.",
+      "caption": "1997년부터\n수원 원정",
+      "summaryPoints": [
+        "안양 서포터즈 수원 원정",
+        "1번 국도 지지대 고개"
+      ],
+      "imagePrompt": "Young Korean supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: red shirt with thin white vertical pinstripes, white open polo collar, large white Korean '디지털' and 'LG' sponsor lettering with black outline across the chest, small round club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, walking cheerfully along a 1990s Korean national highway crossing a green forested mountain pass, carrying rolled red flags and a plain drum, old cars and a bus passing by, distant city in the valley ahead, bright summer blue sky with towering white clouds, wind in their hair, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep040/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 5.69,
+      "narration": "천구백구십팔 년엔 국내 서포터즈 처음으로 홍염을 썼다고 알려져 있습니다.",
+      "caption": "붉은 유니폼,\n붉은 홍염",
+      "summaryPoints": [
+        "1998년 홍염 응원",
+        "국내 최초 (나무위키)"
+      ],
+      "imagePrompt": "Supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: red shirt with thin white vertical pinstripes, white open polo collar, large white Korean '디지털' and 'LG' sponsor lettering with black outline across the chest, small round club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, packed on old concrete stadium terraces, several of them holding up burning red flares that glow brightly and release clouds of red smoke, big plain red flags waving through the smoke, raised fists, late-afternoon golden sunlight and a bright blue sky with towering white clouds above the smoke, dramatic low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.27,
+      "narration": "이천 년, 안양 엘지는 케이리그 정상에 오르며 전성기를 맞았습니다.",
+      "caption": "2000년\nK리그 우승",
+      "summaryPoints": [
+        "안양 LG 2000 K리그 우승",
+        "안양 LG의 전성기"
+      ],
+      "imagePrompt": "Joyful supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: shirt with wide vertical stripes of red and navy blue, red collar with navy trim, a large white infinity-like swoosh sponsor logo with small white Korean '카이' lettering below it across the chest, small red shield club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops celebrating in old concrete stadium terraces, red and white paper confetti raining down, red flags waving, a golden trophy raised by players in matching red and navy striped kits seen small from behind on the green pitch below, bright blue sky with towering white clouds, golden sunlight, triumphant wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 5.13,
+      "narration": "이천이 년 월드컵 뒤엔, 레드의 응원석도 사람들로 가득 찼죠.",
+      "caption": "2002년 이후\n붉게 찬 응원석",
+      "summaryPoints": [
+        "2002 월드컵 효과",
+        "인원 폭발적 증가 (나무위키)"
+      ],
+      "imagePrompt": "A huge crowd of young supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the first reference image: shirt with wide vertical stripes of red and navy blue, red collar with navy trim, a large white infinity-like swoosh sponsor logo with small white Korean '카이' lettering below it across the chest, small red shield club badge on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops packing a whole stand of an old stadium, singing with raised arms, giant plain red flags and banners without text, drums beating, overwhelming sea of red, bright summer blue sky with towering white clouds, golden sunlight, epic high-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 5.32,
+      "narration": "그해 팔월 수원에선, 격파안양 카드섹션이 펼쳐졌다고 전해집니다.",
+      "caption": "2002.8.18\n격파안양",
+      "summaryPoints": [
+        "수원:안양 38,245명",
+        "빅버드 첫 카드섹션 (위키)"
+      ],
+      "imagePrompt": "Faithfully reproduce the reference photograph as a hand-drawn anime film still, keeping its exact composition, camera angle and colors: a frontal view from the halfway line of the stand behind the goal in a large modern stadium; the whole lower tier is one continuous card section where every supporter holds up a card, forming a solid royal blue background with four giant white Korean characters spelled exactly 격 파 안 양 stretching edge to edge across the lower tier, letters made directly of white cards inside the crowd, no separate panels or boxes, the second character is 파 (ㅍ with the vowel ㅏ having only ONE short horizontal stroke), not 퍄, the third character is 안 with a clear ㄴ at the bottom; above it, a row of dark navy supporter banners hanging along the balcony front between the tiers, the upper tier of blue seats with scattered spectators, below it, a row of advertising boards at pitch level with the small white goal in the middle, the green striped pitch with the center circle in the foreground; bright summer afternoon blue sky with towering white clouds above the stadium, warm golden sunlight, wide establishing shot",
+      "motion": "pan-right",
+      "mediaPath": "ep040/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 5.59,
+      "narration": "그런데 이천사 년 이월, 엘지는 갑자기 연고지를 서울로 옮겼습니다.",
+      "caption": "2004년 2월,\n서울로 떠난 LG",
+      "summaryPoints": [
+        "갑작스러운 연고 이전",
+        "안양을 떠난 팀"
+      ],
+      "imagePrompt": "An empty old athletics stadium in a Korean satellite city on a cold clear late-winter day, empty concrete stands with a few abandoned red flags lying on the steps, a lone team bus with plain red stripes driving away down a long road toward distant city towers, bare trees, bright blue sky with drifting white clouds, melancholy wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 4.94,
+      "narration": "레드와 안양 시민들은 시위로 맞섰지만, 팀은 돌아오지 않았습니다.",
+      "caption": "레드와 시민들\n거리로",
+      "summaryPoints": [
+        "릴레이 시위·항의",
+        "하루아침에 잃은 팀"
+      ],
+      "imagePrompt": "Young supporters in red winter jackets and ordinary Korean citizens standing together in a peaceful protest in front of a city building, holding plain red flags and blank white placards with no writing, determined sad faces, cold breath in the air, crisp winter sunlight, bright blue sky with white clouds, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep040/assets/scene_14.jpg"
+    },
+    {
+      "id": "scene_15",
+      "durationSec": 5.22,
+      "narration": "레드는 주저앉지 않고, 안양에 새 팀을 만들자는 운동에 나섰습니다.",
+      "caption": "주저앉지 않은\n레드",
+      "summaryPoints": [
+        "F.C.안양 창단후원회",
+        "2005년 3월 재결성 (나무위키)"
+      ],
+      "imagePrompt": "A small group of supporters all wearing plain black tops (black t-shirts or black sweatshirts, every single person in black, no other colored tops) with red scarves gathered around a long table in a sunny community hall, writing letters, folding leaflets without readable text and sorting petition papers, a plain red flag on the wall, hopeful determined faces, warm sunlight through tall windows, green trees and blue sky outside, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_15.jpg"
+    },
+    {
+      "id": "scene_16",
+      "durationSec": 6.34,
+      "narration": "그리고 이천십삼 년, 시민들과 함께 만든 시민구단 에프씨 안양이 창단됐습니다.",
+      "caption": "2013년\nFC안양 창단",
+      "summaryPoints": [
+        "9년 만의 안양 축구팀",
+        "시민들이 만든 시민구단"
+      ],
+      "imagePrompt": "Joyful crowd of supporters and citizens of all ages in purple plain short-sleeved football jersey tops with no logos and no lettering cheering in the stands of an athletics stadium, purple and white paper confetti in the air, purple flags waving, a huge purple flag showing the shield emblem from the first reference image reproduced faithfully: purple shield with white 'ANYANG' lettering, a white globe symbol, gold laurel ornaments, a gold ribbon at the bottom and a football on top, lettering reading left to right, not mirrored waving above the crowd, players in plain purple kits seen from behind walking onto the green pitch, bright spring blue sky with towering white clouds, golden sunlight, emotional wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_16.jpg"
+    },
+    {
+      "id": "scene_17",
+      "durationSec": 6.48,
+      "narration": "아주 붉은 것은 이미 보라색이다. 레드는 보라색 유니폼의 서포터즈가 됐습니다.",
+      "caption": "아주 붉은 것은\n이미 보라색",
+      "summaryPoints": [
+        "紅得發紫",
+        "FC안양 서포터즈 A.S.U. RED"
+      ],
+      "imagePrompt": "Close medium shot of supporters in purple plain short-sleeved football jersey tops with no logos and no lettering singing passionately in the stands, one older supporter in the middle holding a faded old plain red scarf next to a new plain purple scarf, red and purple flags waving together behind them, a huge purple flag showing the shield emblem from the first reference image reproduced faithfully: purple shield with white 'ANYANG' lettering, a white globe symbol, gold laurel ornaments, a gold ribbon at the bottom and a football on top, lettering reading left to right, not mirrored raised behind them, warm golden sunlight, bright blue sky with towering white clouds, poignant shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep040/assets/scene_17.jpg"
+    },
+    {
+      "id": "scene_18",
+      "durationSec": 4.62,
+      "narration": "지지대 더비, 그 라이벌전의 한 축은 이렇게 태어났습니다.",
+      "caption": "지지대 더비의\n한 축이 태어나다",
+      "summaryPoints": [
+        "지지대 더비 (수원-안양)",
+        "1997년 RED 데뷔에서 시작"
+      ],
+      "imagePrompt": "Medium shot from pitch level of two groups of young supporters on old concrete stadium terraces facing each other across a low fence: on the left, supporters in short-sleeved football jersey tops that are an exact replica of the jersey in the second reference image: royal blue shirt with a subtle tonal blue texture, white polo collar, three thin white stripes on each shoulder, large white 'Samsung SMART TV' sponsor lettering across the chest, small club emblem on the left chest, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, waving blue white and red striped flags; on the right, supporters in short-sleeved purple football jersey tops of the club whose emblem is the first reference image: solid deep violet purple shirt with thin white trim on the collar and sleeves, the shield emblem from the first reference image reproduced small and faithfully on the left chest (purple shield, white 'ANYANG' lettering, white globe, gold laurel ornaments), no sponsor text, no numbers on the front, worn with their own everyday jeans or casual trousers (not kit shorts), no other tops, waving purple flags and beating a plain drum; both groups singing passionately with raised fists, faces clearly visible, friendly rivalry, bright midsummer blue sky with towering white clouds, golden sunlight, dynamic composition",
+      "motion": "zoom-out",
+      "mediaPath": "ep040/assets/scene_18.jpg"
+    }
+  ]
+}

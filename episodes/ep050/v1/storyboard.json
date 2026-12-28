@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep050",
+  "title": "바람의 신이 된\n제주 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.62,
+      "narration": "제주 서포터의 이름은 바람의 신이었습니다. 섬의 첫 서포터, 어떻게 태어났을까요?",
+      "caption": "제주 서포터의 이름은\n'바람의 신'?",
+      "summaryPoints": [
+        "제주 서포터즈 '풍백'",
+        "뜻은 바람을 관장하는 신"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Dramatic low-angle shot of a young Korean supporter in a plain bright orange football shirt with no lettering standing on a windy stadium terrace, holding a huge plain orange flag that whips powerfully in a strong sea wind, hair and clothes blowing, swirling wind streaks and flying tangerine leaves in the air, the green slopes of a large gentle volcanic mountain in the distance, bright blue sky with towering white clouds, golden sunlight, mythic heroic mood",
+      "mediaPath": "ep050/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 7.68,
+      "narration": "이천육 년 이월, 부천의 팀이 바다를 건너 제주로 옵니다. 섬에 처음 생긴 프로 스포츠 팀이었죠.",
+      "caption": "섬에 처음 생긴\n프로 스포츠 팀",
+      "summaryPoints": [
+        "2006.2 제주 유나이티드 출범",
+        "제주도 유일의 프로 구단"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Wide shot of a large white passenger ferry crossing a sparkling deep blue sea toward a green volcanic island with a gentle broad mountain at its center, black basalt coastline and small villages with colorful roofs, seagulls and fresh sea breeze, a round black-and-white association soccer ball resting on the ferry deck rail in the foreground, bright blue sky with towering white clouds, warm sunlight, hopeful new beginning mood",
+      "mediaPath": "ep050/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 7.96,
+      "narration": "구단은 먼저 서포터 모임 제우스를 만듭니다. 하지만 원정 지원금 논란 끝에, 활동은 조용히 멈추죠.",
+      "caption": "구단이 만든 '제우스',\n조용히 멈추다",
+      "summaryPoints": [
+        "구단 조직 서포터즈 '제우스'",
+        "원정 지원금 논란으로 중단"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Melancholic medium shot of an empty section of modern stadium seats on a quiet afternoon, a single folded plain orange flag and a small drum left alone on a seat, scattered leaves drifting in the wind, the bright sea and green hills visible beyond the stadium roof, blue sky with white clouds, soft golden light, quiet bittersweet mood",
+      "mediaPath": "ep050/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 7.17,
+      "narration": "그러자 제주 축구팬들이 스스로 모입니다. 이름은 풍백. 바람을 다스리는 신이란 뜻이었죠.",
+      "caption": "팬들이 스스로 만든\n'풍백'",
+      "summaryPoints": [
+        "도민 팬들의 자발적 결성",
+        "풍백 = 바람을 관장하는 신"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Warm medium shot of a small group of young Korean football fans in casual summer clothes sitting in a circle on a grassy hill beside a black volcanic stone wall and tangerine trees, laughing and talking excitedly, one holding a plain orange flag that flutters in the wind, a round black-and-white association soccer ball in the middle, the sea glittering below, bright blue sky with towering white clouds, golden sunlight, friendly hopeful mood",
+      "mediaPath": "ep050/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 7.13,
+      "narration": "왜 하필 바람일까요? 서귀포 제주월드컵경기장엔 유난히 바람이 많이 불었기 때문입니다.",
+      "caption": "바람 많은 경기장,\n그래서 '풍백'",
+      "summaryPoints": [
+        "홈구장 제주월드컵경기장",
+        "바닷바람이 거센 서귀포"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Epic wide shot of a modern football stadium with a sweeping curved white roof standing on a green coastal hillside near the sea, a gentle broad volcanic mountain rising behind it, strong wind bending the palm trees and grass, flags on poles snapping in the wind, swirling wind streaks and clouds racing across a bright blue sky, warm golden sunlight, majestic refreshing mood",
+      "mediaPath": "ep050/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 7.03,
+      "narration": "곧 다른 응원을 꿈꾼 이들이 인세인 아일랜더를 만듭니다. 두 모임이 함께 엔석을 이끌었죠.",
+      "caption": "풍백 그리고\n인세인 아일랜더",
+      "summaryPoints": [
+        "또 하나의 모임 '인세인 아일랜더'",
+        "두 모임이 N석 응원 주도"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Medium-wide shot of two small groups of young Korean supporters side by side on a stadium terrace, all wearing plain bright orange football shirts with no lettering, one group waving plain orange flags and the other beating a big bass drum and raising scarves, both shouting toward the pitch with passion, wind blowing the flags, green hills and sea beyond the stadium, bright blue sky with towering white clouds, golden sunlight, energetic mood",
+      "mediaPath": "ep050/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 10.61,
+      "narration": "하지만 인원은 점점 줄었습니다. 현장엔 열 명 남짓. 결국 이천십칠 년 겨울, 풍백은 현장 응원을 쉬기로 합니다.",
+      "caption": "열 명 남짓,\n풍백이 쉬어가다",
+      "summaryPoints": [
+        "2015년경 현장 인원 약 10명",
+        "2017 시즌 후 현장 응원 중단"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Lonely but warm wide shot of about ten young Korean supporters in plain bright orange football shirts with no lettering on a mostly empty stadium terrace, one beating a drum and others clapping, many empty seats around them, a plain orange flag fluttering in the wind, late afternoon golden light and long shadows, the sea and green hills beyond, blue sky with white clouds, bittersweet determined mood",
+      "mediaPath": "ep050/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 10.84,
+      "narration": "이천이십 년, 강등과 코로나 속에서 열 명 남짓이 또 모입니다. 이름은 귤케이노. 용암 대신 귤이 터지듯, 골이 터지라고.",
+      "caption": "귤 + 볼케이노\n'귤케이노'",
+      "summaryPoints": [
+        "2020 강등·코로나 속 결성",
+        "귤과 화산(볼케이노)의 합성어"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Joyful whimsical shot of a cartoonish green volcanic mountain erupting with hundreds of bright orange tangerines instead of lava, the tangerines bursting into the blue sky like fireworks, below it about ten young Korean supporters in plain bright orange football shirts with no lettering cheering with raised arms on a hill among tangerine orchards and black stone walls, towering white clouds, golden sunlight, playful hopeful mood",
+      "mediaPath": "ep050/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.47,
+      "narration": "제주 응원석엔 아이들이 많습니다. 원년 팬은 말합니다. 우린 이 자리에서 욕을 안 해. 아이들이 따라 하거든.",
+      "caption": "\"우린 이 자리에서\n욕을 안 해\"",
+      "summaryPoints": [
+        "가족·어린이 팬이 많은 N석",
+        "2006년부터 함께한 원년 팬"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Heartwarming medium shot of families on a stadium terrace, parents and small children in plain bright orange football shirts with no lettering, a little girl on her father's shoulders waving a tiny plain orange flag, children clapping and smiling, a kind middle-aged woman cheering beside them, wind gently blowing, green hills and sea beyond the stadium, bright blue sky with towering white clouds, warm golden sunlight, gentle loving mood",
+      "mediaPath": "ep050/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 11.03,
+      "narration": "그리고 이천이십육 년, 흩어졌던 모임들이 하나로 뭉칩니다. 이름은 서던모스트, 가장 남쪽. 여러분 팀 서포터 이름엔 어떤 뜻이 담겼나요?",
+      "caption": "가장 남쪽의 서포터\n'서던모스트'",
+      "summaryPoints": [
+        "2026.2 서포터즈 연합 출범",
+        "풍백에서 서던모스트까지"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic wide shot of a lively home stand of a modern coastal stadium with a curved white roof, a large crowd of young Korean supporters and families in plain bright orange football shirts with no lettering raising arms and singing together, big bass drums, many plain orange and white flags waving in a strong sea wind, orange confetti swirling, the sparkling southern sea and a broad green volcanic mountain beyond, brilliant blue summer sky with towering white clouds, golden sunlight, hopeful triumphant mood",
+      "mediaPath": "ep050/assets/scene_10.jpg"
+    }
+  ]
+}

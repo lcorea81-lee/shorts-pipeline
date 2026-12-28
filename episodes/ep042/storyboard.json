@@ -1,0 +1,216 @@
+{
+  "episodeId": "ep042",
+  "title": "대한민국 첫 서포터즈\n될 뻔한 부산",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.01,
+      "narration": "하이텔 축구동의 첫 서포터즈가 될 뻔했던 부산, 로얄즈의 탄생기입니다.",
+      "caption": "축구동 첫 서포터즈가\n될 뻔한 부산",
+      "summaryPoints": [
+        "1995년 8월 첫 모집 글",
+        "1997년 서포터 로얄즈로"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Low-angle hero shot of a small group of five young adult Korean supporters in their twenties wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not the person's face): dark navy shirt with wide bold yellow stripes running from the shoulders down the front of the chest, yellow collar, white Korean sponsor lettering '대우증권' (exactly these four Hangul characters: 대 우 증 권) across the chest, small club crest high on the chest, absolutely no numbers or digits on any shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, standing proudly on an old concrete stadium terrace by the sea, two of them holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: red crown made of circles on top, blue shield with the white DAEWOO logo, the circular lettering reading left to right, not mirrored, one beating a plain wooden drum with a blank drumhead, Busan harbor hills and blue sea in the background, bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "mediaPath": "ep042/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.57,
+      "narration": "천구백구십오 년 팔월 삼일, 하이텔에 글이 올라옵니다. 제가 감히 부산 로얄즈 팬클럽을 만들고자 하오니.",
+      "caption": "1995.8.3\n첫 팬클럽 모집",
+      "summaryPoints": [
+        "하이텔 팬클럽모임 게시판",
+        "윙즈 창립보다 넉 달 앞서"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young man at a beige CRT computer with a blue text-mode PC chat screen without readable text, a dial-up modem with blinking lights on the desk, a round black-and-white soccer ball on the floor, window open to green hills, rooftops and the blue sea of a harbor city, medium shot",
+      "mediaPath": "ep042/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.59,
+      "narration": "자랑 일 번은 이거였죠. 프로축구 구단 중 제일 잘생긴 선수가 많은 팀.",
+      "caption": "제일 잘생긴\n선수가 많은 팀",
+      "summaryPoints": [
+        "모집 글의 자랑 1번",
+        "1995.8.3 하이텔 글"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Close medium shot of a cheerful young Korean man in a mid-1990s t-shirt sitting at a desk with a beige CRT computer, grinning proudly and pointing at a football magazine spread showing photos of handsome footballers without readable text, a round black-and-white soccer ball on the desk, sunny window with blue sky and green trees, warm light",
+      "mediaPath": "ep042/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.06,
+      "narration": "하지만 삼 주 뒤 다시 모집 글. 전에 하다가 중간에 멈췄는데, 로 시작합니다.",
+      "caption": "3주 뒤,\n다시 모집",
+      "summaryPoints": [
+        "1995.8.27 두 번째 글",
+        "첫 모집은 중간에 멈춰"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "A young Korean man in a mid-1990s t-shirt sitting alone at a beige CRT computer with a blue text-mode screen without readable text, scratching his head with a sheepish smile, a dial-up modem with blinking lights, a calendar on the wall without readable text, late summer afternoon sunlight through the window, green trees outside, medium shot",
+      "mediaPath": "ep042/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.1,
+      "narration": "그사이 천구백구십오 년 십이월, 수원의 윙즈 팬클럽이 먼저 문을 열었죠.",
+      "caption": "1995년 12월,\n윙즈가 먼저",
+      "summaryPoints": [
+        "1995.12.23 윙즈 창립",
+        "부산은 아직 준비 중"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "A dozen young Korean fans gathered around a table in a small sunny Korean cafe for a founding meeting, smiling and raising their hands to vote, every single person wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans or cotton trousers (not kit shorts), no jackets, no coats, no scarves, no hats, no other tops, a large blank sheet of paper and markers on the table, big window with bright winter sunshine and blue sky, warm medium shot",
+      "mediaPath": "ep042/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 7.92,
+      "narration": "천구백구십육 년 유월엔 더 큰 벽이 나타납니다. 축구동 안에서 대우 팬클럽 결사 반대 글이 올라왔죠.",
+      "caption": "1996년 6월,\n'결사 반대'",
+      "summaryPoints": [
+        "1996.6.12 축구동 게시판",
+        "대우 팬클럽 반대 글"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Three young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) crowded around a single beige CRT computer in a small room, staring at the blue text-mode screen without readable text with shocked, worried faces, one covering his mouth with his hand, early summer daylight from the window, tense medium close-up",
+      "mediaPath": "ep042/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.1,
+      "narration": "당시 회원 글에 따르면, 구단과 축구동 사이에 갈등이 있었고, 사과 없이는 팬클럽도 안 된다는 거였습니다.",
+      "caption": "구단과\n축구동의 갈등",
+      "summaryPoints": [
+        "당시 회원 글 기준",
+        "사과 없인 팬클럽 반대"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Two small groups of young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) standing apart on opposite sides of an empty old concrete stadium concourse, arms crossed, looking away from each other, a long gap of sunlit ground between them, tall white clouds in a bright blue sky, wide shot",
+      "mediaPath": "ep042/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.85,
+      "narration": "준비하던 회원은 물러섭니다. 축구동 전체가 동의하지 않는 팬클럽은 만들고 싶지 않습니다.",
+      "caption": "팬클럽 준비\n중지",
+      "summaryPoints": [
+        "1996.6.27 중지 글",
+        "축구동 전체의 동의 원해"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "A lone young Korean man in a mid-1990s t-shirt and jeans sitting on empty old concrete stadium steps, quietly folding up a plain handmade cloth flag on his lap, looking down thoughtfully, breeze moving his hair, bright blue sky with towering white clouds, gentle wistful wide shot",
+      "mediaPath": "ep042/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.89,
+      "narration": "이 주 뒤 다시 시작. 천대받는 천덕꾸러기가 아니라, 함께 응원할 수 있는 팀으로.",
+      "caption": "1996년 7월,\n다시 출발",
+      "summaryPoints": [
+        "1996.7.11 재출발 글",
+        "함께 응원하는 팀으로"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Young Korean fans in mid-1990s casual clothes kneeling on a sunny rooftop, sewing and painting big plain colored cloth flags by hand, wooden flag poles, paint cans and brushes around them, laundry fluttering in the breeze, harbor city rooftops and blue sea behind, bright blue sky, warm high-angle shot",
+      "mediaPath": "ep042/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.06,
+      "narration": "이름 공모까지 했는데, 가칭은 스타. 결국 이름은 로얄즈가 됐습니다.",
+      "caption": "가칭 STAR\n→ 로얄즈",
+      "summaryPoints": [
+        "1996.7 이름 공모",
+        "팬클럽 이름은 '로얄즈'"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "A group of young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) in a small sunny clubroom, laughing as they drop folded paper ballots into a plain cardboard box on a table, an electric fan turning, big open window with blue summer sky and white clouds, warm medium wide shot",
+      "mediaPath": "ep042/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 5.36,
+      "narration": "울산 팬은 축하 글을 남겼죠. 부산팀의 팬클럽 발족 축하드립니다.",
+      "caption": "울산 팬의\n축하",
+      "summaryPoints": [
+        "1996.7.30 축하 글",
+        "이웃 도시 팬의 응원"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Two young Korean men in plain mid-1990s t-shirts warmly shaking hands and smiling on a sunny seaside promenade, a harbor with boats and green hills behind them, sparkling blue sea, bright blue sky with white clouds, friendly medium shot",
+      "mediaPath": "ep042/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 8.15,
+      "narration": "천구백구십칠 년 삼월, 이름이 바뀝니다. 하이텔, 나우누리, 천리안 연합 서포터 로얄즈.",
+      "caption": "1997.3\n서포터 로얄즈",
+      "summaryPoints": [
+        "하이텔·나우누리·천리안",
+        "PC통신 연합 서포터"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Three young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) each sitting at their own beige CRT computer in a row in a small bright room, turning to each other and joining hands in a three-way high-five, blue text-mode screens without readable text, early spring sunshine through the window, cheerful medium wide shot",
+      "mediaPath": "ep042/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 8.43,
+      "narration": "목표는 유월 사일 구덕 첫 경기 백 명 이상. 유월엔 구단 협조로 사십 평짜리 서포터 사무실도 생겼죠.",
+      "caption": "100명 목표,\n40평 사무실",
+      "summaryPoints": [
+        "1997.6.4 구덕 경기 목표",
+        "구단 협조 서포터 사무실"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Packed old open-air concrete stadium stands bursting with joy, young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not the person's face): dark navy shirt with wide bold yellow stripes running from the shoulders down the front of the chest, yellow collar, white Korean sponsor lettering '대우증권' (exactly these four Hangul characters: 대 우 증 권) across the chest, small club crest high on the chest, absolutely no numbers or digits on any shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, jumping and hugging with raised arms, paper confetti and long white paper streamers flying through the air, big plain navy and yellow flags waving, bright blue sky with towering white clouds, golden sunlight, wide shot from inside the crowd",
+      "mediaPath": "ep042/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 8.98,
+      "narration": "그해 대우 로얄즈는 K리그 정상에 섰고, 천구백구십팔 년엔 로얄패밀리라는 이름으로 이어졌다고 알려져 있습니다.",
+      "caption": "1997 우승,\n1998 로얄패밀리",
+      "summaryPoints": [
+        "1997 K리그 우승",
+        "1998.5 로얄패밀리"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Young adult Korean supporters wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not the person's face): royal blue short-sleeved shirt with a thin red-and-white striped collar, white Korean sponsor lettering '대우증권' (exactly these four Hangul characters: 대 우 증 권) across the chest, small white adidas logo on the right chest, club crest on the left chest, absolutely no numbers or digits on any shirt, front or back, the chest below the sponsor lettering left completely plain, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, standing together on old concrete stadium steps, two of them in front proudly holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: red crown made of circles on top, blue shield with the white DAEWOO logo, the circular lettering reading left to right, not mirrored, everyone else clapping and cheering, fresh early summer breeze, bright blue sky with fluffy white clouds, medium wide shot",
+      "mediaPath": "ep042/assets/scene_14.jpg"
+    },
+    {
+      "id": "scene_15",
+      "durationSec": 5.36,
+      "narration": "대우가 떠난 뒤엔 피오피로 이어져, 지금도 부산의 골대 뒤를 지킵니다.",
+      "caption": "그리고 지금,\nP.O.P",
+      "summaryPoints": [
+        "Pride of Pusan",
+        "지금도 골대 뒤에서"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Present-day Korean supporters of all ages standing behind the goal in a compact football stadium, all wearing present-day football jersey tops that are an exact replica of the jersey in the first reference image: red short-sleeved crew-neck shirt with black side panels down both sides, large white 'HDC' sponsor lettering across the chest, small white PUMA logo on the right chest, white-and-red club crest on the left chest, absolutely no numbers or digits on any shirt, front or back, holding long football scarves that are an exact replica of the scarf in the second reference image raised flat above their heads with both hands: bright red scarf with white Korean lettering '부산, 우리 자리로' reading left to right, the club crest at both ends and thin red-and-white striped fringe ends, the Korean-lettered side facing the viewer, not mirrored, every scarf the same, plain red and white flags waving, bright sunny day, blue sky with white clouds, warm medium wide shot from the pitch",
+      "mediaPath": "ep042/assets/scene_15.jpg"
+    },
+    {
+      "id": "scene_16",
+      "durationSec": 7.92,
+      "narration": "반대에 부딪혀 멈췄던 팬클럽이 서포터가 되기까지 이 년. 여러분 팀의 첫 서포터는 언제였나요?",
+      "caption": "여러분 팀의\n첫 서포터는?",
+      "summaryPoints": [
+        "멈췄다 다시 서기까지 2년",
+        "댓글로 알려 주세요"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "A huge crowd of young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the first reference image but with no sponsor lettering: royal blue short-sleeved polo shirt with a white-edged blue collar, bold white angular chevron stripes over both shoulders and down the sleeves, small white FILA logo on the right chest, small club crest on the left chest, the rest of the chest completely plain with no lettering, absolutely no numbers or digits on any shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, packed tightly on a long old concrete stadium terrace and filling the frame from top to bottom with no empty foreground, countless big plain royal blue and white flags waving, drums beating, summer sun shining, a strip of bright blue sky with towering white clouds at the top, camera close to the terrace, wide shot showing the size of the crowd",
+      "mediaPath": "ep042/assets/scene_16.jpg"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "episodeId": "ep052",
+  "title": "여름철\n수분 보충 꿀팁",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.11,
+      "narration": "목이 마르다고 느낄 때, 이미 몸은 물이 부족한 상태입니다.",
+      "caption": "목마를 땐\n이미 늦었다!",
+      "summaryPoints": [
+        "갈증은 탈수의 신호",
+        "느끼기 전에 마셔야"
+      ],
+      "imagePrompt": "Medium shot of a young person pausing on a sunny countryside road, wiping sweat from the forehead and touching a dry throat with a tired expression, shimmering summer heat, tall green rice fields and cicada trees, bright blue sky with towering white clouds, eye-level framing",
+      "motion": "zoom-in"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.62,
+      "narration": "그래서 물은 목마르기 전에, 한두 모금씩 자주 마시는 게 좋아요.",
+      "caption": "한두 모금씩\n자주 마시기",
+      "summaryPoints": [
+        "벌컥벌컥보다 조금씩",
+        "한 시간에 한 번 습관"
+      ],
+      "imagePrompt": "Close-up of a smiling person taking a small sip from a clear glass water bottle while sitting under a big shady tree, sunlight sparkling through leaves, gentle breeze moving the grass, bright summer sky in the background, soft shallow depth of field",
+      "motion": "pan-right"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.48,
+      "narration": "하루를 시작할 땐, 일어나자마자 미지근한 물 한 잔부터.",
+      "caption": "기상 직후\n물 한 잔",
+      "summaryPoints": [
+        "자는 동안 빠진 수분 보충",
+        "찬물보다 미지근한 물"
+      ],
+      "imagePrompt": "Warm medium shot of a person in light pajamas standing by an open wooden window in the morning, holding a glass of water, white curtains fluttering in the breeze, view of green hills and a blue sky with fluffy clouds, golden morning sunlight filling the room",
+      "motion": "zoom-in"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.76,
+      "narration": "땀을 많이 흘렸다면 물만으론 부족해요. 빠져나간 전해질도 함께 채워 주세요.",
+      "caption": "땀 흘린 뒤엔\n전해질도 함께",
+      "summaryPoints": [
+        "땀엔 소금·전해질도 빠져",
+        "운동 후 이온음료 도움"
+      ],
+      "imagePrompt": "Dynamic medium shot of a cheerful young person resting on a riverside bench after jogging, towel around the neck, drinking from a sports bottle, sparkling river and lush green embankment, strong summer sunlight and a bright blue sky with tall clouds, slightly low angle",
+      "motion": "pan-left"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.45,
+      "narration": "커피나 술은 오히려 소변으로 수분을 빼앗아요. 물 대신으로 치면 안 됩니다.",
+      "caption": "커피·술은\n물이 아니다",
+      "summaryPoints": [
+        "이뇨 작용으로 수분 손실",
+        "마신 만큼 물 추가로"
+      ],
+      "imagePrompt": "Medium shot of an outdoor wooden cafe table on a sunny terrace, a person thoughtfully pushing aside an iced coffee and reaching for a tall glass of clear water instead, potted plants and climbing ivy around, bright blue summer sky and white clouds overhead, balanced eye-level composition",
+      "motion": "zoom-out"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 5.87,
+      "narration": "물이 싫다면 수박, 오이, 토마토처럼 수분 많은 과일과 채소도 좋아요.",
+      "caption": "수박·오이로\n맛있게 수분 보충",
+      "summaryPoints": [
+        "수박·오이 수분 90% 이상",
+        "비타민·미네랄은 덤"
+      ],
+      "imagePrompt": "Bright wide shot of a family sitting on a wooden porch of a countryside house, sharing slices of red watermelon, cucumbers and ripe tomatoes in a basket, a vegetable garden and sunflowers in the yard, wind chime swaying, brilliant blue sky with towering white clouds, cheerful summer mood",
+      "motion": "pan-right"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.47,
+      "narration": "마지막으로 소변 색을 확인하세요. 연한 노란색이면 충분합니다. 여러분은 오늘 물, 몇 잔 드셨나요?",
+      "caption": "소변 색이 연하면\n수분 충분!",
+      "summaryPoints": [
+        "연한 노란색이면 OK",
+        "진한 색이면 물 더 마시기"
+      ],
+      "imagePrompt": "Hopeful wide shot of a smiling person standing on a grassy hilltop holding up a water bottle toward the sky, wind blowing through hair and grass, sparkling sunlight, endless bright blue sky with towering fluffy white clouds, distant sea on the horizon, cinematic low angle",
+      "motion": "zoom-out"
+    }
+  ]
+}

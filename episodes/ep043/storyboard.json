@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep043",
+  "title": "2026 K리그\n관중 순위",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.04,
+      "narration": "이천이십육 년 케이리그, 관중이 가장 많이 온 팀은 어디였을까요?",
+      "caption": "2026 K리그\n관중 순위",
+      "summaryPoints": [
+        "K리그1·2 전체 29개 구단",
+        "홈 평균 관중 기준"
+      ],
+      "imagePrompt": "Wide shot of a huge Korean football stadium packed with cheering fans waving scarves in many different club colors, red, blue, green and sky blue sections side by side, confetti in the air, bright blue sky with towering white clouds, golden sunlight, sweeping aerial view",
+      "motion": "zoom-in",
+      "mediaPath": "ep043/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.71,
+      "narration": "올해 케이리그 전체 관중은 삼백십육만 명. 작년보다 구 퍼센트 넘게 줄었습니다.",
+      "caption": "전체 316만 명,\n9.2% 감소",
+      "summaryPoints": [
+        "K리그1 193만 (-15.8%)",
+        "K리그2 122만 (+3.4%)"
+      ],
+      "imagePrompt": "A football stadium stand on a sunny afternoon with many empty plastic seats and scattered small groups of fans, a lone fan in a scarf looking around thoughtfully, summer breeze, blue sky with fluffy white clouds, wistful medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep043/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 7.08,
+      "narration": "스물아홉 개 구단 중 꼴찌는 일부 리그의 김천 상무. 평균 이천 명에도 못 미쳤습니다.",
+      "caption": "29위 김천 상무\n1,993명",
+      "summaryPoints": [
+        "K리그1 팀 중 유일한 1천 명대",
+        "최소 관중 940명 경기도"
+      ],
+      "imagePrompt": "A small quiet football stadium surrounded by green mountains in the Korean countryside, only a handful of fans in red sitting in the stands, a dragonfly over the grass, gentle sunlight, blue sky with white clouds, calm wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep043/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.66,
+      "narration": "삼천 명대는 촘촘했습니다. 일부 리그 광주는 이부 리그 파주보다도 조금 적었죠.",
+      "caption": "18위 파주 3,277\n19위 광주 3,268",
+      "summaryPoints": [
+        "3천 명대에만 9개 구단",
+        "K리그1 광주, 전체 19위"
+      ],
+      "imagePrompt": "Two neighboring small football stadium stands seen side by side, one with fans in yellow and one with fans in navy blue, both about equally filled, fans glancing at each other playfully, bright summer daylight, blue sky with white clouds, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep043/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 7.87,
+      "narration": "십 위부터 칠 위까지는 부천, 안양, 포항, 대전. 그리고 육 위는 이부 리그의 대구였습니다.",
+      "caption": "6위 대구\n9,834명",
+      "summaryPoints": [
+        "7위 대전 · 8위 포항",
+        "9위 안양 · 10위 부천"
+      ],
+      "imagePrompt": "Enthusiastic fans in sky blue shirts filling a compact modern football-only stadium close to the pitch, waving sky blue flags, warm golden sunlight, blue sky with towering clouds, energetic medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep043/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.43,
+      "narration": "오 위 인천은 평균 만 명을 넘겼고, 사 위 울산은 만 천육백여 명이 찾았습니다.",
+      "caption": "4위 울산 11,677\n5위 인천 10,048",
+      "summaryPoints": [
+        "인천, 승격 첫해 1만 명 돌파",
+        "울산, 전년보다 19.3% 감소"
+      ],
+      "imagePrompt": "Football fans in blue and yellow cheering in a large stadium by the sea, an industrial harbor and green hills visible beyond the stands, sparkling sea, bright blue sky with white clouds, lively wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep043/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.01,
+      "narration": "삼 위는 전북 현대. 평균 만 사천육백여 명이지만, 작년보다 사분의 일 가까이 줄었습니다.",
+      "caption": "3위 전북\n14,608명",
+      "summaryPoints": [
+        "홈 총관중 27만 7544명",
+        "전년 대비 24.7% 감소"
+      ],
+      "imagePrompt": "A big stand of football fans all in green shirts waving green flags in a large stadium, golden rice fields and low mountains visible in the distance, warm sunlight, blue sky with towering white clouds, proud medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep043/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.94,
+      "narration": "그리고 이 위는 이부 리그의 수원 삼성! 평균 만 육천칠백여 명으로, 일부 리그 팀들을 거의 다 제쳤습니다.",
+      "caption": "2위 수원 삼성\nK리그2 16,718명",
+      "summaryPoints": [
+        "2부 팀이 전체 2위",
+        "홈 총관중 26만 7492명"
+      ],
+      "imagePrompt": "A massive stand behind the goal completely filled with football supporters in blue, white and red, holding up a huge blue flag that ripples over the crowd, scarves raised high, bright blue sky with towering white clouds, golden sunlight, triumphant low-angle shot",
+      "motion": "pan-left",
+      "mediaPath": "ep043/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.03,
+      "narration": "일 위는 에프씨 서울. 평균 이만 천삼백여 명, 홈에서만 사십만 명 넘게 찾았습니다.",
+      "caption": "1위 FC서울\n21,352명",
+      "summaryPoints": [
+        "홈 총관중 40만 5680명",
+        "전년 대비 7.9% 감소"
+      ],
+      "imagePrompt": "An enormous packed World Cup stadium in a big city, fans in red and black striped shirts filling every tier, waving scarves and flags, city skyline and blue sky with white clouds above the roof, epic wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep043/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 7.59,
+      "narration": "전체 관중은 줄었지만, 이부 리그는 오히려 늘었습니다. 내년, 여러분 팀은 몇 위에 오를까요?",
+      "caption": "여러분 팀은\n몇 위였나요?",
+      "summaryPoints": [
+        "K리그2 관중 3.4% 증가",
+        "댓글로 알려 주세요"
+      ],
+      "imagePrompt": "Young Korean football fans in different club colored shirts walking together out of a stadium after a match, laughing and chatting, long late-afternoon golden sunlight, blue sky with white clouds, hopeful medium wide shot from behind",
+      "motion": "pan-right",
+      "mediaPath": "ep043/assets/scene_10.jpg"
+    }
+  ]
+}

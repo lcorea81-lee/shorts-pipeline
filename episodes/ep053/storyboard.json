@@ -1,0 +1,99 @@
+{
+  "episodeId": "ep053",
+  "title": "여름철 집중력\n높이는 습관",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 3.97,
+      "narration": "여름에 집중이 안 되는 건, 의지가 약해서가 아닙니다.",
+      "caption": "여름 집중력 저하,\n의지 탓이 아니다!",
+      "summaryPoints": [
+        "더위는 뇌의 적",
+        "습관으로 되찾는 집중력"
+      ],
+      "imagePrompt": "Medium shot of a sleepy student at a wooden desk by an open window, resting chin on hand while a paper fan flutters, white curtains swaying in the summer breeze, bright blue sky with towering clouds and green trees outside, warm sunlight on the desk, gentle slow push-in camera",
+      "motion": "zoom-in",
+      "mediaPath": "ep053/assets/scene_01_stable.mp4"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 5.97,
+      "narration": "기온이 오르면 몸은 체온을 식히는 데 에너지를 많이 써서, 뇌가 금방 지칩니다.",
+      "caption": "체온 조절에\n에너지를 뺏긴다",
+      "summaryPoints": [
+        "더위 속 체온 조절 부담",
+        "뇌 피로가 빨리 쌓임"
+      ],
+      "imagePrompt": "Wide shot of a young person walking under a blazing summer sun along a countryside road, wiping sweat from the forehead, shimmering heat haze, cicadas on tall green trees, bright blue sky with towering white clouds, low angle framing",
+      "motion": "pan-right",
+      "mediaPath": "ep053/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 6.52,
+      "narration": "첫 번째 습관, 물을 자주 마시세요. 수분이 조금만 줄어도 집중력이 떨어집니다.",
+      "caption": "습관 1\n물 자주 마시기",
+      "summaryPoints": [
+        "목마르기 전에 한 모금",
+        "가벼운 탈수도 집중력↓"
+      ],
+      "imagePrompt": "Close-up of a smiling young person drinking cold water from a glass bottle beaded with droplets, sitting on a shaded wooden porch, sunlight sparkling through green leaves, wind chime swaying, bright blue summer sky, eye-level framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep053/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.38,
+      "narration": "두 번째, 어려운 일은 선선한 아침에 먼저 끝내세요. 머리가 가장 맑은 시간입니다.",
+      "caption": "습관 2\n중요한 일은 아침에",
+      "summaryPoints": [
+        "선선할 때 머리가 맑다",
+        "어려운 일부터 처리"
+      ],
+      "imagePrompt": "Medium shot of a focused student writing in a notebook at a desk on a breezy veranda in the early morning, dew on potted plants, soft golden morning sunlight, fresh green hills and fluffy white clouds in a clear blue sky, curtains gently moving in the wind, slow side-tracking camera",
+      "motion": "zoom-in",
+      "mediaPath": "ep053/assets/scene_04.mp4"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.29,
+      "narration": "세 번째, 이십오 분 집중하고 오 분 쉬기. 짧게 끊어야 더위에도 덜 지칩니다.",
+      "caption": "습관 3\n25분 집중, 5분 휴식",
+      "summaryPoints": [
+        "짧은 집중 사이클",
+        "쉬는 시간엔 스트레칭"
+      ],
+      "imagePrompt": "Medium shot of a person stretching arms up beside a desk with an hourglass, standing near a big open window, cool breeze blowing leaves inside, bright summer garden with sunflowers outside, towering white clouds, warm sunlight, eye-level framing",
+      "motion": "zoom-out",
+      "mediaPath": "ep053/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.34,
+      "narration": "네 번째, 실내 온도는 이십육 도 안팎으로 맞추고, 가끔 창문을 열어 환기하세요.",
+      "caption": "습관 4\n적정 온도와 환기",
+      "summaryPoints": [
+        "실내 26도 안팎 유지",
+        "환기로 맑은 공기"
+      ],
+      "imagePrompt": "Wide shot of a bright tidy room with a person opening wide wooden windows, fresh summer breeze billowing white curtains, green trees and blue sky with fluffy clouds outside, sunlight streaming across the wooden floor, wide interior framing",
+      "motion": "pan-left",
+      "mediaPath": "ep053/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 9.63,
+      "narration": "마지막으로, 자기 전 미지근한 물로 샤워하면 푹 자고 다음 날 머리가 맑아요. 여러분만의 여름 집중 비법은 무엇인가요?",
+      "caption": "미지근한 샤워로\n깊은 잠까지!",
+      "summaryPoints": [
+        "숙면이 집중력의 바탕",
+        "여러분의 비법은?"
+      ],
+      "imagePrompt": "Wide shot of a refreshed young person stretching happily on a grassy hilltop in bright morning sunshine, gentle wind rustling the grass and hair, wide blue sky with towering white clouds, distant sparkling sea, uplifting low angle framing",
+      "motion": "zoom-out",
+      "mediaPath": "ep053/assets/scene_07.jpg"
+    }
+  ]
+}

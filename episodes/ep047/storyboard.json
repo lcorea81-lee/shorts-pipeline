@@ -1,0 +1,268 @@
+{
+  "episodeId": "ep047",
+  "title": "처용전사는\n이렇게 태어났다",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 9.54,
+      "narration": "이름이 적절하지 않다며 바꾸라는 구단. 울산 서포터들은 맞섭니다. 우리 이름은 우리가 지킨다. 그 이름, 처용전사.",
+      "caption": "우리 이름은\n우리가 지킨다",
+      "summaryPoints": [
+        "1999.5 구단의 개명 요구",
+        "하이텔 기록으로 본 탄생기"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of determined young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): bright yellow body with dark green sleeves and dark green collar, the word 'HYUNDAI' in large bold dark green capital letters clearly readable across the chest, the club emblem from the third reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, standing on the front row of an old concrete multi-purpose stadium with a running track, two of them holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the supporters' crest from the second reference image exactly: a shield divided by a yellow X into navy side panels and a red bottom, black-and-white stripes with 'ULSAN' at the top, a white Cheoyong mask figure above the shield, blue and black leaf mantling, 'SINCE 1997' and 'CHEOYONG WARRIOR SUPPORTERS CLUB' lettering, all lettering reading left to right, not mirrored, no other text on the banner, others raising fists and singing, shipyard cranes and green hills of a coastal industrial city beyond, bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 9.12,
+      "narration": "시작은 천구백구십오 년 유월 말. 하이텔 축구동에 울산 소모임, 에프씨 울산이 생깁니다. 회원은 몇 명뿐이었죠.",
+      "caption": "하이텔 축구동\n울산 소모임",
+      "summaryPoints": [
+        "1995.6 FC ULSAN 창단",
+        "몇 명뿐인 작은 출발"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean apartment room in afternoon sunlight, a young Korean man in a plain white t-shirt sitting at a beige CRT computer with a blue text-mode PC chat screen without readable text, smiling hopefully, a dial-up modem with blinking lights, a round black-and-white association soccer ball (not an American football) on the floor, open window showing a river, shipyard cranes and green hills of a coastal industrial city under a bright blue sky, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep047/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 9.17,
+      "narration": "그해 칠월 초, 울산 원정을 간 하이텔 축구동 회원들은 몇천 명 현대 팬 사이에 끼어 북도 제대로 못 쳤다고 적습니다.",
+      "caption": "몇천 명 사이\n열 명의 원정석",
+      "summaryPoints": [
+        "1995.7 축구동 원정기",
+        "아직 서포터 없던 울산"
+      ],
+      "imagePrompt": "Wide shot of a crowded sunny stand of an old concrete multi-purpose stadium with a running track, thousands of ordinary local spectators in casual 1990s summer clothes, squeezed in the middle a tiny group of fewer than ten away fans in plain orange t-shirts holding a small drum, looking awkward and cramped, shipyard cranes and green hills of a coastal industrial city beyond, bright blue sky with white clouds",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 7.92,
+      "narration": "칠월 말엔 팬클럽 모집을 시작하고, 구단 직원과 면담도 합니다. 관중 문화를 바꿔 보자는 꿈이었죠.",
+      "caption": "울산 현대\n팬클럽 모집!",
+      "summaryPoints": [
+        "1995.7 팬클럽 모집 시작",
+        "구단 직원과 첫 면담"
+      ],
+      "imagePrompt": "A young Korean man in a plain white t-shirt and jeans talking eagerly with a friendly club staff member in a short-sleeved white dress shirt and tie, both sitting at a simple table on a sunny concrete concourse of an old multi-purpose stadium with a running track visible through an opening, papers without readable text on the table, a round black-and-white association soccer ball (not an American football) nearby, bright summer daylight, warm medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep047/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.08,
+      "narration": "하지만 먼저 활기를 띤 건 김병지 선수 팬클럽, 꽁지였습니다.",
+      "caption": "선수 팬클럽\n'꽁지'",
+      "summaryPoints": [
+        "1995.8 김병지 팬클럽 모집",
+        "선수 만남 후기도 등장"
+      ],
+      "imagePrompt": "Over-the-shoulder view from behind a tall broad-shouldered young Korean male goalkeeper, clearly a man with a masculine athletic build, his hair tied in a short small ponytail at the nape standing in front of a goal net, seen only from the back, plain goalkeeper shirt back with no number and no lettering, in front of him on the low stand a few cheerful young Korean fans in plain white t-shirts waving small plain blue flags and handmade paper fans without text, old multi-purpose stadium with a running track, green hills beyond, bright blue sky with white clouds, golden afternoon sunlight",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 9.82,
+      "narration": "천구백구십육 년 여름, 하이텔 가입자가 적은 울산은 조용했습니다. 남은 건 박씨 사인방. 그래도 깃발부터 만들기로 하죠.",
+      "caption": "박씨 사인방,\n깃발부터!",
+      "summaryPoints": [
+        "1996.8 팬클럽 재모집",
+        "홈경기·원정 가능자 환영"
+      ],
+      "imagePrompt": "Four young Korean men kneeling on a sunny apartment rooftop, happily painting a huge white cloth flag with brushes, the flag showing the cheerful cartoon tiger mascot kicking a soccer ball from the second reference image, facing the viewer, not mirrored, all four  wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): navy and royal blue vertical stripes with thin white pinstripes, white collar, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, paint cans around them, laundry lines, a river and shipyard cranes and green hills of a coastal industrial city beyond, bright blue summer sky with towering white clouds, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.87,
+      "narration": "학생은 안 받는다는 소문이 돌자, 누구나 가입할 수 있다고 해명 글을 올리죠.",
+      "caption": "학생 배제?\n오해입니다!",
+      "summaryPoints": [
+        "1996.10 해명 글",
+        "학생도 누구나 가입 가능"
+      ],
+      "imagePrompt": "A friendly young Korean man  wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): navy and royal blue vertical stripes with thin white pinstripes, white collar, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, smiling and waving welcome to two shy Korean high school students in 1990s school uniforms at the sunny entrance gate of an old concrete multi-purpose stadium with a running track, a rolled-up plain blue flag under his arm, green trees and shipyard cranes and green hills of a coastal industrial city beyond, bright blue sky, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 10.42,
+      "narration": "천구백구십육 년 십일월 챔피언 결정전. 한 울산 회원은 씁니다. 관중도 구단도 잔디도, 아직 울산은 멀었습니다.",
+      "caption": "아직 울산은\n멀었습니다",
+      "summaryPoints": [
+        "1996.11 챔피언 결정전",
+        "관중·구단·잔디 아쉬움"
+      ],
+      "imagePrompt": "A young Korean man  wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): navy and royal blue vertical stripes with thin white pinstripes, white collar, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, standing alone at the railing of a sparse stand of an old concrete multi-purpose stadium with a running track in clear autumn daylight, looking at a worn patchy brown-and-green grass pitch, a few scattered spectators, golden autumn trees and shipyard cranes and green hills of a coastal industrial city beyond, bright blue sky with white clouds, thoughtful mood, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep047/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.06,
+      "narration": "연말엔 울산 회원들이 다시 모입니다. 그리고 에프씨 울산이라는 이름으로 본격적인 회원 모집에 나서죠.",
+      "caption": "F.C 울산,\n본격 모집",
+      "summaryPoints": [
+        "1996.11 울산 회원 모임",
+        "1996.12 팬클럽 본격 모집"
+      ],
+      "imagePrompt": "A small cheerful group of young Korean adults wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): navy and royal blue vertical stripes with thin white pinstripes, white collar, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, with open light winter jackets over the jerseys so the chest stays visible, gathered around a cafe table by a big sunny window in a 1990s city building, handwritten sign-up sheets without readable text, cups of coffee, a round black-and-white association soccer ball (not an American football) on a chair, a river and green hills outside under a clear winter-blue sky, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep047/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.87,
+      "narration": "천구백구십칠 년, 서포터즈로 출범하기로 했지만 한동안 소식이 깜깜했죠.",
+      "caption": "서포터즈 출범,\n소식은 깜깜",
+      "summaryPoints": [
+        "1997.6 출범 지연 걱정 글",
+        "공식 출범은 늦어지고"
+      ],
+      "imagePrompt": "A young Korean man  wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and royal blue vertical stripes with white trim, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, sitting alone on an empty sunlit stand of an old concrete multi-purpose stadium with a running track, chin in hand, a rolled-up plain blue flag leaning beside him, a beige pager in his other hand, looking out at the empty green pitch, summer clouds over shipyard cranes and green hills of a coastal industrial city, gentle wistful mood, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep047/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 7.08,
+      "narration": "구월엔 구단도 팬클럽을 모집합니다. 무료 관람에 원정 차량, 유니폼까지 내걸었죠.",
+      "caption": "구단도 나섰다,\n무료 관람!",
+      "summaryPoints": [
+        "1997.9 구단 팬클럽 모집",
+        "원정 차량·유니폼 지원"
+      ],
+      "imagePrompt": "A friendly club staff member in a white short-sleeved dress shirt handing out a stack of folded football jerseys that are exact replicas of the shirt in the first reference image (purple and royal blue vertical stripes with white trim, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, no numbers) to smiling young Korean fans in plain white t-shirts in front of a parked 1990s Korean tour bus outside an old concrete multi-purpose stadium with a running track, the bus side showing the running tiger emblem from the second reference image, facing the viewer, not mirrored, bright blue sky with white clouds, shipyard cranes and green hills of a coastal industrial city beyond, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 8.66,
+      "narration": "가을엔 새 엠블럼을 준비하고, 십일월 초엔 열 명 남짓이 밤차를 타고 서울 한일전 원정에 나섭니다.",
+      "caption": "밤차 타고\n서울 원정",
+      "summaryPoints": [
+        "1997.10 새 엠블럼 준비",
+        "1997.11 한일전 서울 원정"
+      ],
+      "imagePrompt": "About ten excited young Korean supporters in plain red t-shirts with rolled-up plain flags and drums boarding an old 1990s Korean intercity express bus at a small bus terminal just after midnight, warm terminal lights, a deep blue night sky with stars and a crescent moon, a few with backpacks laughing, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 9.96,
+      "narration": "십일월 중순, 가시마와의 울산 홈경기. 전광판 밑에서 울산 써포터즈가 외치고, 서울에서 온 원정단도 합류합니다.",
+      "caption": "전광판 밑\n함께 외친 응원",
+      "summaryPoints": [
+        "1997.11 가시마전 홈 응원",
+        "서울 원정단도 합류"
+      ],
+      "imagePrompt": "Low-angle shot of young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and royal blue vertical stripes with white trim, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, cheering passionately with a drum on the stand right under a big old stadium scoreboard with a blank dark screen and no readable text, two of them holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the running tiger emblem from the second reference image exactly, not mirrored, no text on the banner, a group of newcomers in plain red t-shirts arriving and joining them with raised arms, old concrete multi-purpose stadium with a running track, bright blue sky with towering white clouds, golden afternoon sunlight",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 9.17,
+      "narration": "다음 날엔 열두 명이 차를 몰고 포항 원정. 전용구장에 감탄하고, 경기가 끝나자 뿌린 꽃가루를 깨끗이 치웠죠.",
+      "caption": "12명의 전사,\n포항 원정",
+      "summaryPoints": [
+        "1997.11 포항 원정 응원",
+        "응원 뒤 자리 청소"
+      ],
+      "imagePrompt": "After a match, twelve smiling young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and royal blue vertical stripes with white trim, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, cleaning up paper confetti and toilet-paper streamers with trash bags on the steep stand of a compact football-only stadium with stands close to the pitch, steel mill chimneys and green mountains in the distance, warm late-afternoon sunlight, bright sky with white clouds, wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep047/assets/scene_14.jpg"
+    },
+    {
+      "id": "scene_15",
+      "durationSec": 9.73,
+      "narration": "그리고 십일월 말, 하이텔 축구동에 울산 서포터가 정식 등록됩니다. 여섯 번째 구단 서포터, 그 이름이 처용전사였죠.",
+      "caption": "여섯 번째 등록,\n처용전사",
+      "summaryPoints": [
+        "1997.11 축구동 정식 등록",
+        "등록번호 97-100-006"
+      ],
+      "imagePrompt": "Several young Korean friends  wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and royal blue vertical stripes with white trim, white sponsor lettering '쏘나타III' above 'HYUNDAI' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, crowded around a beige CRT computer in a bright 1990s room, cheering and high-fiving as they look at a blue text-mode screen without readable text, one holding a traditional Korean Cheoyong dance mask (red-brown face, calm smile, black hat with peony flowers) up beside the monitor, open window showing a river and green hills under a bright blue sky, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_15.jpg"
+    },
+    {
+      "id": "scene_16",
+      "durationSec": 7.64,
+      "narration": "천구백구십팔 년 이월, 신문에 각 구단 서포터의 이름이 실립니다. 그 사이에 처용전사도 있었죠.",
+      "caption": "신문에 실린\n처용전사",
+      "summaryPoints": [
+        "1998.2 중앙일보 기사",
+        "연맹·서포터 합동 토론"
+      ],
+      "imagePrompt": "Several young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and violet vertical stripes, white shoulder panels with three thin stripes, sponsor lettering 'all-New' above a large yellow 'AVANTE' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, gathered around a table in a sunny room, excitedly reading an open 1990s Korean newspaper together, the newspaper text blurred and unreadable, one pointing at it proudly, a traditional Korean Cheoyong dance mask (red-brown face, calm smile, black hat with peony flowers) hanging on the wall, window with a river and green hills, warm medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep047/assets/scene_16.jpg"
+    },
+    {
+      "id": "scene_17",
+      "durationSec": 9.22,
+      "narration": "천구백구십팔 년 사월, 라이벌 수원전 단관. 하지만 사십여 명의 목소리는 앰프 응원에 묻혀 버립니다.",
+      "caption": "앰프에 묻힌\n40여 명의 함성",
+      "summaryPoints": [
+        "1998.4 수원전 단관",
+        "앰프·음주 문화 개선 호소"
+      ],
+      "imagePrompt": "Wide shot of the stand of an old concrete multi-purpose stadium with a running track on a sunny day, on the left a group of about forty young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): purple and violet vertical stripes, white shoulder panels with three thin stripes, sponsor lettering 'all-New' above a large yellow 'AVANTE' across the chest, the club emblem from the second reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, singing hard with a drum and a flat rectangular white banner held up with both hands, front side facing the viewer, showing the running tiger emblem from the second reference image, not mirrored, on the right a short distance away a hired cheer leader with a microphone on a small platform with huge black loudspeaker amplifiers blasting, spectators with plastic stick balloons, the supporters frustrated as their voices are drowned out, shipyard cranes and green hills of a coastal industrial city beyond, bright blue sky with white clouds",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_17.jpg"
+    },
+    {
+      "id": "scene_18",
+      "durationSec": 8.84,
+      "narration": "천구백구십구 년 오월, 구단은 이 이름이 적절하지 않다며 바꾸라 하고, 서포터를 에프씨 울산이라 부릅니다.",
+      "caption": "이름이\n적절하지 않다고?",
+      "summaryPoints": [
+        "1999.5 구단 개명 요구",
+        "서포터를 'FC울산'으로 불러"
+      ],
+      "imagePrompt": "In a bright 1990s club office, a stern middle-aged Korean manager in a suit sitting behind a desk and shaking his head while pointing at a flat white banner spread on the desk, front side facing the viewer, showing the supporters' crest from the second reference image exactly: a shield divided by a yellow X into navy side panels and a red bottom, black-and-white stripes with 'ULSAN' at the top, a white Cheoyong mask figure above the shield, blue and black leaf mantling, 'SINCE 1997' and 'CHEOYONG WARRIOR SUPPORTERS CLUB' lettering, all lettering reading left to right, not mirrored, the club crest from the third reference image (green and yellow shield with a tiger face and 'HYUNDAI') framed on the wall behind him, not mirrored, three young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): bright yellow body with dark green sleeves and dark green collar, the word 'HYUNDAI' in large bold dark green capital letters clearly readable across the chest, the club emblem from the third reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, standing in front of the desk looking shocked and upset, big window with shipyard cranes and green hills of a coastal industrial city under a bright sky, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep047/assets/scene_18.jpg"
+    },
+    {
+      "id": "scene_19",
+      "durationSec": 9.68,
+      "narration": "처용은 울산 시민이 꼽은 울산의 상징. 회비를 모아 깃발을 만든 그들은 외칩니다. 처용전사는 영원할 것이다.",
+      "caption": "처용전사는\n영원하다!",
+      "summaryPoints": [
+        "회비로 직접 만든 깃발",
+        "처용은 울산의 상징"
+      ],
+      "imagePrompt": "Sweeping view of young Korean supporters wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): bright yellow body with dark green sleeves and dark green collar, the word 'HYUNDAI' in large bold dark green capital letters clearly readable across the chest, the club emblem from the third reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, on a sunlit stand of an old concrete multi-purpose stadium with a running track, waving huge rectangular flags in yellow and dark green, each showing only the club crest from the third reference image exactly (green and yellow shield with a tiger face), front side facing the viewer, not mirrored, no masks on the flags, and in front two of them holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the supporters' crest from the second reference image exactly: a shield divided by a yellow X into navy side panels and a red bottom, black-and-white stripes with 'ULSAN' at the top, a white Cheoyong mask figure above the shield, blue and black leaf mantling, 'SINCE 1997' and 'CHEOYONG WARRIOR SUPPORTERS CLUB' lettering, all lettering reading left to right, not mirrored, arms raised and singing joyfully, a wide river with a bridge and shipyard cranes and green hills of a coastal industrial city beyond, bright blue summer sky with towering white clouds, golden sunlight, cinematic low-angle framing",
+      "motion": "zoom-out",
+      "mediaPath": "ep047/assets/scene_19.jpg"
+    },
+    {
+      "id": "scene_20",
+      "durationSec": 12.56,
+      "narration": "축구동의 응원 속에 구단은 결국 처용전사라는 이름을 인정합니다. 덤으로 십이 번 영구결번까지. 고지를 정복하는 그날까지, 하나씩 바꿔 나갑시다.",
+      "caption": "이름 지켰다,\n12번 영구결번",
+      "summaryPoints": [
+        "1999.5 명칭 인정 확답",
+        "12번 영구결번 발표"
+      ],
+      "imagePrompt": "A big crowd of about thirty joyful young Korean supporters filling the concrete terrace steps wearing football jersey tops that are an exact replica of the shirt in the first reference image (copy only the shirt, not the person's face, shorts or background): bright yellow body with dark green sleeves and dark green collar, the word 'HYUNDAI' in large bold dark green capital letters clearly readable across the chest, the club emblem from the third reference image as a small badge on the left chest, absolutely no numbers or digits anywhere on the shirts, front or back, worn with their own jeans (not kit shorts), every Ulsan supporter wearing the same jersey, celebrating on a sunlit stand of an old concrete multi-purpose stadium with a running track, two of them holding up with both hands a spare jersey of the same design seen from the back, with a plain yellow back showing only a big dark green number 12, no other lettering, behind them a flat white banner hung on the railing showing the supporters' crest from the second reference image exactly: a shield divided by a yellow X into navy side panels and a red bottom, black-and-white stripes with 'ULSAN' at the top, a white Cheoyong mask figure above the shield, blue and black leaf mantling, 'SINCE 1997' and 'CHEOYONG WARRIOR SUPPORTERS CLUB' lettering, all lettering reading left to right, not mirrored, confetti in the air, a river with a bridge and shipyard cranes and green hills of a coastal industrial city beyond, bright blue sky with towering white clouds, golden sunlight, cinematic low-angle shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep047/assets/scene_20.jpg"
+    }
+  ]
+}

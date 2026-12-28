@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep039",
+  "title": "1996 윙즈\n울산 첫 원정",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.13,
+      "narration": "꼭 일 년 전 텃세를 겪었던 울산, 이번엔 윙즈가 찾아갔습니다.",
+      "caption": "1년 전 텃세의 땅,\n울산으로!",
+      "summaryPoints": [
+        "1995년 7월 하이텔 첫 원정",
+        "1996년 7월 윙즈 울산행"
+      ],
+      "imagePrompt": "Low-angle shot of a group of young Korean fans walking with determination along a seaside road toward a big 1990s concrete football stadium, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, carrying rolled-up blue white and red striped flags and a plain round wooden drum with a blank white drumhead, harbor cranes and the glittering sea in the distance, bright midsummer blue sky with towering white clouds, strong golden sunlight, wind in their hair, epic cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep039/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 7.82,
+      "narration": "천구백구십육 년 칠월 십사일, 전기리그 울산 현대와 수원 삼성의 경기였습니다.",
+      "caption": "1996.7.14\n울산 vs 수원",
+      "summaryPoints": [
+        "장소: 울산공설운동장",
+        "1996 전기리그"
+      ],
+      "imagePrompt": "Wide establishing shot of an old 1990s open-air athletics stadium with a red running track around a green football pitch, concrete stands filling with summer spectators holding paper fans and umbrellas against the sun, distant green hills and harbor cranes, blazing midsummer blue sky with towering fluffy white clouds, high aerial angle",
+      "motion": "zoom-out",
+      "mediaPath": "ep039/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.53,
+      "narration": "창단 첫해 수원 서포터즈 윙즈의 첫 울산 원정이었죠.",
+      "caption": "윙즈의\n첫 울산 원정",
+      "summaryPoints": [
+        "창단 첫 시즌 수원삼성",
+        "PC통신 팬클럽 윙즈"
+      ],
+      "imagePrompt": "Inside an old 1990s Korean intercity express bus, cheerful young fans in their seats, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the second reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, a plain big drum and rolled flags on their laps, one of them holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the navy 'Blue Wings' wing logo from the first reference image reproduced faithfully, lettering reading left to right, not mirrored, green summer rice paddies and mountains passing by the windows, bright sunlight, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep039/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.55,
+      "narration": "경기 전날 밤엔 늘 그랬듯, 두루마리 휴지를 말며 마음을 다잡았습니다.",
+      "caption": "전날 밤,\n두루마리 휴지 말기",
+      "summaryPoints": [
+        "휴지 20~30개씩 준비",
+        "경기 전 설렘과 흥분"
+      ],
+      "imagePrompt": "Cozy night scene in a small 1990s Korean room, young fans sitting on the floor happily rolling up dozens of white toilet paper rolls and cutting colorful paper confetti into a big cardboard box, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, a folded blue white and red striped flag beside them, warm lamp light, open window showing a starry summer night sky with moonlit clouds, an electric fan spinning, close medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep039/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.41,
+      "narration": "수원 구장에선 종이 꽃가루 때문에 관리인과 실랑이가 끊이지 않았지만,",
+      "caption": "수원에선\n관리인과 실랑이",
+      "summaryPoints": [
+        "꽃가루·휴지 투하로 언쟁",
+        "구장 관리인과 잦은 마찰"
+      ],
+      "imagePrompt": "A stern middle-aged stadium groundskeeper in a cap and grey work uniform holding a broom, scolding a few sheepish young fans who hold boxes of paper confetti in old concrete stands, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, scattered white paper on the steps, humorous light-hearted mood, bright blue sky with white clouds, warm sunlight, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep039/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.25,
+      "narration": "울산 구장에선 마음껏 꽃가루를 뿌릴 수 있었다고 합니다.",
+      "caption": "울산에선\n꽃가루 마음껏!",
+      "summaryPoints": [
+        "울산·익산 구장은 자유",
+        "청익실록 회고"
+      ],
+      "imagePrompt": "Joyful young fans in the away corner of old concrete stands throwing huge clouds of colorful paper confetti and long white toilet paper streamers high into the air, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, streamers arcing across a bright midsummer blue sky with towering white clouds, blue white and red striped flags waving, golden sunlight sparkling through the paper, dynamic low angle",
+      "motion": "zoom-out",
+      "mediaPath": "ep039/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 4.9,
+      "narration": "하지만 경기는 영 대 삼. 홈팀 울산의 완승이었습니다.",
+      "caption": "결과는\n0:3 완패",
+      "summaryPoints": [
+        "울산 3-0 수원",
+        "관중 20,965명 (기록)"
+      ],
+      "imagePrompt": "Football players seen from behind in the foreground wearing an exact replica of the kit in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, matching blue shorts, three players with different white numbers on their plain shirt backs: 7 on the left player, 9 in the middle, 14 on the right, no other lettering, no player wears number 12, standing still on a sunlit green pitch with hands on hips and heads lowered after conceding, in the middle distance opposing players celebrating with arms raised, all wearing an exact replica of the kit in the second reference image (copy only the clothing, not the person's face or body): long-sleeved shirt with bold vertical stripes of teal green and lavender blue, white panels across the shoulders, white sponsor lettering on the chest, white shorts, white socks, large home crowd in the stands, bright midsummer blue sky with towering clouds, quiet melancholy wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep039/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 5.55,
+      "narration": "유월 수원 홈경기 영 대 이 패배에 이어, 울산에 또 진 아픈 원정이었죠.",
+      "caption": "울산에\n2연패",
+      "summaryPoints": [
+        "6월 5일 수원 0-2 울산",
+        "7월 14일 울산 3-0 수원"
+      ],
+      "imagePrompt": "Young fans sitting quietly on old concrete steps outside a stadium after a match, every single fan wearing a short-sleeved football jersey top that is an exact replica of the jersey in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, worn with their own everyday jeans, cotton trousers or casual shorts (not matching kit shorts, not football socks), no jackets, no other tops, holding rolled-up blue white and red striped flags and a plain drum, paper confetti scattered around their feet, long summer late-afternoon shadows, bright sky with drifting white clouds and golden light, bittersweet atmosphere, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep039/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.1,
+      "narration": "그리고 넉 달 뒤, 윙즈는 챔피언결정전 일차전으로 다시 울산을 찾았습니다.",
+      "caption": "넉 달 뒤,\n다시 울산으로",
+      "summaryPoints": [
+        "1996년 11월 9일",
+        "챔피언결정전 1차전"
+      ],
+      "imagePrompt": "A football striker seen from behind wearing an exact replica of the football kit in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, matching blue shorts, plain shirt back with a white number only, no lettering, having just struck the ball, his kicking leg in follow-through, exactly ONE round black-and-white association soccer ball (not an American football) in the whole image, flying past a diving goalkeeper wearing an exact replica of the goalkeeper kit in the second reference image (copy only the clothing, not the person's face): long-sleeved royal blue goalkeeper shirt with a bold multicolored 1990s geometric pattern of red, yellow, black and white zigzags and checks across the chest and shoulders, white collar, white 'ULSAN' lettering on the chest, goalkeeper gloves, the goalkeeper is an anonymous anime character with an original face, the ball rippling the white goal net, autumn trees around the stadium, bright blue sky with towering white clouds, golden sunlight, dramatic dynamic action shot, only one ball anywhere in the picture, nothing at the striker's feet",
+      "motion": "zoom-in",
+      "mediaPath": "ep039/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.1,
+      "narration": "그날 결과는 일 대 영 승리. 첫 원정의 아픔을 울산에서 되갚았습니다.",
+      "caption": "1:0 승리,\n울산에서 설욕!",
+      "summaryPoints": [
+        "조현두 전반 21분 결승골",
+        "챔프전 1차전 원정 승리"
+      ],
+      "imagePrompt": "Medium close shot of six young Korean supporters in the away stands jumping and hugging with joy, arms raised, white paper confetti in the air, every single person in the image, including anyone in the background, wearing a short-sleeved football jersey top that is an exact replica of the jersey in the second reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar and white sleeve trim, white 'Blue Wings' lettering across the chest, white number 12, worn with their own everyday jeans or cotton trousers (not kit shorts), no jackets, no T-shirts, no other tops, one of them holding up a flat rectangular white banner with both hands at waist height so the jerseys stay visible, front side facing the viewer, showing the navy 'Blue Wings' wing logo from the first reference image reproduced faithfully, lettering reading left to right, not mirrored, blue white and red striped flags waving, behind the open stand the industrial skyline of a 1990s Korean heavy-industry harbor city clearly visible: giant red and white gantry cranes of a huge shipyard, enormous ship hulls under construction in dry docks, steel mill buildings and tall smokestacks with white steam, round oil refinery tanks, the glittering blue sea beyond, no logos, no company names, crisp autumn sunlight, bright blue sky with towering white clouds, slightly low angle so the shipyard skyline fills the upper half of the frame, joyful shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep039/assets/scene_10.jpg"
+    }
+  ]
+}

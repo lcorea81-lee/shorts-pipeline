@@ -1,0 +1,140 @@
+{
+  "episodeId": "ep028",
+  "title": "2027 수원삼성\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.2,
+      "narration": "삼 년 만에 돌아온 K리그1, 수원의 겨울이 뜨겁습니다.",
+      "caption": "3년 만의 K리그1,\n수원의 겨울",
+      "summaryPoints": [
+        "2027 시즌 K리그1 복귀",
+        "겨울 이적시장 본격 개막"
+      ],
+      "imagePrompt": "Wide shot of a large modern football stadium with blue seats, a huge hanging banner showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, sun rising over the stands, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic heroic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep028/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.71,
+      "narration": "수원 삼성은 K리그2 우승으로 승격을 확정했습니다.",
+      "caption": "K리그2 우승,\n승격 확정!",
+      "summaryPoints": [
+        "21승 7무 4패, 승점 70",
+        "2023 강등 후 3년 만 복귀"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image seen from the back: royal blue shirt with subtle tonal triangle pattern, navy polo collar and navy cuffs, thin white piping, white shorts and blue socks, lifting a shining silver trophy together in front of a cheering crowd holding hanging banners showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, the crest year must read exactly 1995, blue white and red confetti in the sunlight, bright blue sky with towering clouds, joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep028/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.2,
+      "narration": "이정효 감독은 부임 첫해에 승격을 이뤄냈습니다.",
+      "caption": "이정효 감독\n부임 첫해 승격",
+      "summaryPoints": [
+        "부임 첫 시즌 K리그2 우승",
+        "K리그1 무대 재도전"
+      ],
+      "imagePrompt": "A football coach in a plain royal blue club tracksuit with the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored printed on the back, seen from behind, standing alone at the edge of the technical area with arms crossed, looking out over a sunlit pitch and roaring stands, long shadow on the grass, warm golden light, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep028/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 11.72,
+      "narration": "공식 발표도 나왔습니다. 브루노 실바, 정동윤, 김지호, 최지묵, 정성민은 계약 만료, 김민우는 임대 만료로 팀을 떠납니다.",
+      "caption": "6명과 작별\n오피셜",
+      "summaryPoints": [
+        "계약만료 브루노실바·정동윤",
+        "김지호·최지묵·정성민",
+        "임대만료 김민우"
+      ],
+      "imagePrompt": "Three football players seen from behind wearing an exact replica of the jersey in the first reference image seen from the back: royal blue shirt with subtle tonal triangle pattern, navy polo collar and navy cuffs, thin white piping, white shorts and blue socks, walking down a sunlit stadium tunnel toward a bright open pitch, a large flag hanging flat on the tunnel wall showing the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, long shadows on the floor, warm light flooding in, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep028/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 4.2,
+      "narration": "강현묵과 르본은 계약을 연장하며 팀에 남습니다.",
+      "caption": "강현묵·르본\n재계약 오피셜",
+      "summaryPoints": [
+        "강현묵 계약 연장",
+        "르본 계약 연장"
+      ],
+      "imagePrompt": "Close-up of two hands shaking firmly over a sunlit wooden desk, one sleeve is a royal blue club jacket, a signed contract and fountain pen on the desk, a framed pennant on the wall behind showing the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, the crest year must read exactly 1995, warm sunlight through the window, no faces visible, medium close-up",
+      "motion": "zoom-in",
+      "mediaPath": "ep028/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 3.64,
+      "narration": "가장 큰 관심은 임대생 정호연의 거취입니다.",
+      "caption": "최대 관심사,\n정호연 거취",
+      "summaryPoints": [
+        "미네소타에서 임대 합류",
+        "임대 기간 12월 31일까지"
+      ],
+      "imagePrompt": "A football midfielder seen from behind wearing an exact replica of the jersey in the first reference image seen from the back: royal blue shirt with subtle tonal triangle pattern, navy polo collar and navy cuffs, thin white piping, white shorts and blue socks, standing at the center circle of a sunlit pitch, looking toward an airplane crossing the bright blue sky, breeze moving the grass, towering white clouds, cinematic wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep028/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.55,
+      "narration": "완전 영입이 마무리됐다는 이야기도 있지만, 공식 발표는 아직 없습니다.",
+      "caption": "완전 영입설,\n공식 발표는 아직",
+      "summaryPoints": [
+        "완전 이적 단독설 확산",
+        "구단 공식 확인 전"
+      ],
+      "imagePrompt": "A quiet club office desk by a bright window, a contract folder with a fountain pen resting on it, unsigned, sunlight streaming in, potted plant swaying in the breeze, calm medium close-up, no readable text",
+      "motion": "pan-left",
+      "mediaPath": "ep028/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.2,
+      "narration": "출처 확인이 필요한 영입설로는 울산 심상민과 강원 강준혁이 거론됩니다.",
+      "caption": "IN 설:\n심상민·강준혁",
+      "summaryPoints": [
+        "심상민 (울산 HD)",
+        "강준혁 (강원FC)",
+        "원문 기사 미확인"
+      ],
+      "imagePrompt": "Two football players in plain grey training bibs seen from behind, standing side by side at the edge of a sunlit pitch looking toward a blue-seated stadium, tall grass and clouds ahead, cinematic wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep028/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.52,
+      "narration": "광주 박태준을 두고는 서울, 울산, 안양과 경쟁 중이라는 설도 있습니다.",
+      "caption": "박태준 놓고\n4개 구단 경쟁설",
+      "summaryPoints": [
+        "박태준 (광주FC)",
+        "서울·울산·안양과 경쟁설"
+      ],
+      "imagePrompt": "A single football in the middle of a sunlit pitch with four long shadows of unseen people stretching toward it from four directions, bright blue sky with towering clouds, top-down dramatic angle, playful tension",
+      "motion": "zoom-out",
+      "mediaPath": "ep028/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 4.57,
+      "narration": "K리그1로 돌아온 수원, 여러분이 바라는 영입은 누구인가요?",
+      "caption": "바라는 영입,\n댓글로!",
+      "summaryPoints": [
+        "확정은 구단 발표로 확인",
+        "원하는 영입 댓글로"
+      ],
+      "imagePrompt": "Supporters gathered on a grassy hill beside an old stone fortress wall overlooking a football stadium, every single person wearing the same outfit: an exact replica of the jersey in the first reference image: royal blue shirt with subtle tonal triangle pattern, navy polo collar and navy cuffs, thin white curved piping, white sponsor lettering and small brand logo on the chest, club crest on the left chest, matched with white shorts and blue socks, no other clothing styles, blue white red striped scarves, two supporters in front holding up a flat rectangular banner with both hands, the banner front side facing the viewer and showing the club crest from the second reference image exactly as it appears there, the crest year must read exactly 1995, lettering reading correctly left to right, never mirrored or reversed, bright blue sky with towering white clouds, golden sunlight and wind lifting their scarves, wide hopeful shot. Above the crest on the banner there is a single row of exactly FOUR small gold stars (4 stars, not 3), and the year on the crest reads exactly 1995. The banner is large, close to the camera and clearly legible",
+      "motion": "zoom-in",
+      "mediaPath": "ep028/assets/scene_10.jpg"
+    }
+  ]
+}

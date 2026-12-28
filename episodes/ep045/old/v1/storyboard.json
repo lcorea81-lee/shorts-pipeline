@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep045",
+  "title": "광양에서 자란\n전남 서포터즈",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 7.78,
+      "narration": "다른 팀들과 달리, 하이텔이 아니라 광양 관중석에서 자란 팬클럽. 전남 서포터즈 탄생기입니다.",
+      "caption": "하이텔 아닌\n광양에서 자란",
+      "summaryPoints": [
+        "하이텔 기록으로 본 탄생기",
+        "1996년 광양 개막전"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of young Korean supporters in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans, standing proudly and singing with raised scarves on the front row of the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, big plain yellow and black flags waving, bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.05,
+      "narration": "천구백구십오 년 유월, 하이텔 회원들이 본 전남 응원은 완전히 야구 응원이었죠. 응원단장과 치어걸, 북과 방망이.",
+      "caption": "완전히\n야구 응원이네!",
+      "summaryPoints": [
+        "1995.6 축구동 관전기",
+        "응원단장은 구단 직원"
+      ],
+      "imagePrompt": "Wide shot of the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond on a sunny day, a cheerleading squad in matching uniforms and a cheer leader with a megaphone on a small platform leading spectators who bang plastic stick balloons and a big western drum like at a baseball game, a few young fans in plain t-shirts watching with amused surprise, bright blue sky with white clouds",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 11.86,
+      "narration": "그해 여름 하이텔에도 글이 올라옵니다. 아직 전남 팬클럽이 없는 것 같던데. 하지만 먼저 생긴 건 노상래 선수 팬클럽 헌터, 활동 회원은 두 명이었죠.",
+      "caption": "선수 팬클럽\n'헌터', 2명",
+      "summaryPoints": [
+        "1995.7 전남 팬클럽 제안",
+        "1995.8 선수 팬클럽 '헌터'"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, two young Korean men in plain t-shirts sitting side by side at a beige CRT computer with a blue text-mode PC chat screen without readable text, grinning and giving each other a high five, a dial-up modem with blinking lights, a round black-and-white association soccer ball (not an American football) on the floor, open window with green hills, medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.22,
+      "narration": "천구백구십육 년 봄, 한 회원이 광양으로 갑니다. 구단 사무실의 기자실을 빌려 응원 팬클럽 준비위를 차렸죠.",
+      "caption": "구단 기자실에\n준비위",
+      "summaryPoints": [
+        "1996.4 응원 팬클럽 모집",
+        "입장료 반액·응원도구 지원"
+      ],
+      "imagePrompt": "A young Korean man in a plain t-shirt and jeans arranging handwritten sign-up sheets without readable text and a telephone on a desk in a small bright office room on a high floor, a stack of plain yellow flags rolled up in the corner, a big window showing a seaside industrial town with steel mill chimneys and green mountains under a bright spring sky, warm medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 10.61,
+      "narration": "오월 광양의 개막 경기. 이날부터 전남 팬클럽이 시작됩니다. 회원은 백이십 명, 경기장에 나오는 회원은 사십 명.",
+      "caption": "1996.5\n광양 개막전",
+      "summaryPoints": [
+        "회원 약 120명",
+        "실제 활동 약 40명"
+      ],
+      "imagePrompt": "A packed crowd on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond on a bright sunny day, in the middle a group of about forty young Korean fans in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans cheering together for the first time, confetti and white toilet paper streamers flying, bright blue sky with towering white clouds, golden sunlight, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.01,
+      "narration": "고문은 이렇게 적었습니다. 다른 구단과 달리 축구동이 아니라 지역에서 모인 순수 지역 모임. 하지만 응원의 모태는 축구동이라고요.",
+      "caption": "순수\n지역 모임",
+      "summaryPoints": [
+        "1996.6 팬클럽 소개 글",
+        "응원 모델은 축구동"
+      ],
+      "imagePrompt": "Young Korean fans of all kinds from a small seaside town, high school students, office workers and steel mill workers in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans, gathering together in a sunny town square in front of a small bus, laughing and introducing themselves, steel mill chimneys and green mountains in the background, bright blue sky with white clouds, warm medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.84,
+      "narration": "유월엔 앰프 금지에 맞춰 응원단장의 마이크까지 없앱니다. 이제 전남은 팬클럽 응원단의 시대가 될 겁니다.",
+      "caption": "마이크까지\n없앴다",
+      "summaryPoints": [
+        "1996.6 앰프 금지 따라",
+        "팬클럽 응원단의 시대"
+      ],
+      "imagePrompt": "On the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, a young Korean fan in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans cheerfully unplugging and setting down a microphone and a big loudspeaker, while behind him a group of young fans in the same yellow t-shirts blow long plastic horns and clap with their own voices, bright summer sunlight, blue sky with white clouds, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep045/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 7.82,
+      "narration": "서서 응원하는 건 처음부터 길을 들였고, 꽃가루와 두루마리 휴지는 빠질 수 없는 소도구가 됐죠.",
+      "caption": "스탠딩 응원,\n두루마리 휴지",
+      "summaryPoints": [
+        "1996.6 고문의 글",
+        "응원 소도구 무료 지급"
+      ],
+      "imagePrompt": "Young Korean supporters in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans standing and jumping together on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, throwing long white toilet paper rolls that unfurl into streamers across the sky and handfuls of colorful confetti, joyful faces, bright blue summer sky with towering white clouds, golden sunlight, wide shot from inside the crowd",
+      "motion": "pan-left",
+      "mediaPath": "ep045/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.66,
+      "narration": "천구백구십칠 년 가을, 이제 이름은 서포터. 유럽식 응원, 선수와 함께 뛰는 열두 번째 선수를 모집합니다.",
+      "caption": "12번째 선수를\n모집합니다",
+      "summaryPoints": [
+        "1997.10 서포터 공식 모집",
+        "유럽식 응원 지향"
+      ],
+      "imagePrompt": "A group of teenage Korean high school students and young adults in plain bright yellow t-shirts with no logos, no lettering and no numbers, worn with their own jeans, standing in a line on the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond, raising long plain yellow scarves above their heads together, one of them holding a flat plain yellow banner without lettering, autumn sunshine, bright blue sky with white clouds, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep045/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 8.75,
+      "narration": "천구백구십구 년, 이름은 위너드래곤즈. 노란 옷 입고 경기장 가기 캠페인까지. 여러분 팀의 시작은 어땠나요?",
+      "caption": "노란 옷 입고\n경기장 가자",
+      "summaryPoints": [
+        "1999.3 '위너드래곤즈' 소개",
+        "98 '노란색 옷' 캠페인"
+      ],
+      "imagePrompt": "A huge crowd of Korean fans all wearing yellow, packed tightly into the stand of a compact football-only stadium with steep stands close to the pitch in a seaside industrial town, steel mill chimneys and green mountains beyond and filling the frame, countless big plain yellow and black flags waving, drums beating, summer sun shining, a strip of bright blue sky with towering white clouds at the top, wide shot showing the size of the crowd",
+      "motion": "pan-right",
+      "mediaPath": "ep045/assets/scene_10.jpg"
+    }
+  ]
+}

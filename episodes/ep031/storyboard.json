@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep031",
+  "title": "1996 윙즈\n익산 원정 우승",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 6.89,
+      "narration": "천구백구십육 년 십일월 이일, 창단 첫해 수원이 익산에서 우승을 확정지었습니다.",
+      "caption": "1996.11.2\n익산의 첫 우승",
+      "summaryPoints": [
+        "창단 첫 시즌 후기리그",
+        "전북 원정 2대0 승리"
+      ],
+      "imagePrompt": "Wide establishing shot of a small old open-air football stadium in a Korean country town surrounded by golden rice fields and low hills, a handful of young fans in blue behind one goal throwing white paper confetti into the air, bright blue sky with towering white clouds, warm sunlight, gentle breeze",
+      "motion": "zoom-in",
+      "mediaPath": "ep031/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.85,
+      "narration": "그날 윙즈 회원 스물한 명은 구단 버스에 올라 구단 도시락을 먹으며 익산으로 향했습니다.",
+      "caption": "윙즈 21명,\n구단 버스로 익산행",
+      "summaryPoints": [
+        "구단 버스·구단 도시락",
+        "응원도구는 2진 버스에"
+      ],
+      "imagePrompt": "Inside an old 1990s Korean coach bus, about twenty cheerful young fans in blue and white clothes eating packed lunch boxes in their seats, one of them holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the navy 'Blue Wings' wing logo from the first reference image reproduced faithfully, lettering reading left to right, not mirrored, sunlit countryside fields and blue sky through the windows, warm medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep031/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 9.5,
+      "narration": "일찍 도착해 본 초등학생 결승전. 푸른 유니폼이라는 이유만으로 응원했지만, 그 팀은 연장 골든골에 지고 말았죠.",
+      "caption": "푸른 유니폼이라\n응원한 초등부 결승",
+      "summaryPoints": [
+        "익산 경기장 일찍 도착",
+        "연장 골든골에 아쉬운 패배"
+      ],
+      "imagePrompt": "Young elementary school children playing a football final on a sunlit pitch, one team in plain blue kits and the other in yellow, a few young fans in the near-empty old concrete stands cheering for the blue team, bright blue sky with towering white clouds, gentle breeze, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep031/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.69,
+      "narration": "그런데 응원도구를 실은 2진 버스가 한참을 오지 않아 모두가 애를 태웠습니다.",
+      "caption": "응원도구 실은\n2진 버스 지각",
+      "summaryPoints": [
+        "북·깃발 실은 선수단 2진 버스",
+        "한참 늦어 발만 동동"
+      ],
+      "imagePrompt": "A group of anxious young fans standing at an old stadium gate, craning their necks and looking down an empty country road lined with golden rice fields and poplar trees, waiting for a late bus, bright afternoon sky with white clouds, long shot from behind them",
+      "motion": "pan-left",
+      "mediaPath": "ep031/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.8,
+      "narration": "폭죽반은 쓰레기통에서 깡통 수십 개를 주워 즉석 폭죽 발사대를 만들었습니다.",
+      "caption": "쓰레기통 깡통으로\n폭죽 발사대",
+      "summaryPoints": [
+        "폭죽반의 즉석 아이디어",
+        "깡통 수십 개를 모아서"
+      ],
+      "imagePrompt": "Close-up of young fans' hands lining up dozens of empty drink cans in neat rows on old concrete stadium steps as makeshift firework launchers, small paper firework tubes set inside the cans, warm golden sunlight, bright blue sky behind, playful handmade feeling",
+      "motion": "zoom-in",
+      "mediaPath": "ep031/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 8.94,
+      "narration": "경기장 전광판은 고장이었죠. 사람이 사다리를 타고 올라가 점수판을 끼웠고, 시계는 열두 시에 멈춰 있었습니다.",
+      "caption": "사다리로 끼우는\n수동 점수판",
+      "summaryPoints": [
+        "고장 난 전광판",
+        "시계는 12시에 멈춤"
+      ],
+      "imagePrompt": "An old manual football scoreboard at a small 1990s stadium: a dark green wooden board with a simple grid of two rows for the two teams and exactly three columns for the periods, the column headers painted in white Korean letters reading exactly '전반', '후반', '연장' from left to right, each cell holding a removable white number plate hung on hooks, a stadium worker in a cap standing on a wooden ladder leaning against the board, hanging a number plate '1' into the '전반' column, a big round clock above the board with both hands stopped at twelve, bright blue sky with towering white clouds, warm sunlight, low angle medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep031/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 16.04,
+      "narration": "그날 익산에 처음 윙즈 응원가가 울리자, 전북 응원을 이끌던 아저씨는 기죽은 홈 관중에게 자존심도 없냐고 외쳤죠. 윙즈는 이렇게 가는 곳마다 홈 관중을 자극하며 응원 열기를 끌어올렸습니다.",
+      "caption": "익산에 처음 울린\n윙즈 응원가",
+      "summaryPoints": [
+        "홈 관중에게 \"자존심도 없냐\"",
+        "가는 곳마다 달아오른 응원전"
+      ],
+      "imagePrompt": "Five young supporters in old concrete away stands beating big drums and waving blue white and red striped flags, every supporter wearing a short-sleeved football jersey that is an exact replica of the jersey in the second reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, white number 12, no jackets, with long casual trousers that differ per person: dark indigo jeans, light-wash jeans, beige chinos, khaki cotton pants, black jeans, a flat white banner hung on the stand wall showing the navy 'Blue Wings' wing logo from the first reference image reproduced faithfully, lettering reading left to right, not mirrored, paper confetti in the wind, bright blue sky with towering clouds, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep031/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 8.66,
+      "narration": "전반 사십일 분 데니스의 페널티킥, 종료 직전 고종수의 쐐기골. 이 대 영, 후기리그 우승 확정!",
+      "caption": "데니스·고종수\n2:0 우승 확정!",
+      "summaryPoints": [
+        "전반 41분 데니스 PK",
+        "종료 직전 고종수 쐐기골"
+      ],
+      "imagePrompt": "A young slender midfielder facing the camera wearing an exact replica of the football kit in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, white shirt numbers, matching blue shorts, chest lettering clearly visible and reading left to right, arms spread wide running toward the camera and the away stands after scoring, teammates in the same kit chasing him, late afternoon golden sunlight and long shadows on the grass, joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep031/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.29,
+      "narration": "원정석에선 샴페인 일곱 병이 터졌고, 선수들은 후기우승 대형 깃발을 들고 응원석으로 달려왔습니다.",
+      "caption": "샴페인 7병,\n달려온 선수들",
+      "summaryPoints": [
+        "후기 9승 6무 1패",
+        "선수들이 든 대형 깃발"
+      ],
+      "imagePrompt": "Football players wearing an exact replica of the football kit in the first reference image: royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, white shirt numbers, matching blue shorts, running toward the away stands carrying a huge plain blue and white flag between them with no writing on it, young fans at the front of the stands spraying champagne from bottles in celebration, sparkling droplets and confetti in the golden sunlight, bright blue sky, joyful wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep031/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 10.52,
+      "narration": "돌아오는 버스는 그야말로 광란이었죠. 챔피언결정전에선 울산에 졌지만, 익산의 그날은 윙즈의 잊지 못할 첫 우승으로 남았습니다.",
+      "caption": "광란의 귀갓길,\n잊지 못할 첫 우승",
+      "summaryPoints": [
+        "챔프전 합계 2:3 준우승",
+        "윙즈 21명이 함께한 우승"
+      ],
+      "imagePrompt": "Inside an old 1990s coach bus, young fans singing and dancing in the aisle, waving blue white red scarves and banging a drum, one of them holding up a flat rectangular white banner with both hands, front side facing the viewer, showing the navy 'Blue Wings' wing logo from the first reference image reproduced faithfully, lettering reading left to right, not mirrored, golden sunlight and fluffy clouds through the windows, joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep031/assets/scene_10.jpg"
+    }
+  ]
+}

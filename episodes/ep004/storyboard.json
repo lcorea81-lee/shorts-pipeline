@@ -1,0 +1,34 @@
+{
+  "episodeId": "ep004",
+  "fps": 30,
+  "visualStyle": "Cinematic photorealistic night scene, deep blue and teal tones with warm monitor glow, soft rim lighting, shallow depth of field, quiet lo-fi mood, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.76,
+      "narration": "새벽 두 시, 왜 코딩이 제일 잘 될까요?",
+      "caption": "새벽 2시,\n코딩이 잘 되는 이유",
+      "imagePrompt": "A lone developer seen from behind typing at a glowing monitor in a dark room, city lights through the window, dim blue ambient light with warm screen glow on the face, subject centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep004/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 9.37,
+      "narration": "알림도, 메신저도, 회의도 없습니다. 방해가 사라지면 뇌는 깊은 몰입 상태로 들어갑니다.",
+      "caption": "알림 0개\n방해 없는 몰입",
+      "imagePrompt": "A smartphone lying face down and silent beside a steaming mug on a dark wooden desk, soft warm lamp light with deep blue shadows, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep004/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 9.23,
+      "narration": "피곤한 뇌는 잡생각을 걸러내지 못해 오히려 창의적인 해법을 떠올리기도 하죠. 단, 수면은 꼭 챙기세요.",
+      "caption": "잡생각이 아이디어로\n단, 잠은 꼭!",
+      "imagePrompt": "A glowing mechanical keyboard and code-filled monitor with a faint sunrise beginning outside the window, transition from blue night to warm dawn light, centered wide shot with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep004/assets/s3.jpg"
+    }
+  ]
+}

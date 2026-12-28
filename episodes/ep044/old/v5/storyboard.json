@@ -1,0 +1,242 @@
+{
+  "episodeId": "ep044",
+  "title": "하이텔에서 태어난\n포항 서포터즈",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.97,
+      "narration": "포항 팬클럽이 없군요. 하이텔 기록으로 본 포항 서포터즈의 탄생기입니다.",
+      "caption": "포항 팬클럽이\n없군요",
+      "summaryPoints": [
+        "1995년 하이텔 축구동",
+        "하이텔 기록으로 본 탄생기"
+      ],
+      "imagePrompt": "Low-angle hero shot of a small group of young Korean supporters in their twenties wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not any person): sky blue short-sleeved shirt with three white stripes over both shoulders and down the sleeves, white collar, large white '017' sponsor lettering across the chest, small white adidas logo on the right chest, absolutely no numbers or digits on any shirt other than the '017' sponsor, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, standing proudly on the concrete stand of a compact football-only stadium, raising their fists and cheering, two of them in front holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: black shield with a light grey border, white 'POHANG STEELERS' lettering at the top reading left to right, not mirrored, and a red and orange flame-shaped S below, big plain sky blue and white flags waving, the tall chimneys of a seaside steel mill town far in the background under a bright blue summer sky with towering white clouds, golden sunlight, cinematic framing",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.33,
+      "narration": "천구백구십오 년, 하이텔엔 황선홍 선수 팬클럽 황새뿐. 대구의 한 팬이 팀 팬클럽을 모집합니다. 다섯 명만 모이면 됩니다.",
+      "caption": "최소 다섯 명,\n모입시다!",
+      "summaryPoints": [
+        "1995.5.8 팀 팬클럽 모집",
+        "선수 팬클럽 '황새'뿐"
+      ],
+      "imagePrompt": "Cozy mid-1990s Korean room in afternoon sunlight, a young man in a plain t-shirt typing eagerly at a beige CRT computer with a blue text-mode PC chat screen without readable text, a dial-up modem with blinking lights on the desk, a round black-and-white association soccer ball (not an American football) on the floor, open window showing apartment rooftops and green hills, medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 8.38,
+      "narration": "그해 여름, 황선홍 팬클럽 황새를 포항 팬클럽으로 넓혀 봤지만, 알고 보니 회원 모두가 황선홍 팬이었죠.",
+      "caption": "회원 전원이\n황선홍 팬",
+      "summaryPoints": [
+        "1995.7 '포항'으로 확대",
+        "1995.8 다시 '황새'로"
+      ],
+      "imagePrompt": "Five young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps) sitting in a sunny small room, each happily holding up a plain hand-drawn poster of a white heron flying, laughing together at the realization that they all love the same thing, an electric fan turning, open window with blue summer sky, warm medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 9.63,
+      "narration": "구월엔 다른 회원이 나섭니다. 황새만 있으니 포항이 황선홍 혼자만의 팀 같다고요. 하지만 이번에도 이어지지 못했죠.",
+      "caption": "혼자만의 팀\n같아서",
+      "summaryPoints": [
+        "1995.9.8 또 다른 모집",
+        "이번에도 이어지지 못해"
+      ],
+      "imagePrompt": "A young Korean man in a plain mid-1990s t-shirt sitting alone at a beige CRT computer with a blue text-mode screen without readable text, resting his chin on his hand with a thoughtful, slightly lonely expression, a single plain hand-drawn poster of a white heron flying pinned on the wall above the desk, a dial-up modem with blinking lights, early autumn afternoon sunlight through the window, green trees outside, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 10.19,
+      "narration": "일 년 뒤 천구백구십육 년 칠월, 그 대구 팬이 다시 돌아옵니다. 어느 새벽엔 같은 모집 글이 열다섯 건이나 올라왔죠.",
+      "caption": "1년 뒤,\n모집 글 15건",
+      "summaryPoints": [
+        "1996.7.5 다시 쓴 모집 글",
+        "7.11 새벽 6분 사이 15건"
+      ],
+      "imagePrompt": "The same young Korean man, now a year older, in a plain t-shirt sitting at a beige CRT computer with a blue text-mode screen without readable text, rolling up his sleeves with a determined smile, a dial-up modem with blinking lights, a small red and black striped pennant pinned on the wall without lettering, bright summer sunlight through the window, green trees outside, medium close-up",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.71,
+      "narration": "칠월 중순, 드디어 정식 개설. 회원은 아홉 명이었습니다.",
+      "caption": "1996.7.11\n정식 개설",
+      "summaryPoints": [
+        "회원 9명으로 출발",
+        "98년 FAQ도 96년 7월 출발"
+      ],
+      "imagePrompt": "Exactly nine young Korean men and women in mid-1990s casual clothes (t-shirts, jeans, caps), no more than nine people in the whole image, standing in a row on a sunny grassy riverside bank, cheering and clapping together around a small blank white flag with no markings tied to a wooden pole, bright blue summer sky with towering white clouds, gentle breeze, warm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 6.24,
+      "narration": "수원 윙즈는 축하 글을 보냅니다. 윙즈만 팀 팬클럽이 있어 너무 외로웠는데.",
+      "caption": "윙즈만 있어\n외로웠는데",
+      "summaryPoints": [
+        "1996.7.12 윙즈 축하 글",
+        "8월 수원전 단체 입장 제안"
+      ],
+      "imagePrompt": "Two young Korean men warmly shaking hands and smiling on old concrete stadium steps: the man on the left wearing a short-sleeved football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, no number on the front, the man on the right wearing a football jersey top with bold vertical red and black stripes, plain with no logos, no lettering and no numbers, worn with their own everyday jeans or casual trousers (not kit shorts), both in their own jeans, a few friends clapping behind each of them in the same matching tops, bright blue summer sky with towering white clouds, golden sunlight, friendly medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 7.27,
+      "narration": "한 지붕 아래 사이좋게 지내자던 윙즈는, 팔월 수원 대 포항전에 함께 단체 입장하자고 제안합니다.",
+      "caption": "윙즈와 함께\n단체 입장",
+      "summaryPoints": [
+        "1996.8.13 윙즈의 제안",
+        "단체 입장권 1,000원"
+      ],
+      "imagePrompt": "At the ticket gate of an old open-air concrete football stadium on a bright summer evening before kickoff, two small groups of young Korean fans happily lining up together: one group wearing a short-sleeved football jersey top that is an exact replica of the jersey in the reference image (copy only the shirt): royal blue shirt with darker blue diagonal stripe pattern, white collar, white 'Blue Wings' lettering across the chest, absolutely no numbers or digits on the shirt, front or back, the other group in plain mid-1990s casual clothes (plain sky blue and white t-shirts, caps) with no logos and no lettering, everyone in their own jeans, chatting and laughing side by side, one person holding a bundle of plain paper tickets without readable text, bright blue sky with towering white clouds, warm medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 7.54,
+      "narration": "회장은 감독대행, 회원 관리는 스카우터. 이름 투표 후보엔 동방불패와 용광로도 있었죠.",
+      "caption": "회장은\n감독대행",
+      "summaryPoints": [
+        "1996.7.25 축구단식 직함",
+        "8.10 이름 후보 8개 투표"
+      ],
+      "imagePrompt": "A group of young Korean men and women in mid-1990s casual clothes in a small sunny clubroom, laughing as they drop folded paper ballots into a plain cardboard box on a table, a dial-up modem and beige CRT computer in the corner, big open window with blue summer sky and white clouds, warm medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.48,
+      "narration": "투표 전, 한 회원은 걱정했죠. 이러다 정말 동방불패로 결정나는 거 아닌가.",
+      "caption": "설마\n동방불패로?",
+      "summaryPoints": [
+        "1996.7.14 회원의 글",
+        "무협지 같은 이름 걱정"
+      ],
+      "imagePrompt": "Late at night in a cozy mid-1990s Korean room lit by a desk lamp and the glow of a beige CRT computer with a blue text-mode screen without readable text, a young Korean woman in pajamas and a cardigan covering her mouth and laughing nervously at the screen, a dial-up modem with blinking lights, a few kung-fu novel paperbacks stacked on the desk with blank covers, a window showing a calm starry summer night, medium close-up",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 6.34,
+      "narration": "팔월 중순, 최다 득표는 스틸러. 팀이 포항 스틸러스로 이름을 바꾸기 전이었습니다.",
+      "caption": "팬클럽 이름\n'스틸러'",
+      "summaryPoints": [
+        "1996.8.15 투표 결과 발표",
+        "1997년 팀명 '스틸러스'"
+      ],
+      "imagePrompt": "Young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the reference image (copy only the clothing, not any person): bright lime green short-sleeved shirt with scattered yellow geometric shard patterns, yellow V-neck collar, a large circular graphic on the chest filled with diagonal pink, green, black and teal bands with the white Korean sponsor lettering from the reference image inside it, absolutely no numbers or digits on any shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, jumping and hugging with raised arms on the stand of a compact football-only stadium with a curved roof, long paper streamers flying, the steel mill chimneys of the seaside town visible beyond the stadium roof, bright blue sky with towering white clouds, golden sunlight, wide shot from inside the crowd",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 8.61,
+      "narration": "다음 주 목요일 저녁, 포항 전용구장 북문 매표소 앞. 스틸러 이름으로 모여 응원하자는 공지가 올라옵니다.",
+      "caption": "포항 전용구장\n북문 매표소 앞",
+      "summaryPoints": [
+        "1996.8.22 포항 대 일화",
+        "스틸러 단체관람 공지"
+      ],
+      "imagePrompt": "A small group of young Korean fans in mid-1990s casual summer clothes (t-shirts, jeans, caps), some waving small plain red and black flags, gathering cheerfully in front of the ticket booth of a compact football-only stadium with a curved roof, early summer evening golden light, distant steel mill chimneys of the seaside town under a bright blue sky with white clouds, warm medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 9.68,
+      "narration": "천구백구십칠 년 봄, 한 회원이 씁니다. 전용구장도 스타도 있는데, 포항에 조직적인 서포터가 없는 게 이해가 안 간다.",
+      "caption": "조직적인 서포터가\n없다?",
+      "summaryPoints": [
+        "1997.4 한 회원의 글",
+        "전용구장·스타 다 있는데"
+      ],
+      "imagePrompt": "A lone young Korean man in a plain t-shirt and jeans standing in the half-empty stand of a compact football-only stadium with a curved roof, looking around with a puzzled, longing expression at the quiet seats behind the goal, a few scattered spectators far away, bright spring sunshine, blue sky with towering white clouds, gentle wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep044/assets/scene_13.jpg"
+    },
+    {
+      "id": "scene_14",
+      "durationSec": 7.41,
+      "narration": "가을엔 서포터즈 이름 제안도 나옵니다. 머린즈는 어떨까. 블루는 수원이 이미 차지했으니까.",
+      "caption": "블루는 수원이\n이미 차지",
+      "summaryPoints": [
+        "1997.9 서포터즈 이름 제안",
+        "포항과 해병, '머린즈'"
+      ],
+      "imagePrompt": "Young Korean fans in mid-1990s casual clothes kneeling on a sunny rooftop, sewing and painting big plain red and black cloth flags by hand, wooden flag poles, paint cans and brushes around them, laundry fluttering in the breeze, seaside town rooftops and distant steel mill chimneys behind, bright blue sky, warm high-angle shot",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_14.jpg"
+    },
+    {
+      "id": "scene_15",
+      "durationSec": 7.03,
+      "narration": "정회원은 스물다섯 명. 그해 가을, 팬클럽은 포항 서포터로 이름을 바꿔 답니다.",
+      "caption": "1997 가을,\n포항 서포터로",
+      "summaryPoints": [
+        "1997.10 정회원 25명",
+        "1997.11 서포터 가입 안내"
+      ],
+      "imagePrompt": "About twenty-five young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not any person): sky blue short-sleeved shirt with fine tonal vertical pinstripes, wide white collar with a white V-neck trim, small red sponsor patch on the right chest, absolutely no numbers or digits on any shirt, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, standing together on the stand of a compact football-only stadium as one group, two of them in front holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: black shield with a light grey border, white 'POHANG STEELERS' lettering at the top reading left to right, not mirrored, and a red and orange flame-shaped S below, everyone else raising their arms and cheering, plain sky blue and white flags, autumn sunshine, bright blue sky with white clouds, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep044/assets/scene_15.jpg"
+    },
+    {
+      "id": "scene_16",
+      "durationSec": 12.47,
+      "narration": "천구백구십팔 년 일월 소개 글엔 이렇게 적힙니다. 구십육 년 칠월, 하이텔에서 팬클럽으로 탄생. 하이텔 칠십여 명, 전체 백오십여 명.",
+      "caption": "1998.1\n포항 서포터",
+      "summaryPoints": [
+        "하이텔 70여 명",
+        "4대 통신망 150여 명"
+      ],
+      "imagePrompt": "A crowd of about seventy young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the first reference image (copy only the clothing, not any person): sky blue short-sleeved shirt with three white stripes over both shoulders and down the sleeves, white collar, large white '017' sponsor lettering across the chest, small white adidas logo on the right chest, absolutely no numbers or digits on any shirt other than the '017' sponsor, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops, packed together behind the goal on the stand of a compact football-only stadium, two of them in front holding up a flat rectangular white banner held up with both hands, front side facing the viewer, showing the club crest from the second reference image exactly: black shield with a light grey border, white 'POHANG STEELERS' lettering at the top reading left to right, not mirrored, and a red and orange flame-shaped S below, many big plain sky blue and white flags waving, drums beating, summer sun shining, a strip of bright blue sky with towering white clouds at the top, wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_16.jpg"
+    },
+    {
+      "id": "scene_17",
+      "durationSec": 9.82,
+      "narration": "그해 여름엔 구단 지원 없이 스스로 꾸리겠다고 합니다. 이천 원 입장권에 삼천 원씩 걷어 서포터즈 살림을 메웠죠.",
+      "caption": "구단 지원 없이\n스스로",
+      "summaryPoints": [
+        "1998.8 서포터즈 글",
+        "응원도구·원정비 직접 마련"
+      ],
+      "imagePrompt": "Young Korean supporters wearing football jersey tops that are an exact replica of the jersey in the reference image (copy only the clothing, not any person): sky blue short-sleeved shirt with three white stripes over both shoulders and down the sleeves, white collar, large white '017' sponsor lettering across the chest, small white adidas logo on the right chest, absolutely no numbers or digits on any shirt other than the '017' sponsor, front or back, worn with their own everyday jeans or casual trousers (not kit shorts), every single supporter wearing the same jersey, no other tops sitting in a circle on the grass outside a compact football stadium on a sunny day, cheerfully counting coins and small paper bills into a plain tin box, rolled-up plain sky blue and white flags and a wooden drum beside them, a chartered bus parked nearby, bright blue sky with towering white clouds, warm medium shot",
+      "motion": "pan-left",
+      "mediaPath": "ep044/assets/scene_17.jpg"
+    },
+    {
+      "id": "scene_18",
+      "durationSec": 13.12,
+      "narration": "천구백구십구 년, 서포터즈는 축구동을 떠나 독립합니다. 한 회원은 썼죠. 하이텔 축구동이 포항 서포터즈를 탄생시킨 어머니였다. 여러분 팀의 시작은 어땠나요?",
+      "caption": "축구동은\n어머니였다",
+      "summaryPoints": [
+        "1999.6 독립 모임으로",
+        "여러분 팀의 시작은?"
+      ],
+      "imagePrompt": "Bright sunny afternoon scene: a young Korean man in a plain t-shirt sitting by an open window beside a beige CRT computer with a blue text-mode screen without readable text, smiling softly as he looks out at a compact football stadium and the seaside steel town in the distance, a folded red and black striped scarf without lettering on the desk, bright blue sky with white clouds, gentle nostalgic medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep044/assets/scene_18.jpg"
+    }
+  ]
+}

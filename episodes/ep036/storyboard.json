@@ -1,0 +1,165 @@
+{
+  "episodeId": "ep036",
+  "title": "2027 강원FC\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.9,
+      "narration": "리그 사위 강원, 겨울 이적시장의 첫 소식은 이별이었습니다.",
+      "caption": "4위 강원,\n첫 소식은 이별?",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "들어오고 나가는 선수 정리"
+      ],
+      "imagePrompt": "Wide shot of an empty football stadium surrounded by green mountains with the blue sea glimpsed in the distance, a flat rectangular banner hanging from the stands showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, an empty coach's dugout chair in the foreground, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep036/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.71,
+      "narration": "강원은 올 시즌 승점 오십오점, 리그 사위로 마쳤습니다.",
+      "caption": "2026시즌\n리그 4위",
+      "summaryPoints": [
+        "승점 55, 전북과 동률",
+        "다득점 1골 차로 4위"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: bright red shirt with black collar and black cuffs, red shorts and red socks, plain shirt backs with large white numbers outlined in black only, no names, no sponsor text, no other lettering, applauding happy supporters in the stands after a match, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a flat banner hanging in the stands, green mountains behind the stadium, bright blue sky with towering clouds, warm joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep036/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.9,
+      "narration": "삼 년 연속 파이널 에이에, 에이씨엘 투 십육강까지 올랐습니다.",
+      "caption": "3년 연속\n파이널A",
+      "summaryPoints": [
+        "3년 연속 파이널A",
+        "ACL2 16강 진출"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: bright red shirt with black collar and black cuffs, red shorts and red socks, plain shirt backs with large white numbers outlined in black only, no names, no sponsor text, no other lettering, standing in a tight huddle with arms around each other's shoulders on a sunlit pitch, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a flat banner in the stands, green mountains in the background, bright blue sky with towering white clouds, determined medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep036/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 6.48,
+      "narration": "정경호 감독은 지난 구월, 이천이십칠년까지 재계약을 맺었습니다.",
+      "caption": "정경호 감독\n2027년까지",
+      "summaryPoints": [
+        "9월 7일 1년 재계약",
+        "\"조건보다 고향팀\""
+      ],
+      "imagePrompt": "A middle-aged football coach seen from behind wearing a club training jacket in black with red trim, matching the colors of the jersey in the first reference image, with the club crest from the second reference image, reproduced accurately, printed on the back and no other lettering, standing calmly on the touchline of a sunlit pitch with arms folded, green mountains rising behind the stadium, long shadow on the grass, warm afternoon light, gentle breeze, medium wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep036/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.22,
+      "narration": "주장 출신 미드필더 김동현은 에프에이로 제주행이 보도됐습니다.",
+      "caption": "김동현,\n제주행 보도",
+      "summaryPoints": [
+        "현 소속: 강원FC",
+        "FA 자격 취득"
+      ],
+      "imagePrompt": "A footballer seen from behind in a plain grey training top and black shorts, carrying a sports bag over his shoulder, walking toward a ferry at a sunny harbor, a volcanic island with a gentle green peak across the sparkling blue sea, face not visible, long shadow, gentle sea breeze, bright blue sky with towering clouds, nostalgic wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep036/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.53,
+      "narration": "제주의 코스타 감독이 꾸준히 원했던 선수로 알려졌습니다.",
+      "caption": "코스타 감독이\n원했다",
+      "summaryPoints": [
+        "前 국가대표 미드필더",
+        "스포츠한국 단독(11/21)"
+      ],
+      "imagePrompt": "A tactics board with magnetic pieces clustered in midfield leaning on an empty dugout bench, a small basket of bright tangerines and a folded coach's jacket beside it, black volcanic stone walls and palm trees behind a sunlit pitch, soft warm light, gentle breeze, medium close-up, no readable text",
+      "motion": "zoom-in",
+      "mediaPath": "ep036/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 8.19,
+      "narration": "에프에이가 되는 수비수 강투지는 대전행이 보도됐는데, 강원은 사전 교섭 통보가 없었다며 반발하고 있습니다.",
+      "caption": "강투지 대전행,\n규정 위반 논란",
+      "summaryPoints": [
+        "FA, 대전행 보도 (MK스포츠)",
+        "강원 \"교섭 통보 없었다\""
+      ],
+      "imagePrompt": "A sealed official envelope and a thick closed rule book resting on a wooden desk beside a fountain pen, a window behind showing a sunlit football stadium with green mountains, warm golden light, tense quiet mood, medium close-up, no readable text",
+      "motion": "zoom-in",
+      "mediaPath": "ep036/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.76,
+      "narration": "수비의 핵 이기혁은 제이리그행, 풀백 강준혁은 수원 삼성행이 보도됐습니다.",
+      "caption": "이기혁·강준혁\n이탈 보도",
+      "summaryPoints": [
+        "이기혁→J리그 (스포츠동아)",
+        "강준혁→수원 삼성 (인터풋볼)"
+      ],
+      "imagePrompt": "Two football players seen from behind in plain grey training tops and black shorts, each carrying a sports bag, walking away from each other in opposite directions across a sunlit training pitch, faces not visible, long shadows on the grass, green mountains and bright blue sky with towering clouds, bittersweet wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep036/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.1,
+      "narration": "들어오는 쪽에선 부산 아이파크 손휘의 강원행이 확실시된다는 보도가 나왔습니다.",
+      "caption": "부산 손휘\n영입 확실시",
+      "summaryPoints": [
+        "현 소속: 부산 아이파크",
+        "엑스포츠뉴스 단독(12/18)"
+      ],
+      "imagePrompt": "A young midfielder seen from behind in a plain grey training bib and black shorts, dribbling a round black-and-white soccer ball at speed across a sunlit training pitch, face not visible, a harbor city with a long suspension bridge over the sea in the far distance, bright blue sky with towering clouds, dynamic low-angle tracking shot",
+      "motion": "pan-right",
+      "mediaPath": "ep036/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.24,
+      "narration": "이천사년생으로, 부산의 쏘니로 불린 청룡기 엠브이피 출신 유망주입니다.",
+      "caption": "'부산의 쏘니'\n2004년생",
+      "summaryPoints": [
+        "올해 말 부산과 계약 만료",
+        "청룡기 MVP 출신"
+      ],
+      "imagePrompt": "Close-up of a pair of worn football boots and a round black-and-white soccer ball resting on fresh green grass beside a small shining golden trophy, sunlight glinting, a blurred sunlit stadium in the background, warm hopeful mood, shallow depth of field, no readable text",
+      "motion": "zoom-out",
+      "mediaPath": "ep036/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 8.8,
+      "narration": "출처가 불분명한 설로는 장부성 영입설과 김대원, 서민우, 이유현, 신민하 이적설도 돌고 있습니다.",
+      "caption": "출처 불분명한\n설도 돈다",
+      "summaryPoints": [
+        "IN설: 장부성(김포)",
+        "OUT설: 김대원·서민우·이유현·신민하",
+        "언론 보도는 미확인"
+      ],
+      "imagePrompt": "A single football player in a plain grey training bib seen from behind as a dark silhouette, standing alone on a sunlit training pitch, face not visible, long shadow on the grass, a few scattered soccer balls, green mountains and bright blue sky with drifting clouds, mysterious yet calm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep036/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 5.36,
+      "narration": "사위 강원, 이번 겨울을 지나 더 강해질 수 있을지 지켜봐야겠습니다.",
+      "caption": "강원의 겨울,\n지켜보자",
+      "summaryPoints": [
+        "공식 발표 전까지는 루머",
+        "구단 공식 채널 확인"
+      ],
+      "imagePrompt": "Joyful supporters seen from behind in the stands, every single supporter wearing an exact replica of the jersey in the first reference image: bright red shirt with black collar and black cuffs, red shorts and red socks, plain shirt backs with large white numbers outlined in black only, no names, no sponsor text, no other lettering, two of them holding up a flat rectangular banner with both hands, front side facing the viewer, showing the club crest from the second reference image, reproduced accurately, not mirrored, confetti in the sunlight, green mountains behind the stadium, bright blue sky with towering white clouds, uplifting wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep036/assets/scene_12.jpg"
+    }
+  ]
+}

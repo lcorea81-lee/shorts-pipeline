@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep024",
+  "title": "승격 수원,\n이승우 품을까",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.18,
+      "narration": "승격한 수원 삼성, 2027년 이승우를 품을 수 있을까요?",
+      "caption": "승격 수원,\n이승우 품을까?",
+      "summaryPoints": [
+        "2027 이적시장 루머",
+        "공식 발표 없음"
+      ],
+      "imagePrompt": "A short young football player in a plain white kit seen from behind, standing at the edge of a bright green pitch and looking toward a distant blue-roofed stadium, breeze lifting his hair, towering white clouds in a bright blue sky, low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep024/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.1,
+      "narration": "수원은 이정효 감독과 함께 K리그2 우승, 1부 복귀를 확정했습니다.",
+      "caption": "K리그2 우승,\n1부 복귀 확정",
+      "summaryPoints": [
+        "11월 21일 우승 확정",
+        "3시즌 만의 1부 복귀"
+      ],
+      "imagePrompt": "Football players in plain blue kits lifting a shining golden trophy on a sunlit pitch, blue and white confetti swirling in the wind, cheering crowd in the stands, bright blue sky with towering clouds, medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep024/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 3.88,
+      "narration": "그리고 12월 10일, 이승우 이적설이 터졌습니다.",
+      "caption": "12월 10일,\n이승우 이적설",
+      "summaryPoints": [
+        "축구 커뮤니티발",
+        "언론 보도로 확산"
+      ],
+      "imagePrompt": "A newspaper page caught by a gust of wind flying high over a sunny seaside town of tiled rooftops, seagulls around it, bright blue sky with towering white clouds, warm golden light, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep024/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 4.15,
+      "narration": "전북이 이승우를 팔려 한다는 커뮤니티발 소문이었죠.",
+      "caption": "전북 매각설,\n출처는 커뮤니티",
+      "summaryPoints": [
+        "최초 출처 불분명",
+        "구체적 근거 없음"
+      ],
+      "imagePrompt": "Children gathered on a grassy hilltop whispering to each other and passing paper notes, a green-roofed stadium far in the valley below, wind rippling the grass, bright summer clouds, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep024/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.08,
+      "narration": "같은 날 벤투 감독의 전북 부임 발표와 맞물려 빠르게 퍼졌습니다.",
+      "caption": "벤투 전북 부임과\n맞물려 확산",
+      "summaryPoints": [
+        "12월 10일 감독 선임",
+        "불화설은 근거 없음"
+      ],
+      "imagePrompt": "A grey-haired coach in a dark tracksuit standing calmly at the sideline of a sunlit green pitch, arms crossed, wind moving the corner flags, towering clouds behind the stands, low-angle medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep024/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 5.36,
+      "narration": "하지만 선수 측은 사실무근, 전북도 팔 생각이 없다는 입장입니다.",
+      "caption": "선수·구단\n모두 부인",
+      "summaryPoints": [
+        "선수 측 \"사실무근\"",
+        "전북 \"매각 생각 없다\""
+      ],
+      "imagePrompt": "A young football player in a plain green kit shaking his head with a relaxed smile in a sunny training ground, teammates jogging behind him, sprinklers sparkling in sunlight, bright blue sky, medium close-up",
+      "motion": "zoom-out",
+      "mediaPath": "ep024/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.32,
+      "narration": "이승우도 SNS에 초록 하트를 올리며 이적설을 일축했죠.",
+      "caption": "SNS 초록 하트로\n이적설 일축",
+      "summaryPoints": [
+        "전북 팬 사진 게시",
+        "사실상 잔류 메시지"
+      ],
+      "imagePrompt": "Close-up of hands holding a smartphone up toward a stadium full of fans waving green flags, a small green heart-shaped balloon floating upward, sunlight glinting, bright blue sky with fluffy clouds",
+      "motion": "zoom-in",
+      "mediaPath": "ep024/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.43,
+      "narration": "수원과의 연결고리는 이정효 감독의 농담. 연봉 때문에 못 데려온다며 웃었죠.",
+      "caption": "이정효 \"연봉 때문에\n못 데려온다\"",
+      "summaryPoints": [
+        "5월 유튜브 출연 발언",
+        "\"장점이 뚜렷한 선수\""
+      ],
+      "imagePrompt": "A sharp-eyed coach in a navy jacket laughing on a wooden bench beside a sunny training pitch, a football at his feet, cicadas and tall green trees around, bright summer clouds, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep024/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.43,
+      "narration": "연봉은 약 16억, 계약은 2028년까지. 현실적으로 쉽지 않습니다.",
+      "caption": "연봉 약 16억,\n2028년까지 계약",
+      "summaryPoints": [
+        "2025년 연봉 15억9천",
+        "전북과 장기 계약"
+      ],
+      "imagePrompt": "A heavy old treasure chest with a big padlock sitting on sunlit grass at the center circle of an empty football pitch, wind blowing petals across, towering white clouds in a bright blue sky, low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep024/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 6.1,
+      "narration": "고향 팀 수원의 푸른 유니폼, 이승우에게 어울릴까요? 댓글로 남겨주세요.",
+      "caption": "이승우 수원행,\n여러분 생각은?",
+      "summaryPoints": [
+        "2027 시즌 개막 전",
+        "이적시장 지켜보기"
+      ],
+      "imagePrompt": "A plain blue football jersey hanging on a wooden fence post on a sunny hill overlooking a stadium, fluttering in the summer breeze, wildflowers below, bright blue sky with towering white clouds, medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep024/assets/scene_10.jpg"
+    }
+  ]
+}

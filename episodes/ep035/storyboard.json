@@ -1,0 +1,139 @@
+{
+  "episodeId": "ep035",
+  "title": "2027 전북현대\n영입 루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.22,
+      "narration": "벤투 감독이 사 년 만에 한국으로 돌아왔습니다. 이번엔 전북입니다.",
+      "caption": "벤투가\n돌아왔다",
+      "summaryPoints": [
+        "2027 시즌 겨울 이적시장",
+        "전북 제11대 감독 선임"
+      ],
+      "imagePrompt": "Wide shot of an empty modern football stadium with green seats, a flat rectangular banner hanging from the stands showing only the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, an empty coach's dugout chair in the foreground, bright clear blue sky with towering white clouds, crisp golden sunlight, low dramatic angle",
+      "motion": "zoom-in",
+      "mediaPath": "ep035/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 4.8,
+      "narration": "지난해 우승팀 전북은 올해 리그 오위로 내려앉았습니다.",
+      "caption": "우승팀이\n5위로",
+      "summaryPoints": [
+        "14승 13무 11패, 승점 55",
+        "AFC 클럽대항전 진출 실패"
+      ],
+      "imagePrompt": "Football players seen from behind wearing an exact replica of the jersey in the first reference image: bright lime green shirt with navy side panels, gold trim and sponsor logos as shown, lime green shorts and socks, sitting on the grass of a sunlit pitch with heads bowed after a match, the club crest from the second reference image, reproduced accurately, facing the camera, not mirrored, on a banner in the half-empty stands, bright blue sky with drifting clouds, quiet melancholy wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep035/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.27,
+      "narration": "결국 십이월 팔일, 정정용 감독과 일 년 만에 결별했습니다.",
+      "caption": "정정용 감독과\n1년 만에 결별",
+      "summaryPoints": [
+        "12월 8일 구단 발표",
+        "상호 합의로 계약 해지"
+      ],
+      "imagePrompt": "A middle-aged football coach seen from behind wearing a club training jacket in dark green with lime green trim, matching the colors of the jersey in the first reference image, with the club crest from the second reference image, reproduced accurately, printed on the back, walking slowly away along the touchline of a sunlit pitch toward the tunnel, long shadow on the grass, warm afternoon light, gentle breeze, medium wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep035/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.32,
+      "narration": "이틀 뒤, 구단은 파울루 벤투 감독 선임을 공식 발표했습니다.",
+      "caption": "12월 10일\n벤투 선임 발표",
+      "summaryPoints": [
+        "2028년까지 2년 계약",
+        "포르투갈 코치 4명 동행"
+      ],
+      "imagePrompt": "Close-up of blank contract papers and a fountain pen resting on a wooden table beside a window, the club crest from the first reference image, reproduced accurately, facing the camera, not mirrored, embossed on a folder, sunlit stadium pitch visible through the window, warm golden light, soft breeze moving a curtain, no readable text",
+      "motion": "zoom-in",
+      "mediaPath": "ep035/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.69,
+      "narration": "카타르 월드컵에서 한국을 십이 년 만의 원정 십육강으로 이끈 감독입니다.",
+      "caption": "카타르 월드컵\n16강 감독",
+      "summaryPoints": [
+        "前 대한민국 대표팀 감독",
+        "후방 빌드업 중시 스타일"
+      ],
+      "imagePrompt": "A tactics board with passing arrows drawn from the back line and magnetic pieces, leaning on an empty dugout bench beside a folded grey coach's jacket and a stopwatch, sunlit pitch in the background, soft warm light, gentle breeze, medium close-up, no readable text",
+      "motion": "pan-right",
+      "mediaPath": "ep035/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.9,
+      "narration": "벤투 감독은 일월에 입국해 해외 전지훈련부터 팀을 이끕니다.",
+      "caption": "1월 입국,\n전지훈련 지휘",
+      "summaryPoints": [
+        "비자 등 행정 절차 후 합류",
+        "2027 시즌 준비 시작"
+      ],
+      "imagePrompt": "A passenger airplane flying low over a sunny coastal training ground with palm trees, footballs and cones neatly lined up on a bright green pitch, a coach's whistle and clipboard on a bench in the foreground, bright blue sky with towering white clouds, refreshing wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep035/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 7.41,
+      "narration": "벤투 부임과 함께 이승우 이적설도 나왔지만, 구단과 선수 측은 사실무근이라고 밝혔습니다.",
+      "caption": "이승우 이적설,\n\"사실무근\"",
+      "summaryPoints": [
+        "구단·선수 측 모두 부인",
+        "현 소속: 전북 현대"
+      ],
+      "imagePrompt": "A quiet sunlit locker room with a single round black-and-white association soccer ball (not an American football, not a rugby ball) resting on an empty wooden bench, a towel and a pair of boots beside it, sunlight streaming through a high window, dust motes in the light, calm medium shot, no people, no readable text",
+      "motion": "zoom-in",
+      "mediaPath": "ep035/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 5.22,
+      "narration": "외국인 공격수 콤파뇨는 전북을 떠난다고 해외 매체가 보도했습니다.",
+      "caption": "콤파뇨\n결별 보도",
+      "summaryPoints": [
+        "루마니아 매체 Sport.ro 보도",
+        "구단 공식 발표 미확인"
+      ],
+      "imagePrompt": "A very tall striker seen from behind in a plain grey training top and black shorts, carrying a sports bag over his shoulder, walking away down a sunlit tree-lined path beside a training ground, face not visible, long shadow, gentle breeze in the leaves, bright blue sky with towering clouds, nostalgic wide shot",
+      "motion": "pan-right",
+      "mediaPath": "ep035/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.43,
+      "narration": "출처가 불분명한 설로는 윤종규, 서재민, 백지웅, 바루아, 박철우 영입설도 돌고 있습니다.",
+      "caption": "출처 불분명한\n설도 돈다",
+      "summaryPoints": [
+        "IN설: 윤종규·서재민·백지웅",
+        "바루아(광주)·박철우(김천)",
+        "언론 보도는 미확인"
+      ],
+      "imagePrompt": "Two football players in plain grey training bibs seen from behind as dark silhouettes, standing far apart on a sunlit training pitch, faces not visible, long shadows on the grass, scattered footballs, bright blue sky with drifting clouds, mysterious yet calm wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep035/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 4.8,
+      "narration": "벤투의 전북, 다시 정상에 오를 수 있을지 지켜봐야겠습니다.",
+      "caption": "벤투의 전북,\n지켜보자",
+      "summaryPoints": [
+        "공식 발표 전까지는 루머",
+        "구단 공식 채널 확인"
+      ],
+      "imagePrompt": "Joyful supporters seen from behind in the stands, every single supporter wearing an exact replica of the jersey in the first reference image: bright lime green shirt with navy side panels, gold trim and sponsor logos as shown, lime green shorts and socks, two of them holding up a flat rectangular banner with both hands, front side facing the viewer, showing the club crest from the second reference image, reproduced accurately, not mirrored, confetti in the sunlight, bright blue sky with towering white clouds, uplifting wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep035/assets/scene_10.jpg"
+    }
+  ]
+}

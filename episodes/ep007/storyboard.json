@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep007",
+  "fps": 30,
+  "visualStyle": "Nostalgic 1990s Korean film photography look, warm faded colors with grain, CRT monitor glow in dark rooms, old concrete stadiums under sodium floodlights, deep blue accents, anonymous people with faces not distinguishable, no logos, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 4.86,
+      "narration": "K리그 서포터 문화, 어디서 시작됐을까요?",
+      "caption": "K리그 서포터\n시작은 어디?",
+      "imagePrompt": "A glowing 1990s CRT computer monitor in a dark room with a football resting beside the keyboard, blue screen light spilling on the desk, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep007/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.6,
+      "narration": "답은 PC통신, 하이텔 축구동호회입니다.",
+      "caption": "PC통신\n하이텔 축구동",
+      "imagePrompt": "Close-up of hands typing on a beige 1990s keyboard with a dial-up modem blinking green lights next to it, warm lamp light and blue monitor glow, centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep007/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.96,
+      "narration": "1995년, 회원들은 동대문운동장에 모여 함께 응원했죠.",
+      "caption": "1995년\n동대문운동장",
+      "imagePrompt": "An old concrete football stadium at night under orange sodium floodlights, a small group of fans seen from behind in the half-empty stands, nostalgic film grain, wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep007/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 4.98,
+      "narration": "뿔피리를 불던 그들을 회원들은 동대문파라 불렀습니다.",
+      "caption": "뿔피리 응원\n'동대문파'",
+      "imagePrompt": "A vintage brass horn and a hand drum resting on old concrete stadium steps under floodlights, nostalgic film grain, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep007/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.56,
+      "narration": "1995년 12월 16일, 대학로 송년회에서 칸타타 선언이 나옵니다.",
+      "caption": "95.12.16\n칸타타 선언",
+      "imagePrompt": "A cozy 1990s cafe interior at night with warm lights, a long table with glasses and blank papers, people seen from behind in soft focus, centered with clean negative space at top and bottom",
+      "motion": "pan-right",
+      "mediaPath": "ep007/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 4.6,
+      "narration": "그 자리엔 새로 창단한 수원삼성 직원도 있었습니다.",
+      "caption": "그 자리에 온\n수원 구단 직원",
+      "imagePrompt": "Two people shaking hands across a cafe table seen from the side with faces in shadow, warm nostalgic light and a folded blue scarf on the table, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep007/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 5.87,
+      "narration": "일주일 뒤인 12월 23일, 수원 응원 모임 윙즈가 출발합니다.",
+      "caption": "95.12.23\n'윙즈' 출발",
+      "imagePrompt": "A hand-painted blue and white banner being unrolled on a wooden floor by several pairs of hands, paint cans and brushes around, warm indoor light, top-down centered with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep007/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 6.06,
+      "narration": "1996년 4월, 약 열 명이 골대 뒤에서 첫 응원을 펼쳤죠.",
+      "caption": "96년 4월\n10명의 첫 응원",
+      "imagePrompt": "About ten fans seen from behind standing together behind a goal in an old stadium at night, holding small blue flags, nostalgic film grain, centered wide shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep007/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 5.56,
+      "narration": "팬클럽 대신 서포터라는 이름을 쓰자는 제안도 그해 겨울 나왔습니다.",
+      "caption": "팬클럽 말고\n'서포터'",
+      "imagePrompt": "A 1990s CRT monitor glowing in a dark room showing an abstract blue bulletin board interface with no readable text, a blue scarf hanging on the chair, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep007/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 4.57,
+      "narration": "모니터 앞의 작은 모임이 오늘의 함성이 됐습니다.",
+      "caption": "모니터 앞 모임이\n오늘의 함성으로",
+      "imagePrompt": "A packed modern stadium stand at night with thousands of fans raising blue scarves seen from behind, blue smoke and floodlights, epic wide centered shot with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep007/assets/s10.jpg"
+    }
+  ]
+}

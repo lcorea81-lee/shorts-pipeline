@@ -1,0 +1,177 @@
+{
+  "episodeId": "ep050",
+  "title": "바람의 신이 된\n제주 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 8.19,
+      "narration": "바다 건너, 서포터가 되고 싶었던 섬 사람들이 있었습니다. 그 이야기는 피시통신 하이텔에서 시작됩니다.",
+      "caption": "서포터가 되고 싶었던\n섬 사람들",
+      "summaryPoints": [
+        "1990년대 PC통신 하이텔 축구동",
+        "제주 축구팬들의 오랜 꿈"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Nostalgic medium shot of a young Korean man in a small 1990s room on a volcanic island, sitting at a desk with a beige CRT computer whose screen glows blue without readable text, a round black-and-white association soccer ball and a plain scarf on the desk, through the open window a tangerine orchard, black basalt stone walls, the sparkling sea and a broad gentle volcanic mountain, sea breeze moving the curtain, bright blue sky with towering white clouds, warm golden sunlight, dreamy hopeful mood",
+      "mediaPath": "ep050/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 10.66,
+      "narration": "천구백구십사 년 가을, 축구 게시판에 이런 예측이 올라옵니다. 강릉이나 제주엔, 관광 개발을 겸한 새 축구 클럽이 나타날지도 모른다.",
+      "caption": "\"제주에 새 클럽이\n나타날지도\"",
+      "summaryPoints": [
+        "1994.10 하이텔 축구동 글",
+        "\"관광 개발 겸한 새 클럽\""
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Dreamlike wide shot of a green volcanic island seen from a hill, with a faint translucent vision of a small football stadium full of cheering people floating among the clouds above the tangerine orchards and the coastline, a young Korean man in 1990s clothes standing on the hill imagining it with a smile, autumn silver grass waving in the wind, bright blue sky with towering white clouds, golden sunlight, imaginative hopeful mood",
+      "mediaPath": "ep050/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 9.73,
+      "narration": "이듬해 이월, 개막전이 제주에서 열린다는 소식에 한 회원이 적습니다. 참으로 오랜만이다. 제주엔 축구팀 안 생기나.",
+      "caption": "\"제주엔 축구팀\n안 생기나\"",
+      "summaryPoints": [
+        "1995.2 개막전 제주 개최 소식",
+        "\"참으로 오랜만에 제주에서\""
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Gentle wistful shot of a young Korean boy in 1990s clothes sitting on a black basalt stone wall beside a tangerine orchard, holding a round black-and-white association soccer ball on his lap and gazing at the sparkling sea where a small ferry sails toward the horizon, wind blowing the grass, a broad gentle volcanic mountain behind, bright blue sky with towering white clouds, golden afternoon sunlight, hopeful longing mood",
+      "mediaPath": "ep050/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 12.1,
+      "narration": "그리고 삼월, 유공의 홈경기가 제주에서 열립니다. 상대는 엘지. 게시판엔 글이 올라오죠. 제주도 표 삼만여 석 매진, 축구 중흥의 새 역사.",
+      "caption": "\"제주도 표 매진,\n새 역사가 시작된다\"",
+      "summaryPoints": [
+        "1995.3 아디다스컵 개막전",
+        "유공 vs LG, \"3만여 석 매진\""
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Wide shot of an old 1990s concrete multi-purpose stadium with a running track packed with spectators in 1990s casual spring clothes, two football teams lining up on a patchy uneven grass pitch before kickoff, one team in plain sky-blue kits and the other in plain red kits with no lettering or numbers, a round black-and-white association soccer ball on the centre spot, palm trees and a broad gentle volcanic mountain beyond the stands, bright blue sky with towering white clouds, warm sunlight, exciting opening day mood",
+      "mediaPath": "ep050/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 8.1,
+      "narration": "결과는 유공의 영 대 삼 패배. 중계를 본 회원은 혀를 찹니다. 오늘 제주 구장은 논바닥이었다.",
+      "caption": "유공 0:3 LG,\n\"논바닥 같던 잔디\"",
+      "summaryPoints": [
+        "LG 3:0 승, 최용수 2골",
+        "\"제주구장은 논바닥\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Split mood composition: in the foreground a young Korean man in a small 1990s room typing excitedly on a beige CRT computer keyboard, the screen glowing blue without readable text, a window behind him; through the window an old concrete stadium where a football player in a plain sky-blue kit slips on a muddy, patchy pitch that looks like a rice paddy while a player in a plain red kit runs past with the ball, bright blue sky with white clouds, warm sunlight, slightly comical bittersweet mood",
+      "mediaPath": "ep050/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 10.52,
+      "narration": "그해 겨울엔 창단을 앞둔 수원 삼성의 올림픽 대표 선수들이 제주에서 전지훈련을 합니다. 이운재, 고종수도 섬에서 창단식을 기다렸죠.",
+      "caption": "창단 앞둔 수원,\n선수들은 제주에",
+      "summaryPoints": [
+        "1995.12 올림픽팀 제주 전훈",
+        "수원 창단식 직전 합류"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Medium-wide shot of young Korean football players in plain royal blue training tracksuits with no lettering or numbers jogging together along a sunny coastal road on a volcanic island in early winter, black basalt stone walls and tangerine trees heavy with orange fruit beside them, a round black-and-white association soccer ball rolling ahead, the sparkling sea on one side and a broad volcanic mountain with a light dusting of snow on its peak, bright blue sky with white clouds, crisp golden sunlight, fresh determined mood",
+      "mediaPath": "ep050/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 10.05,
+      "narration": "천구백구십팔 년, 한 전남 서포터가 씁니다. 제주에도 연고팀이 생겼으면. 그럼 처음으로 비행기 타고, 서포팅 한번 해보게.",
+      "caption": "\"비행기 타고\n서포팅 한번 해보게\"",
+      "summaryPoints": [
+        "1998.8 전남 서포터의 글",
+        "\"제주에도 연고팀이 생겼으면\""
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Charming medium shot of a young Korean supporter in a plain yellow football shirt with no lettering sitting by an airplane window, holding a rolled-up plain yellow flag and a small drum on his lap, looking down excitedly at a green volcanic island surrounded by a sparkling blue sea far below, white clouds drifting past the wing, bright sunlight streaming in, joyful dreamy mood",
+      "mediaPath": "ep050/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 11.82,
+      "narration": "그해 가을 게시판은 뜨거워집니다. 너무 멀지 않나요? 아니다, 제주엔 꼭 프로팀을 만들어야 한다. 생기기만 하면 매 경기 이만 명은 온다.",
+      "caption": "\"제주엔 꼭\n프로팀을\"",
+      "summaryPoints": [
+        "1998.10 제주 프로팀 논쟁",
+        "\"매 경기 2만 명은 온다\""
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Lively humorous shot of several young Korean football fans in 1990s clothes in different small rooms across Korea, each at a beige CRT computer with blue glowing screens without readable text, arranged like a friendly debate, some shaking their heads and others pumping their fists passionately, a big window in the middle showing a green volcanic island and the sea, bright blue sky with towering white clouds, warm sunlight, energetic debate mood",
+      "mediaPath": "ep050/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 10.28,
+      "narration": "구십구 년 봄, 제주 조기축구 골키퍼가 가입 인사를 남깁니다. 지역적인 한계로, 특정 서포터에 가담하기가 참 힘드네요.",
+      "caption": "\"섬에선 서포터 되기가\n참 힘드네요\"",
+      "summaryPoints": [
+        "1999.4 제주 회원 가입 인사",
+        "조기축구회 골키퍼"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Warm medium shot of a Korean man in his twenties wearing goalkeeper gloves and a plain grey goalkeeper jersey with no lettering, standing on a dusty early-morning amateur football ground beside the sea on a volcanic island, holding a round black-and-white association soccer ball and looking toward the horizon with a slightly lonely smile, amateur players warming up behind him, black basalt stone walls, morning golden sunlight, blue sky with white clouds, gentle longing mood",
+      "mediaPath": "ep050/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 10.7,
+      "narration": "그해 가을 에프에이컵 결승이 제주에서 열립니다. 관중석은 이만 명이 넘게 꽉 찼고, 바다 건너온 서포터들의 팀은 이상하게도 모두 졌습니다.",
+      "caption": "FA컵 결승,\n꽉 찬 제주 관중석",
+      "summaryPoints": [
+        "1999.11 FA컵 결승 in 제주",
+        "\"2만 2~3천 명은 될 듯\""
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Wide shot of an old concrete multi-purpose stadium with a running track completely packed with local spectators, many schoolchildren and families, a small group of visiting supporters with plain flags and a drum in one corner, two teams in plain kits with no lettering or numbers playing on a green grass pitch, palm trees and a broad volcanic mountain beyond, bright late-autumn blue sky with towering white clouds, golden sunlight, festive packed-stadium mood",
+      "mediaPath": "ep050/assets/scene_10.jpg"
+    },
+    {
+      "id": "scene_11",
+      "durationSec": 10.05,
+      "narration": "십이월엔 기사가 퍼져 옵니다. 제주 프로팀 창단 추진, 목표는 이천이 년. 하지만 그 꿈은 몇 년을 더 기다려야 했죠.",
+      "caption": "\"제주 프로팀\n창단 추진\"",
+      "summaryPoints": [
+        "1999.12 창단 추진 기사",
+        "2002년 출범 목표"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Bittersweet wide shot of a huge modern football stadium with a sweeping curved white roof under construction on a green coastal hillside, cranes and scaffolding around it, a young Korean man in a winter jacket standing on a nearby stone wall holding a folded newspaper with no readable text and watching the site, the sparkling sea and a broad volcanic mountain beyond, crisp blue winter sky with white clouds, golden sunlight, hopeful waiting mood",
+      "mediaPath": "ep050/assets/scene_11.jpg"
+    },
+    {
+      "id": "scene_12",
+      "durationSec": 13.21,
+      "narration": "이천육 년 이월, 마침내 섬에 프로팀이 옵니다. 부천을 떠나온 제주 유나이티드. 부천 팬들에겐 아픈 이별이었고, 구단이 만든 서포터 모임 제우스는 곧 멈춥니다.",
+      "caption": "2006 제주 유나이티드,\n부천의 아픈 이별",
+      "summaryPoints": [
+        "2006.2 부천SK → 제주 이전",
+        "구단 조직 '제우스' 중단"
+      ],
+      "motion": "pan-left",
+      "imagePrompt": "Wide shot of a large white passenger ferry crossing a sparkling deep blue sea toward a green volcanic island with a gentle broad mountain at its center, black basalt coastline and small villages with colorful roofs, seagulls and fresh sea breeze, a round black-and-white association soccer ball resting on the ferry deck rail in the foreground, bright blue sky with towering white clouds, warm sunlight, hopeful new beginning mood",
+      "mediaPath": "ep050/assets/scene_12.jpg"
+    },
+    {
+      "id": "scene_13",
+      "durationSec": 13.44,
+      "narration": "그러자 도민 팬들이 스스로 모입니다. 이름은 풍백, 바람을 다스리는 신. 하이텔 시절의 꿈이, 바람 부는 서귀포에서 이뤄진 거죠. 여러분 팀의 서포터는 어떻게 시작됐나요?",
+      "caption": "바람을 다스리는 신\n'풍백'",
+      "summaryPoints": [
+        "도민 팬들의 자발적 결성",
+        "풍백 = 바람을 관장하는 신"
+      ],
+      "motion": "zoom-out",
+      "imagePrompt": "Epic high-angle wide shot looking down from a hillside terrace toward a football stadium that is an exact replica of the stadium in the second reference image: a sunken oval bowl stadium with a green pitch, stands of seats around it, one long side covered by a large curved white fabric tent roof made of repeated white membrane panels, several tall slanted steel masts with cables holding the roof, surrounded by low green fields, scattered white greenhouses and black basalt stone walls, the sparkling sea beyond with a small steep rocky island offshore, a broad gentle low volcanic mountain slope on the horizon, in the foreground a small group of Korean fans in plain bright orange shirts with no lettering standing at the terrace railing, every flag and banner in the scene is a flat rectangular white-and-orange banner held up with both hands or hung flat on the railing, front side facing the viewer, each showing the club emblem from the first reference image exactly as in the reference (a red shield with an orange border and a white snow-capped volcanic peak at the top, a large golden letter J in the center, and white deer antlers rising from both sides of the shield), not mirrored, lettering reading left to right, no other text or logos on the banners, strong sea wind bending palm trees, swirling wind streaks and clouds racing across a bright blue sky, warm golden sunlight, majestic refreshing mood",
+      "mediaPath": "ep050/assets/scene_13.jpg"
+    }
+  ]
+}

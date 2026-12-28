@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep029",
+  "title": "1995 하이텔 축구동\n하루 두 경기 원정",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 5.22,
+      "narration": "1995년 7월, 하루에 두 경기를 원정 간 팬들이 있었습니다.",
+      "caption": "하루에\n원정 두 경기!",
+      "summaryPoints": [
+        "1995년 7월 8일 토요일",
+        "PC통신 하이텔 축구동"
+      ],
+      "imagePrompt": "Four young football fans in 1990s casual summer clothes seen from behind, standing on a highway rest stop looking at a long road stretching toward distant coastal mountains, one carrying a big rolled-up flag and another a large bass drum, bright blue sky with towering white clouds, warm sunlight, wide nostalgic shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep029/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.57,
+      "narration": "하이텔 축구동은 오후 세 시 울산, 저녁 일곱 시 포항 경기를 한 번에 보기로 했습니다.",
+      "caption": "오후 3시 울산,\n저녁 7시 포항",
+      "summaryPoints": [
+        "울산 현대 vs 유공",
+        "포항 포철 vs 전남"
+      ],
+      "imagePrompt": "A bulky 1990s beige CRT computer monitor on a wooden desk by an open window, glowing blue screen with abstract white lines of a text-based online bulletin board, no readable text, a dial-up modem and a football magazine beside it, summer breeze moving a curtain, sunlight streaming in, cozy medium close-up",
+      "motion": "zoom-in",
+      "mediaPath": "ep029/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.97,
+      "narration": "서울에서 네 명이 고속버스에 올랐습니다. 동대문의 큰북도 함께였습니다.",
+      "caption": "서울에서 4명,\n고속버스로",
+      "summaryPoints": [
+        "1995년 7월 6일 원정 공지",
+        "동대문 큰북도 함께"
+      ],
+      "imagePrompt": "Interior of a 1990s Korean express bus, four young fans seen from behind sitting by the windows, a large plain white bass drum with no logo, no picture and no lettering on the seat beside them, green rice fields and mountains rushing past the windows, bright summer sunlight and white clouds outside, warm nostalgic medium shot",
+      "motion": "pan-right",
+      "mediaPath": "ep029/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 8.01,
+      "narration": "유공 깃발 네 장은 세탁소에서 오천 원에 이어 붙였고, 깃대는 울산에서 산 PVC 파이프였습니다.",
+      "caption": "세탁소 5천 원\n대형 깃발",
+      "summaryPoints": [
+        "유공 깃발 4장 이어 붙여",
+        "깃대는 울산서 산 PVC 파이프"
+      ],
+      "imagePrompt": "A small 1990s neighborhood laundry shop, an old sewing machine stitching together four large plain orange cloth flags into one big flag, no logos, a white plastic pipe leaning against the counter, sunlight pouring through the shop window, warm close-up with gentle dust in the light",
+      "motion": "pan-left",
+      "mediaPath": "ep029/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 5.69,
+      "narration": "울산 현지 회원까지 열한 명이 본부석 맞은편에 자리를 잡았습니다.",
+      "caption": "울산 원정\n11명의 응원",
+      "summaryPoints": [
+        "서울 4명 + 울산 7명",
+        "본부석 맞은편 관중석"
+      ],
+      "imagePrompt": "Eleven young fans seen from behind in the stands of an old 1990s concrete multi-purpose stadium with a running track around the pitch, waving one big plain orange flag on a white pipe and beating a large drum, sparse crowd around them, bright afternoon sun, towering white clouds, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep029/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 6.06,
+      "narration": "하지만 시끄럽다, 앉아라, 주변 관중의 야유에 결국 응원을 접었습니다.",
+      "caption": "\"시끄러, 앉아라\"\n텃세에 막혀",
+      "summaryPoints": [
+        "현대 3:2 유공",
+        "결국 응원 중단"
+      ],
+      "imagePrompt": "A small group of young fans seen from behind sitting down quietly in old concrete stadium stands, the big orange flag folded on their laps, a drum resting silent beside them, older spectators nearby turned toward them with annoyed gestures, harsh afternoon sunlight and long shadows, melancholic medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep029/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.27,
+      "narration": "스포츠조선은 이 일을 되살아난 텃세 악몽이라고 보도했습니다.",
+      "caption": "\"되살아난\n텃세 악몽\"",
+      "summaryPoints": [
+        "스포츠조선·MBC 보도",
+        "\"일부 관중 얘기\" 반론도"
+      ],
+      "imagePrompt": "A 1990s folded newspaper lying on a sunlit bench next to a stadium, grainy photo of a crowded stand on the front page, all text blurred and unreadable, a paper cup of iced drink beside it, breeze lifting the page corner, warm sunlight, close-up",
+      "motion": "pan-right",
+      "mediaPath": "ep029/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 6.71,
+      "narration": "저녁에는 유공 버스를 타고 가라는 제안도 사양하고, 포항 축구전용구장으로 향했습니다.",
+      "caption": "포항\n축구전용구장으로",
+      "summaryPoints": [
+        "당시 전용구장은 포항·광양뿐",
+        "포철 3:1 전남"
+      ],
+      "imagePrompt": "A compact football-only stadium with steep stands right next to the pitch, steel mill chimneys and cranes in the distance, golden evening sunset light, floodlights just switching on, young fans walking toward the gate seen from behind carrying a rolled flag and a drum, pink and orange clouds, wide cinematic shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep029/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 8.61,
+      "narration": "포항에서는 깃발을 파이프에서 떼어 여럿이 네 귀퉁이를 잡았습니다. 스탠딩 응원의 시작이었다는 회고입니다.",
+      "caption": "깃발 네 귀퉁이,\n스탠딩의 시작?",
+      "summaryPoints": [
+        "축구동 회원의 회고",
+        "그 뒤 시즌 내내 서서 응원"
+      ],
+      "imagePrompt": "Young fans standing up in the stands of a compact football-only stadium at dusk, seen from behind, several people holding the four corners of one big plain flag stretched flat above their heads, cheering toward the floodlit pitch, warm golden twilight sky with glowing clouds, joyful wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep029/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 7.5,
+      "narration": "울산의 텃세와 포항의 첫 스탠딩, 1995년 여름의 하루. 그날을 기억하시나요?",
+      "caption": "1995년 여름,\n기억하시나요?",
+      "summaryPoints": [
+        "울산 텃세, 포항 스탠딩",
+        "그날의 기억 댓글로"
+      ],
+      "imagePrompt": "Four young fans seen from behind sitting on a seawall at night by the coast, a rolled flag and a drum beside them, city lights and a distant stadium glow across the water, a summer night sky full of stars fading into a deep blue horizon, gentle sea breeze, quiet nostalgic wide shot",
+      "motion": "pan-left",
+      "mediaPath": "ep029/assets/scene_10.jpg"
+    }
+  ]
+}

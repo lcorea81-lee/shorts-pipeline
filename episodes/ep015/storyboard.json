@@ -1,0 +1,98 @@
+{
+  "episodeId": "ep015",
+  "title": "제목",
+  "fps": 30,
+  "visualStyle": "Epic cinematic sports photography, packed night stadium under brilliant floodlights, split color palette of blue and white versus red and navy, smoke haze and confetti, dramatic rim lighting, anonymous players and fans with faces turned away or blurred, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 2.67,
+      "narration": "수원 더비가 1부로 돌아옵니다!",
+      "caption": "수원 더비\n1부로 돌아온다",
+      "imagePrompt": "Two players seen from behind facing each other at the center circle of a floodlit pitch, one in a plain blue and white kit and one in a plain red and navy kit, dramatic smoke, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 4.06,
+      "narration": "같은 도시, 두 팀. 수원삼성과 수원FC.",
+      "caption": "한 도시\n두 팀",
+      "imagePrompt": "Aerial night view of a Korean city skyline with a historic fortress wall glowing in the foreground and two distant stadium lights, one glowing blue and one glowing red, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep015/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 4.15,
+      "narration": "2026년, 두 팀은 나란히 K리그2에서 만났습니다.",
+      "caption": "2026년\n둘 다 K리그2",
+      "imagePrompt": "Two lines of players walking side by side out of a stadium tunnel, one line in plain blue and white kits and the other in plain red and navy kits, seen from behind, bright pitch ahead, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 5.59,
+      "narration": "5월 3일, K리그2 첫 수원 더비. 수원FC가 3대 1 역전승!",
+      "caption": "5.3 첫 2부 더비\n수원FC 3-1",
+      "imagePrompt": "Players in plain red and navy kits seen from behind celebrating together in front of cheering fans waving red flags, spring evening floodlights, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep015/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 2.39,
+      "narration": "하정우가 멀티골을 터뜨렸죠.",
+      "caption": "하정우\n멀티골",
+      "imagePrompt": "A football striking the top corner of the net in a blur of motion, net rippling, goalkeeper diving in silhouette under floodlights, dynamic close-up centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 5.87,
+      "narration": "8월 15일 광복절, 수원월드컵경기장에 2만 1천여 관중이 몰렸습니다.",
+      "caption": "8.15 광복절\n2만 1천 관중",
+      "imagePrompt": "Wide shot of a huge bowl-shaped stadium packed with fans on a hot summer night, one end filled with blue and white flags and the other with red and navy flags, centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep015/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 3.83,
+      "narration": "4골이 터진 난타전, 결과는 2대 2 무승부.",
+      "caption": "4골 난타전\n2-2 무승부",
+      "imagePrompt": "Two players in plain blue and red kits seen from behind contesting a header in midair, sweat spray under bright floodlights, dynamic action shot centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 4.76,
+      "narration": "그리고 시즌 끝, 수원삼성 우승, 수원FC 준우승.",
+      "caption": "1위 수원삼성\n2위 수원FC",
+      "imagePrompt": "Two championship podium steps on a floodlit pitch, the higher one with blue and white confetti and the second with red and navy confetti, empty and symbolic, centered with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 2.48,
+      "narration": "두 팀이 함께 1부로 직행합니다.",
+      "caption": "나란히\n1부 직행",
+      "imagePrompt": "Two beams of light, one blue and one red, rising side by side from a stadium into the night sky, fans silhouetted below, epic wide shot centered with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep015/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 6.15,
+      "narration": "2027년 K리그1, 수원 더비가 다시 시작됩니다. 여러분은 어느 편인가요?",
+      "caption": "2027 K리그1\n당신의 선택은?",
+      "imagePrompt": "A single football resting on the center spot of an empty floodlit pitch, one half of the stadium lit blue and the other half lit red, symmetrical centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep015/assets/s10.jpg"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep012",
+  "fps": 30,
+  "visualStyle": "Clean bright lifestyle photography, soft natural daylight, calm mint green and white color palette with warm skin tones, modern Korean home and office settings, anonymous people with faces not shown, screens show only abstract shapes, no logos, no text, 4k",
+  "scenes": [
+    {
+      "id": "s1",
+      "durationSec": 5.08,
+      "narration": "잘못 낸 건강보험료, 아직 안 찾아간 돈이 382억 원입니다.",
+      "caption": "안 찾아간 건보료\n382억 원",
+      "imagePrompt": "A neat stack of Korean won banknotes and coins on a white table under soft daylight with a single glowing spotlight on it, minimal clean background, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s1.jpg"
+    },
+    {
+      "id": "s2",
+      "durationSec": 1.79,
+      "narration": "혹시 내 돈도 있을까요?",
+      "caption": "혹시\n내 돈도?",
+      "imagePrompt": "A person seen from behind on a sofa looking curiously at a smartphone showing an abstract mint green screen, bright living room with soft window light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s2.jpg"
+    },
+    {
+      "id": "s3",
+      "durationSec": 5.92,
+      "narration": "건보공단은 10월과 11월, 두 달간 환급금 집중지급 기간을 운영했습니다.",
+      "caption": "10~11월\n집중지급 기간",
+      "imagePrompt": "A paper desk calendar with two pages highlighted by mint green sticky notes, a pen and a cup of tea beside it on a bright wooden desk, soft daylight, centered close-up with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep012/assets/s3.jpg"
+    },
+    {
+      "id": "s4",
+      "durationSec": 4.94,
+      "narration": "기간은 끝났지만 걱정 마세요. 지금도 조회와 신청이 됩니다.",
+      "caption": "기간 끝나도\n지금 신청 OK",
+      "imagePrompt": "A hand giving a reassuring thumbs up next to an open laptop with an abstract mint green screen on a tidy desk, bright airy room, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep012/assets/s4.jpg"
+    },
+    {
+      "id": "s5",
+      "durationSec": 6.06,
+      "narration": "환급금은 보험료를 더 냈거나, 병원비가 본인부담 상한액을 넘었을 때 생깁니다.",
+      "caption": "보험료 더 냈거나\n병원비 상한 초과",
+      "imagePrompt": "A hospital receipt-like blank paper slip and a stethoscope resting beside a small piggy bank on a white table, soft clinical daylight, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s5.jpg"
+    },
+    {
+      "id": "s6",
+      "durationSec": 4.15,
+      "narration": "조회는 건보공단 홈페이지나 앱에서 본인인증만 하면 끝.",
+      "caption": "홈페이지·앱에서\n본인인증 후 조회",
+      "imagePrompt": "Close-up of a thumb pressing a fingerprint sensor on a smartphone glowing with an abstract mint green interface, blurred bright home background, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s6.jpg"
+    },
+    {
+      "id": "s7",
+      "durationSec": 7.36,
+      "narration": "전화는 고객센터 1577 다시 1000, 가까운 지사 방문도 됩니다.",
+      "caption": "고객센터\n1577-1000",
+      "imagePrompt": "A person seen from behind holding a phone to their ear while walking toward a bright modern public office entrance with glass doors, sunny day, centered composition with clean negative space at top and bottom",
+      "motion": "pan-left",
+      "mediaPath": "ep012/assets/s7.jpg"
+    },
+    {
+      "id": "s8",
+      "durationSec": 3.88,
+      "narration": "단, 3년이 지나면 소멸시효로 돈이 사라집니다.",
+      "caption": "3년 지나면\n소멸!",
+      "imagePrompt": "An hourglass with mint green sand running out next to a few coins slowly fading on a white table, dramatic soft side light, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s8.jpg"
+    },
+    {
+      "id": "s9",
+      "durationSec": 6.71,
+      "narration": "그리고 공단은 안내 문자에 인터넷 주소를 넣지 않습니다. 링크 문자는 절대 누르지 마세요.",
+      "caption": "링크 있는 문자\n= 피싱 주의",
+      "imagePrompt": "A smartphone on a table showing an abstract warning red glow with a hand hovering hesitantly above it, dim cautionary lighting, centered close-up with clean negative space at top and bottom",
+      "motion": "zoom-out",
+      "mediaPath": "ep012/assets/s9.jpg"
+    },
+    {
+      "id": "s10",
+      "durationSec": 6.2,
+      "narration": "계좌를 미리 등록해 두면 다음 환급금은 자동으로 들어옵니다. 지금 바로 확인하세요!",
+      "caption": "계좌 미리 등록\n자동 입금",
+      "imagePrompt": "A smiling person seen from behind holding a smartphone with an abstract mint green success glow, coins softly floating around in bright morning light, centered composition with clean negative space at top and bottom",
+      "motion": "zoom-in",
+      "mediaPath": "ep012/assets/s10.jpg"
+    }
+  ]
+}

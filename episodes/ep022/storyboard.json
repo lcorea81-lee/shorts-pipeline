@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep022",
+  "title": "박태준 수원행\n루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 3.92,
+      "narration": "이정효의 애제자 박태준, 수원으로 갈까요?",
+      "caption": "박태준,\n수원행?",
+      "summaryPoints": [
+        "2027 이적시장 루머",
+        "공식 발표 전 단계"
+      ],
+      "imagePrompt": "A young football player in a plain blue kit seen from behind, standing at the edge of a bright green pitch looking toward a distant stadium, wind ruffling his hair, towering white clouds in a bright blue sky, low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep022/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.48,
+      "narration": "광주FC 미드필더 박태준은 2019 U-20 월드컵 준우승 멤버입니다.",
+      "caption": "U-20 월드컵\n준우승 멤버",
+      "summaryPoints": [
+        "광주FC 미드필더",
+        "2019 U-20 준우승"
+      ],
+      "imagePrompt": "A silver runner-up medal hanging on a ribbon from a wooden locker hook, golden afternoon sunlight streaming through an open window, green trees and summer sky outside, gentle breeze moving a curtain, close-up shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep022/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 4.06,
+      "narration": "올해 9월에는 처음으로 A대표팀에 발탁됐습니다.",
+      "caption": "2026년 9월\n첫 A대표 발탁",
+      "summaryPoints": [
+        "늦게 이룬 국대의 꿈",
+        "커리어 정점 진입"
+      ],
+      "imagePrompt": "A young player seen from behind holding a plain red national team jersey up to the sunlight on a grassy hill, fluffy white clouds, wildflowers swaying in the wind, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep022/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 4.25,
+      "narration": "12월 1일 김천상무 전역 후 광주로 돌아왔죠.",
+      "caption": "김천 전역,\n광주 복귀",
+      "summaryPoints": [
+        "12월 1일 군 복무 완료",
+        "복귀 직후 이적설"
+      ],
+      "imagePrompt": "A young man with a duffel bag walking down a sunlit country road toward a small city, rice fields and mountains around him, bright blue sky with tall clouds, seen from behind, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep022/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 4.57,
+      "narration": "그런데 12월 6일, 대전행 루머가 먼저 나왔습니다.",
+      "caption": "12/6 먼저 나온\n대전행 루머",
+      "summaryPoints": [
+        "서호정 기자 라이브",
+        "대전 이적설 거론"
+      ],
+      "imagePrompt": "A crossroads signpost on a breezy grassy plain with two blank wooden arrows pointing in different directions, a red kite flying in the bright blue sky, warm sunlight, medium shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep022/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.85,
+      "narration": "이어 12일에는 수원행이 확정됐다는 이야기가 퍼졌습니다.",
+      "caption": "12/12\n수원행 확정설",
+      "summaryPoints": [
+        "커뮤니티 통해 확산",
+        "공식 확인은 없음"
+      ],
+      "imagePrompt": "Many paper airplanes gliding over a sunny town of tiled rooftops, children on a hilltop watching them fly, blue sky with towering clouds, warm golden light, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep022/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 4.53,
+      "narration": "핵심은 이정효 감독입니다. 광주 시절 사제 관계죠.",
+      "caption": "핵심 연결고리\n이정효 감독",
+      "summaryPoints": [
+        "광주 시절 사제 인연",
+        "수원 새 사령탑"
+      ],
+      "imagePrompt": "A coach in a tracksuit and a young player seen from behind standing side by side on a sunlit training field, coach pointing toward the horizon, long grass swaying, big white clouds, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep022/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.15,
+      "narration": "연봉은 전북과 안양 제안이 더 좋았다는 말도 있습니다.",
+      "caption": "돈보다\n스승 선택?",
+      "summaryPoints": [
+        "전북·안양 관심설",
+        "조건보다 감독 우선설"
+      ],
+      "imagePrompt": "Three blank envelopes resting on a wooden table by an open window, one bathed in golden sunlight, green summer garden and blue sky outside, soft breeze lifting a page, close-up shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep022/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 4.53,
+      "narration": "다만 관계자들은 부인했고, 공식 발표는 아직 없습니다.",
+      "caption": "관계자 부인,\n공식 발표 없음",
+      "summaryPoints": [
+        "확정 아닌 루머 단계",
+        "대부분 2차 전언"
+      ],
+      "imagePrompt": "An empty sunlit stadium press room with a blank podium and a single microphone, tall windows showing blue sky and white clouds, dust motes floating in golden light, centered shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep022/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.18,
+      "narration": "박태준, 푸른 유니폼을 입게 될까요? 댓글로 의견 남겨주세요.",
+      "caption": "박태준 수원행,\n여러분 생각은?",
+      "summaryPoints": [
+        "공식 발표 지켜보기",
+        "댓글로 의견 남기기"
+      ],
+      "imagePrompt": "Fans in blue, white and red scarves seen from behind cheering in sunny stadium stands, flags waving in the wind, bright blue sky with towering clouds, warm sunlight, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep022/assets/scene_10.jpg"
+    }
+  ]
+}

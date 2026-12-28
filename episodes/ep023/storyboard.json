@@ -1,0 +1,138 @@
+{
+  "episodeId": "ep023",
+  "title": "이승우 수원행\n루머 정리",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 4.43,
+      "narration": "수원 출신 이승우, 2027년 수원 삼성으로 올까요?",
+      "caption": "이승우,\n수원삼성행?",
+      "summaryPoints": [
+        "2027 이적시장 루머",
+        "공식 발표 없음"
+      ],
+      "imagePrompt": "A short young football player in a plain white kit seen from behind, juggling a ball at the edge of a bright green pitch facing a distant stadium, wind ruffling his hair, towering white clouds in a bright blue sky, low-angle wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep023/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 6.2,
+      "narration": "시작은 12월 10일, 전북이 이승우를 내놓는다는 커뮤니티 이야기였습니다.",
+      "caption": "12/10\n전북 매각설",
+      "summaryPoints": [
+        "축구 커뮤니티발 소문",
+        "언론 보도로 확산"
+      ],
+      "imagePrompt": "Many paper airplanes gliding over a sunny town of tiled rooftops, children on a hilltop pointing at them, blue sky with towering clouds, warm golden light, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep023/assets/scene_02.jpg"
+    },
+    {
+      "id": "scene_03",
+      "durationSec": 5.36,
+      "narration": "벤투 감독의 전북 부임설과 맞물리면서 소문은 빠르게 퍼졌죠.",
+      "caption": "벤투 부임설과\n맞물린 소문",
+      "summaryPoints": [
+        "감독 교체설 동반",
+        "입지 변화 우려"
+      ],
+      "imagePrompt": "A gray-haired coach in a tracksuit seen from behind walking onto a sunlit empty training ground, cones scattered on the grass, long shadows, big white clouds drifting, medium wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep023/assets/scene_03.jpg"
+    },
+    {
+      "id": "scene_04",
+      "durationSec": 5.18,
+      "narration": "그런데 이승우 측은 전혀 모르는 내용, 사실무근이라고 밝혔습니다.",
+      "caption": "이승우 측\n\"사실무근\"",
+      "summaryPoints": [
+        "선수 측 공식 부인",
+        "전북도 부인"
+      ],
+      "imagePrompt": "An empty sunlit stadium press room with a blank podium and a single microphone, tall windows showing blue sky and white clouds, dust motes floating in golden light, centered shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep023/assets/scene_04.jpg"
+    },
+    {
+      "id": "scene_05",
+      "durationSec": 6.43,
+      "narration": "본인도 SNS에 전북 팬들 사진을 올리며 사실상 이적설을 부정했습니다.",
+      "caption": "SNS로\n이적설 일축",
+      "summaryPoints": [
+        "전북 팬 사진 게시",
+        "잔류 의지 표현"
+      ],
+      "imagePrompt": "A smartphone resting on a wooden bench beside a sunny football pitch, its blank glowing screen reflecting the sky, green grass and fluffy white clouds behind, gentle breeze moving the grass, close-up shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep023/assets/scene_05.jpg"
+    },
+    {
+      "id": "scene_06",
+      "durationSec": 4.85,
+      "narration": "그럼 수원 이야기는 어디서 나왔을까요? 바로 이정효 감독입니다.",
+      "caption": "수원 연결고리\n이정효 감독",
+      "summaryPoints": [
+        "수원 새 사령탑",
+        "이승우 공개 호평"
+      ],
+      "imagePrompt": "A coach in a blue tracksuit seen from behind standing on a sunlit training field pointing toward the horizon, long grass swaying in the wind, big white clouds, medium wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep023/assets/scene_06.jpg"
+    },
+    {
+      "id": "scene_07",
+      "durationSec": 5.22,
+      "narration": "이 감독은 이승우를 단점보다 장점이 뚜렷한 선수라고 평가했죠.",
+      "caption": "\"장점이\n뚜렷한 선수\"",
+      "summaryPoints": [
+        "유튜브 방송서 언급",
+        "장점 살리는 철학"
+      ],
+      "imagePrompt": "A small agile player seen from behind dribbling past cones on a bright training pitch, ball at his feet, sunlight sparkling on wet grass, blue sky with tall clouds, dynamic low-angle shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep023/assets/scene_07.jpg"
+    },
+    {
+      "id": "scene_08",
+      "durationSec": 4.25,
+      "narration": "하지만 연봉 때문에 못 데려온다며 웃어넘겼습니다.",
+      "caption": "\"연봉 때문에\n못 데려온다\"",
+      "summaryPoints": [
+        "농담 섞인 현실론",
+        "영입 의사 표명 아님"
+      ],
+      "imagePrompt": "A heavy old wooden treasure chest sitting on a grassy hill with a laughing breeze blowing petals around it, golden sunlight, blue sky with towering clouds, medium shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep023/assets/scene_08.jpg"
+    },
+    {
+      "id": "scene_09",
+      "durationSec": 6.43,
+      "narration": "실제로 연봉 약 16억 원, 계약은 2028년까지라 이적은 쉽지 않습니다.",
+      "caption": "연봉 16억·\n2028년 계약",
+      "summaryPoints": [
+        "높은 연봉 부담",
+        "계약 2년 남음"
+      ],
+      "imagePrompt": "A tall stone wall with a closed wooden gate on a sunny countryside path, ivy and wildflowers climbing it, bright blue sky and white clouds above, wide shot",
+      "motion": "zoom-in",
+      "mediaPath": "ep023/assets/scene_09.jpg"
+    },
+    {
+      "id": "scene_10",
+      "durationSec": 5.83,
+      "narration": "고향 팀 수원의 푸른 유니폼, 이승우에게 어울릴까요? 댓글로 남겨주세요.",
+      "caption": "이승우 수원행,\n여러분 생각은?",
+      "summaryPoints": [
+        "현재는 루머 단계",
+        "댓글로 의견 남기기"
+      ],
+      "imagePrompt": "Fans in blue, white and red scarves seen from behind cheering in sunny stadium stands, flags waving in the wind, bright blue sky with towering clouds, warm sunlight, wide shot",
+      "motion": "zoom-out",
+      "mediaPath": "ep023/assets/scene_10.jpg"
+    }
+  ]
+}

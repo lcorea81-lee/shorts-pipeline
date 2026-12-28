@@ -1,0 +1,21 @@
+# deps / build output
+node_modules/
+dist/
+out/
+.env
+.DS_Store
+*.bak
+
+# old Remotion template git dir (renamed so engine/ is not an embedded repo)
+engine/.git-remotion-template/
+
+# 하이텔 원문 아카이브 (191MB, 제3자 게시글)
+engine/public/*.TXT
+engine/public/*.txt
+
+# episodes: keep text only (storyboard.json, upload.txt 등)
+episodes/**
+!episodes/**/
+!episodes/**/*.json
+!episodes/**/*.txt
+!episodes/**/*.md

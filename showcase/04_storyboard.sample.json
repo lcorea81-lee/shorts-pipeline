@@ -1,0 +1,34 @@
+{
+  "episodeId": "ep051",
+  "title": "열 번째로 태어난\n천마 서포터",
+  "fps": 30,
+  "visualStyle": "1990s Japanese theatrical hand-drawn anime film still, lush hand-painted gouache and watercolor backgrounds, bright blue sky with towering fluffy white clouds, warm golden sunlight, soft cel-shaded characters with gentle expressions, rich natural textures, nostalgic refreshing summer daytime atmosphere, no text, no watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "durationSec": 10.28,
+      "narration": "천구백구십팔 년 일월, 하이텔에 공지가 뜹니다. 열 개 팀 서포터가 모두 탄생했다. 그 마지막 열 번째, 천안 일화였죠.",
+      "caption": "\"열 개 팀 서포터즈\n모두 탄생\"",
+      "summaryPoints": [
+        "1998.1 하이텔 축구동 공지",
+        "마지막 열 번째, 천안 일화"
+      ],
+      "motion": "zoom-in",
+      "imagePrompt": "Nostalgic medium shot of a young Korean man in a 1990s winter sweater at a desk in a small room, leaning toward a beige CRT computer whose screen glows blue without readable text, a surprised happy face, a round black-and-white association soccer ball and a plain yellow scarf on the desk, through the frosty window a winter city with a distant stadium floodlight tower, crisp blue sky with white clouds, warm lamp light, hopeful mood",
+      "mediaPath": "ep051/assets/scene_01.jpg"
+    },
+    {
+      "id": "scene_02",
+      "durationSec": 8.24,
+      "narration": "리그 삼연패의 명문 일화. 하지만 팬클럽은 늘 없었습니다. 일화도 팬클럽을 만드는 게 어떨까요.",
+      "caption": "\"일화도 팬클럽을\n만드는 게 어떨까요\"",
+      "summaryPoints": [
+        "1993~95 리그 3연패 명문",
+        "1995.7 팬클럽 제안 글"
+      ],
+      "motion": "pan-right",
+      "imagePrompt": "Wide shot of an old 1990s concrete stadium in Seoul with a running track, players in plain yellow kits with no lettering celebrating a goal on the pitch while the stands are mostly empty, only a few scattered spectators clapping, city buildings beyond the stands, bright summer blue sky with towering white clouds, golden sunlight, bittersweet mood of a great team with few fans",
+      "mediaPath": "ep051/assets/scene_02.jpg"
+    }
+  ]
+}

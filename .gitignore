@@ -19,3 +19,7 @@ episodes/**
 !episodes/**/*.json
 !episodes/**/*.txt
 !episodes/**/*.md
+
+# python cache
+__pycache__/
+*.pyc

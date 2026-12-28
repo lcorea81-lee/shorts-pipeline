@@ -47,6 +47,14 @@ if errorlevel 1 (
 popd
 
 echo.
+echo [GitHub] 변경 사항 커밋 및 푸시...
+pushd "%~dp0"
+git add -A
+:: 변경 없으면 커밋/푸시 생략; 푸시 실패해도 빌드는 성공 처리
+git diff --cached --quiet || (git commit -q -m "%EP% 빌드" && (git push -q || echo [경고] GitHub 푸시 실패. 나중에 git push 하세요.))
+popd
+
+echo.
 echo ==========================================
 echo  [완료] episodes\%EP%\output\final.mp4
 echo ==========================================
